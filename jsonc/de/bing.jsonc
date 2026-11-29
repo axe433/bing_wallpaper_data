@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261128",
+        "fullstartdate": "202611282300",
+        "enddate": "20261129",
+        "url": "/th?id=OHR.SommaroyBridge_DE-DE0389158683_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.SommaroyBridge_DE-DE0389158683",
+        "copyright": "Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Sommar%C3%B8y+Norwegen&form=hpcapt&filters=HpDate%3a%2220261128_2300%22",
+        "title": "Brücken schlagen",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "0bbf45d3b88c5e093cbe9afc495f4004",
+        "hsh": "5e0276a6c7d24e959574ea19f6c2b59a",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Beleuchtet von Straßenlaternen überspannt die Sommarøy-Brücke diesen schmalen Abschnitt des Europäischen Nordmeeres als einzige Verbindung zu der gleichnamigen kleinen Fischerinsel. Aus der Ferne könnte man meinen, die weißen Sandstränden und das türkisfarbene Meer befinden sich in den Tropen, doch Sommarøy liegt nördlich des Polarkreises und die Gewässer hier sind eisig kalt.",
+                "Image": {
+                    "Url": "/th?id=OHR.SommaroyBridge_DE-DE0389158683_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.SommaroyBridge_DE-DE0389158683_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Brücken schlagen",
+                "Title": "Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen",
+                "Copyright": "© Roberto Moiola/Sysaworld/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.623346,18.045599/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=69.623346,18.045599;S9;Sommarøy Brücke, Norwegen&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Sommar%c3%b8y+Norwegen&form=hpcapt&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261129_SommaroyBridge"
+            },
+            "Ssd": "20261129",
+            "Name": "SommaroyBridge",
+            "Market": "DE-DE",
+            "Hash": "0389158683",
+            "FullDateString": "29. Nov.. 2026"
+        }
+    },
+    {
         "startdate": "20261127",
         "fullstartdate": "202611272300",
         "enddate": "20261128",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261128",
+        "fullstartdate": "202611281600",
+        "enddate": "20261129",
+        "url": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443",
+        "copyright": "俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn",
+        "title": "掠过海面",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "0bbf45d3b88c5e093cbe9afc495f4004",
+        "hsh": "27538875a4ae4de2bfbd90d6df4e3085",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "索马若伊大桥在路灯照耀下横跨狭窄的挪威海海峡，是通往同名渔岛的唯一公路。远远望去，白沙滩和碧绿海水或许会让你以为身处热带。但索马若伊岛位于北极圈以北，桥下流淌的是冰冷的海水。",
+                "Image": {
+                    "Url": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "掠过海面",
+                "Title": "俯瞰挪威特罗姆瑟的索马若伊大桥",
+                "Copyright": "© Roberto Moiola/Sysaworld/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "极光的淡绿色光芒来自受激的氧原子；氧原子发出的红光通常出现在大气层更高处。",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e7%b4%a2%e9%a9%ac%e8%8b%a5%e4%bc%8a%e5%b2%9b+%e6%8c%aa%e5%a8%81&form=hpcapt&filters=HpDate:\"20261128_1600\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261129_SommaroyBridge"
+            },
+            "Ssd": "20261129",
+            "Name": "SommaroyBridge",
+            "Market": "ZH-CN",
+            "Hash": "0060105443",
+            "FullDateString": "2026 11月 29"
+        }
+    },
+    {
         "startdate": "20261127",
         "fullstartdate": "202611271600",
         "enddate": "20261128",

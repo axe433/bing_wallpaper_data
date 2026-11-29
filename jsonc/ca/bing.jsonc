@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261128",
+        "fullstartdate": "202611280500",
+        "enddate": "20261129",
+        "url": "/th?id=OHR.VltavaPrague_EN-CA3635435343_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.VltavaPrague_EN-CA3635435343",
+        "copyright": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Prague+bridges&form=hpcapt&filters=HpDate%3a%2220261128_0500%22",
+        "title": "Bridges through time",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_VltavaPrague%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "f03a963a9e123509df34703911a4ff4a",
+        "hsh": "b8b43a329500777c2e2fd5a08b450628",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "From the heights of Letná Park, visitors can enjoy one of the most iconic views of Prague, where the Vltava River winds through the heart of Czechia's capital. Framed by historic neighbourhoods and a series of elegant bridges, the scene captures centuries of architectural and cultural heritage in a single panorama. Among these crossings, the famed Charles Bridge stands out as a symbol of the city, linking Prague's past and present with its Gothic towers, stone arches and riverside statues. While it remains a favourite destination for visitors, quieter viewpoints and nearby bridges offer equally stunning perspectives of landmarks such as Prague Castle and the National Theatre, especially as the colours of fall brighten the city's riverbanks and skyline.",
+                "Image": {
+                    "Url": "/th?id=OHR.VltavaPrague_EN-CA3635435343_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.VltavaPrague_EN-CA3635435343_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Bridges through time",
+                "Title": "Old town and Vltava River, Prague, Czechia",
+                "Copyright": "© Lara_Uhryn/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/50.089959,14.412867/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=50.089959,14.412867;S9;Mánes Bridge, Prague&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261128_VltavaPrague\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Prague+bridges&form=hpcapt&filters=HpDate:\"20261128_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261128_VltavaPrague"
+            },
+            "Ssd": "20261128",
+            "Name": "VltavaPrague",
+            "Market": "EN-CA",
+            "Hash": "3635435343",
+            "FullDateString": "Nov 28, 2026"
+        }
+    },
+    {
         "startdate": "20261127",
         "fullstartdate": "202611270500",
         "enddate": "20261128",

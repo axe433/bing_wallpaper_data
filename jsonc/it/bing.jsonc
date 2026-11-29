@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261128",
+        "fullstartdate": "202611282300",
+        "enddate": "20261129",
+        "url": "/th?id=OHR.SommaroyBridge_IT-IT5156841920_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.SommaroyBridge_IT-IT5156841920",
+        "copyright": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia (© Roberto Moiola/Sysaworld/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Sommar%C3%B8y+Norvegia&form=hpcapt",
+        "title": "A un soffio dal mare",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261128_SommaroyBridge%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "0bbf45d3b88c5e093cbe9afc495f4004",
+        "hsh": "6834e22af5aabad9b9ed6f247a76f389",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Al calar della sera, i lampioni disegnano una scia luminosa sul ponte di Sommarøy, che collega l’omonima isola di pescatori alla più grande Kvaløya, sfiorando le acque gelide del Mare di Norvegia. Le spiagge bianche e il mare turchese ricordano sorprendentemente i colori dei tropici, nonostante si trovino al Circolo Polare Artico. Qui, tra maggio e luglio il sole non tramonta per 69 interminabili giorni, mentre da novembre a gennaio regna incontrastata la notte polare. Ogni stagione offre ai visitatori esperienze indimenticabili tra fiordi, aurore boreali e suggestivi paesaggi artici.",
+                "Image": {
+                    "Url": "/th?id=OHR.SommaroyBridge_IT-IT5156841920_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.SommaroyBridge_IT-IT5156841920_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "A un soffio dal mare",
+                "Title": "Ponte di Sommarøy visto dall’alto, Tromsø, Norvegia",
+                "Copyright": "© Roberto Moiola/Sysaworld/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.623346,18.045599/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=69.623346,18.045599;S9;Ponte di Sommarøy, Norvegia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261129_SommaroyBridge\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Sommar%c3%b8y+Norvegia&form=hpcapt&filters=HpDate:\"20261128_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261129_SommaroyBridge"
+            },
+            "Ssd": "20261129",
+            "Name": "SommaroyBridge",
+            "Market": "IT-IT",
+            "Hash": "5156841920",
+            "FullDateString": "29 novembre 2026"
+        }
+    },
+    {
         "startdate": "20261127",
         "fullstartdate": "202611272300",
         "enddate": "20261128",
