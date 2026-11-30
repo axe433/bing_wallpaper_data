@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261130",
+        "fullstartdate": "202611300300",
+        "enddate": "20261201",
+        "url": "/th?id=OHR.QuiraingSkye_PT-BR3981040674_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.QuiraingSkye_PT-BR3981040674",
+        "copyright": "O Quiraing, Trotternish, Ilha de Skye, Escócia (© Matt Anderson Photography/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Dia+de+Santo+Andr%C3%A9&form=hpcapt&mkt=pt-br",
+        "title": "Skye saiu do lugar?",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_QuiraingSkye%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4a1c62853795586445f90d35bbc8938e",
+        "hsh": "17be8d5645978330a4f6e549dfb049c8",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Hoje é Dia de Santo André. Na Escócia, a data tem um significado especial, já que ele é o santo padroeiro do país. Para marcar a ocasião, a imagem de hoje nos leva a uma das paisagens mais impressionantes da Escócia, formada por antigos deslizamentos de terra na Ilha de Skye. Há milhões de anos, pesadas camadas de lava se acumularam sobre argila e rochas mais macias e, aos poucos, deslizaram em direção ao mar. Esse processo deixou encostas íngremes, planaltos escondidos e formações rochosas irregulares ao longo da Península de Trotternish, que forma a extremidade norte da Ilha de Skye.",
+                "Image": {
+                    "Url": "/th?id=OHR.QuiraingSkye_PT-BR3981040674_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.QuiraingSkye_PT-BR3981040674_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Skye saiu do lugar?",
+                "Title": "O Quiraing, Trotternish, Ilha de Skye, Escócia",
+                "Copyright": "© Matt Anderson Photography/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/57.655679,-6.277862/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=57.655679,-6.277862;S9;Quiraing, Skye, Escócia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Dia+de+Santo+Andr%c3%a9&form=hpcapt&filters=HpDate:\"20261130_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261130_QuiraingSkye"
+            },
+            "Ssd": "20261130",
+            "Name": "QuiraingSkye",
+            "Market": "PT-BR",
+            "Hash": "3981040674",
+            "FullDateString": "30 nov. 2026"
+        }
+    },
+    {
         "startdate": "20261129",
         "fullstartdate": "202611290300",
         "enddate": "20261130",
