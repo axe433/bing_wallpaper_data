@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261130",
+        "fullstartdate": "202611302300",
+        "enddate": "20261201",
+        "url": "/th?id=OHR.EmperorAntarctica_FR-FR3759602204_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.EmperorAntarctica_FR-FR3759602204",
+        "copyright": "Manchots empereurs, Terre de la Reine Maud, Antarctique (© Stefan Christmann/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=Jour+de+l%27Antarctique&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+        "title": "Le royaume des empereurs",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "66eb675beeb02c311274c1b29d14f968",
+        "hsh": "b2070ec294287996188510c73dd7afe0",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Célébrons le jour de l’Antarctique avec ces manchots empereurs, espèce emblématique du continent glacé. Le 1er décembre marque l’anniversaire du Traité sur l’Antarctique de 1959, conçu pour préserver ce continent austral en le dédiant à la recherche scientifique et à des fins pacifiques. Chaque année, des scientifiques y mènent des recherches, notamment sur le changement climatique qui reste la plus grande menace pesant sur la banquise. Les manchots empereurs en dépendent pour se reproduire et élever leurs petits.",
+                "Image": {
+                    "Url": "/th?id=OHR.EmperorAntarctica_FR-FR3759602204_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.EmperorAntarctica_FR-FR3759602204_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Le royaume des empereurs",
+                "Title": "Manchots empereurs, Terre de la Reine Maud, Antarctique",
+                "Copyright": "© Stefan Christmann/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-78.984829,75.491598/1?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=-78.984829,75.491598;S9;Antarctique&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Jour+de+l%27Antarctique&form=hpcapt&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261201_EmperorAntarctica"
+            },
+            "Ssd": "20261201",
+            "Name": "EmperorAntarctica",
+            "Market": "FR-FR",
+            "Hash": "3759602204",
+            "FullDateString": "1 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261129",
         "fullstartdate": "202611292300",
         "enddate": "20261130",

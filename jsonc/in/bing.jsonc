@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261130",
+        "fullstartdate": "202611301830",
+        "enddate": "20261201",
+        "url": "/th?id=OHR.EmperorAntarctica_EN-IN7975920153_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.EmperorAntarctica_EN-IN7975920153",
+        "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261130_1830%22",
+        "title": "Home of the emperors",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "66eb675beeb02c311274c1b29d14f968",
+        "hsh": "0fa4bbbacca9123656c0b8387c470072",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest.",
+                "Image": {
+                    "Url": "/th?id=OHR.EmperorAntarctica_EN-IN7975920153_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.EmperorAntarctica_EN-IN7975920153_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Home of the emperors",
+                "Title": "Emperor penguins, Queen Maud Land, Antarctica",
+                "Copyright": "© Stefan Christmann/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-78.984829,75.491598/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=-78.984829,75.491598;S9;Antarctica&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Antarctica+Day&form=hpcapt&filters=HpDate:\"20261130_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261201_EmperorAntarctica"
+            },
+            "Ssd": "20261201",
+            "Name": "EmperorAntarctica",
+            "Market": "EN-IN",
+            "Hash": "7975920153",
+            "FullDateString": "1 Dec, 2026"
+        }
+    },
+    {
         "startdate": "20261129",
         "fullstartdate": "202611291830",
         "enddate": "20261130",

@@ -1,5 +1,103 @@
 [
     {
+        "startdate": "20261201",
+        "fullstartdate": "202612010800",
+        "enddate": "20261202",
+        "url": "/th?id=OHR.EmperorAntarctica_ROW7975409903_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.EmperorAntarctica_ROW7975409903",
+        "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=Emperor+penguins&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_EmperorAntarctica%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "66eb675beeb02c311274c1b29d14f968",
+        "hsh": "0c8fc2bc73e637e71c94b5d8b96e9fbf",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Waddling across the vast and wind-swept ice fields, emperor penguins are one of Antarctica's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to the frozen continent's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share – they huddle together in groups, shuffling around so each gets a turn in the centre, where it's warmest. Thousands of scientists travel here each year to conduct research in various fields, including climate change – the biggest threat to the sea ice on which emperor penguins rely to breed and raise their young.",
+                "Image": {
+                    "Url": "/th?id=OHR.EmperorAntarctica_ROW7975409903_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.EmperorAntarctica_ROW7975409903_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Emperor penguins, Queen Maud Land, Antarctica",
+                "Copyright": "© Stefan Christmann/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Emperor+penguins&form=hpcapt&filters=HpDate:\"20261201_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261201_EmperorAntarctica"
+            },
+            "Ssd": "20261201",
+            "Name": "EmperorAntarctica",
+            "Market": "ROW",
+            "Hash": "7975409903",
+            "FullDateString": "2026 12월 1"
+        }
+    },
+    {
+        "startdate": "20261130",
+        "fullstartdate": "202611300800",
+        "enddate": "20261201",
+        "url": "/th?id=OHR.QuiraingSkye_ROW8702099917_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.QuiraingSkye_ROW8702099917",
+        "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_QuiraingSkye%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4a1c62853795586445f90d35bbc8938e",
+        "hsh": "3cc868dd976baf471b627a1363b3139e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "We're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down towards the sea. It left steep slopes, hidden plateaus and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.",
+                "Image": {
+                    "Url": "/th?id=OHR.QuiraingSkye_ROW8702099917_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.QuiraingSkye_ROW8702099917_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "The Quiraing, Trotternish, Isle of Skye, Scotland",
+                "Copyright": "© Matt Anderson Photography/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261130_QuiraingSkye\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=The+Quiraing+Isle+of+Skye+Scotland&form=hpcapt&filters=HpDate:\"20261130_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261130_QuiraingSkye"
+            },
+            "Ssd": "20261130",
+            "Name": "QuiraingSkye",
+            "Market": "ROW",
+            "Hash": "8702099917",
+            "FullDateString": "2026 11월 30"
+        }
+    },
+    {
         "startdate": "20261129",
         "fullstartdate": "202611290800",
         "enddate": "20261130",

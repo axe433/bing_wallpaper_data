@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261130",
+        "fullstartdate": "202611302300",
+        "enddate": "20261201",
+        "url": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587",
+        "copyright": "Pinguini Imperatore, Terra della Regina Maud, Antartide (© Stefan Christmann/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=Giornata+dell%E2%80%99Antartide&form=hpcapt",
+        "title": "La casa degli imperatori",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "66eb675beeb02c311274c1b29d14f968",
+        "hsh": "1068c472e0546fa84127d3d4f18042bf",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Chi meglio dei pinguini imperatore per celebrare la Giornata dell’Antartide? Questi simpatici animali, dotati di un fitto piumaggio e abbondanti riserve di grasso, si stringono in gruppo per affrontare il gelo polare, scambiandosi a turno verso il centro alla ricerca di un po’ di tepore. Il 1° dicembre è l’anniversario del Trattato Antartico, nato nel 1959 per preservare il continente attraverso la ricerca scientifica. Ogni anno migliaia di studiosi raggiungono quest'area remota del pianeta per cercare soluzioni al cambiamento climatico, la minaccia più grande per il ghiaccio marino e le specie animali che abitano l'Antartide.",
+                "Image": {
+                    "Url": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.EmperorAntarctica_IT-IT6418038587_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "La casa degli imperatori",
+                "Title": "Pinguini Imperatore, Terra della Regina Maud, Antartide",
+                "Copyright": "© Stefan Christmann/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-78.984829,75.491598/2?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=-78.984829,75.491598;S9;Antartide&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261201_EmperorAntarctica\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Giornata+dell%e2%80%99Antartide&form=hpcapt&filters=HpDate:\"20261130_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261201_EmperorAntarctica"
+            },
+            "Ssd": "20261201",
+            "Name": "EmperorAntarctica",
+            "Market": "IT-IT",
+            "Hash": "6418038587",
+            "FullDateString": "1 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261129",
         "fullstartdate": "202611292300",
         "enddate": "20261130",
