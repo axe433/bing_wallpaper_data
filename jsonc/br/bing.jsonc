@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261202",
+        "fullstartdate": "202612020300",
+        "enddate": "20261203",
+        "url": "/th?id=OHR.ValettaSunrise_PT-BR7022481952_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ValettaSunrise_PT-BR7022481952",
+        "copyright": "A cidade histórica de Valletta, Malta (© RudyBalasko/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&mkt=pt-br",
+        "title": "Valletta acordou bonita",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_ValettaSunrise%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4f9e12b5755d6c0b67528abc541a4b13",
+        "hsh": "c57fe5d5ebb2ed7fd896a4058e3f609f",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "A cidade-fortaleza de Valletta ergue-se imponente sobre a costa de Malta, cercada por muralhas grandiosas que parecem emergir do Mar Mediterrâneo. Fundada em 1566, um ano depois de Malta ter sido sitiada pelo Império Otomano, a cidade foi construída pelos cavaleiros da Ordem de São João, que governavam a ilha, com o objetivo de repelir futuras invasões. Valletta foi erguida com calcário extraído localmente, o que lhe confere um tom cor de mel. Reconhecida como Patrimônio Mundial da UNESCO, abriga uma das maiores concentrações de monumentos históricos do mundo.",
+                "Image": {
+                    "Url": "/th?id=OHR.ValettaSunrise_PT-BR7022481952_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ValettaSunrise_PT-BR7022481952_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Valletta acordou bonita",
+                "Title": "A cidade histórica de Valletta, Malta",
+                "Copyright": "© RudyBalasko/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=35.898866,14.512414;S9;Valletta, Malta&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=valletta+malta&form=hpcapt&filters=HpDate:\"20261202_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261202_ValettaSunrise"
+            },
+            "Ssd": "20261202",
+            "Name": "ValettaSunrise",
+            "Market": "PT-BR",
+            "Hash": "7022481952",
+            "FullDateString": "2 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261201",
         "fullstartdate": "202612010300",
         "enddate": "20261202",

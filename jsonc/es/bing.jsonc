@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261201",
+        "fullstartdate": "202612012300",
+        "enddate": "20261202",
+        "url": "/th?id=OHR.ValettaSunrise_ES-ES7433688038_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ValettaSunrise_ES-ES7433688038",
+        "copyright": "La ciudad histórica de La Valeta, Malta (© RudyBalasko/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=valletta+malta&form=hpcapt&filters=HpDate%3a%2220261201_2300%22",
+        "title": "Amanecer sobre La Valeta",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4f9e12b5755d6c0b67528abc541a4b13",
+        "hsh": "8e5349283d1584a6a7ca680072431653",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "La ciudad fortificada de La Valeta se alza sobre la costa de Malta, rodeada de imponentes murallas que emergen del mar Mediterráneo.Fundada en 1566, un año después de que la nación insular sufriera el asedio del Imperio otomano, fue construida por los caballeros de la Orden de San Juan, que gobernaban la isla, para disuadir futuras invasiones.",
+                "Image": {
+                    "Url": "/th?id=OHR.ValettaSunrise_ES-ES7433688038_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ValettaSunrise_ES-ES7433688038_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Amanecer sobre La Valeta",
+                "Title": "La ciudad histórica de La Valeta, Malta",
+                "Copyright": "© RudyBalasko/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/13?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=35.898866,14.512414;S9;La Valeta, Malta&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=valletta+malta&form=hpcapt&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261202_ValettaSunrise"
+            },
+            "Ssd": "20261202",
+            "Name": "ValettaSunrise",
+            "Market": "ES-ES",
+            "Hash": "7433688038",
+            "FullDateString": "2 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261130",
         "fullstartdate": "202611302300",
         "enddate": "20261201",

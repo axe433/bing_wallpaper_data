@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261201",
+        "fullstartdate": "202612012300",
+        "enddate": "20261202",
+        "url": "/th?id=OHR.ValettaSunrise_IT-IT6961262669_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ValettaSunrise_IT-IT6961262669",
+        "copyright": "La Valletta, città storica, Malta (© RudyBalasko/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=La+Valletta+Malta&form=hpcapt",
+        "title": "La Valletta al risveglio",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4f9e12b5755d6c0b67528abc541a4b13",
+        "hsh": "c75d9af0553de1525c3e79b15267e50d",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Protetta da mura che sembrano emergere dal Mediterraneo, La Valletta venne fondata nel 1566 dall’Ordine dei Cavalieri di San Giovanni al termine dell’assedio ottomano, con lo scopo di difendere l’isola da nuove invasioni. Costruita con locale pietra calcarea, la città deve a questa roccia il suo colore dorato. Oggi La Valletta è patrimonio UNESCO e custodisce un’eccezionale concentrazione di monumenti. Nell’immagine, spiccano il campanile della Cattedrale di San Paolo e la cupola della chiesa di Nostra Signora del Carmelo, bombardata durante la Seconda guerra mondiale. Ricostruita nel 1958, la basilica testimonia la resilienza di Malta, crocevia strategico storicamente ambito dagli invasori.",
+                "Image": {
+                    "Url": "/th?id=OHR.ValettaSunrise_IT-IT6961262669_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ValettaSunrise_IT-IT6961262669_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "La Valletta al risveglio",
+                "Title": "La Valletta, città storica, Malta",
+                "Copyright": "© RudyBalasko/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/35.898866,14.512414/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=35.898866,14.512414;S9;La Valletta, Malta&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_ValettaSunrise\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=La+Valletta+Malta&form=hpcapt&filters=HpDate:\"20261201_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261202_ValettaSunrise"
+            },
+            "Ssd": "20261202",
+            "Name": "ValettaSunrise",
+            "Market": "IT-IT",
+            "Hash": "6961262669",
+            "FullDateString": "2 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261130",
         "fullstartdate": "202611302300",
         "enddate": "20261201",

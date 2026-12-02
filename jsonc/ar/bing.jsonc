@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261202",
+        "fullstartdate": "202612020800",
+        "enddate": "20261203",
+        "url": "/th?id=OHR.LimestonePhilippines_ROW9042129941_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LimestonePhilippines_ROW9042129941",
+        "copyright": "Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Coron%2c+Palawan&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_LimestonePhilippines%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "ea6a37173a04e43361812710c1dbba39",
+        "hsh": "987dafac4ee5eb6b5838fe688fda9044",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Dramatic limestone cliffs rise above the turquoise lagoons around Coron Island, creating one of the Philippines’ most distinctive landscapes. Hidden among the rock formations are calm stretches of water, surrounded by lush tropical vegetation. The area is part of the Calamian Islands, where towering limestone karst formations meet the warm waters of the Philippine archipelago. Visitors can explore secluded lagoons by boat or kayak, swim in sheltered waters and discover quiet coves tucked between the cliffs.",
+                "Image": {
+                    "Url": "/th?id=OHR.LimestonePhilippines_ROW9042129941_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LimestonePhilippines_ROW9042129941_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Lagoons and limestone cliffs, Coron, Palawan, Philippines",
+                "Copyright": "© R.M. Nunes/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261202_LimestonePhilippines\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Coron%2c+Palawan&form=hpcapt&filters=HpDate:\"20261202_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261202_LimestonePhilippines"
+            },
+            "Ssd": "20261202",
+            "Name": "LimestonePhilippines",
+            "Market": "ROW",
+            "Hash": "9042129941",
+            "FullDateString": "2 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261201",
         "fullstartdate": "202612010800",
         "enddate": "20261202",
