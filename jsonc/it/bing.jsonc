@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261202",
+        "fullstartdate": "202612022300",
+        "enddate": "20261203",
+        "url": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000",
+        "copyright": "Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=Parco+Nazionale+di+Ranthambore&form=hpcapt",
+        "title": "Radici nel passato",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "503493e3ee2b86115f614a3e9c0174d3",
+        "hsh": "87eaa17fac57f5ffef4a1f8989c0d789",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Nel Parco Nazionale di Ranthambore, in India, i baniani mettono radici dove meno te lo aspetti. I semi, trasportati dagli uccelli di passaggio, cadono sugli alberi sottostanti o sulle antiche rovine, germogliando ad altezze inusuali. Nel tempo, le radici si espandono fino al suolo, diventando nuovi tronchi che offrono frutti e riparo agli animali, nonché una fresca ombra ai visitatori. Nell’immagine, un baniano avvolge un antico arco di pietra, tra le rovine del parco, alcune risalenti al X secolo. Lentamente, la foresta si riprende ciò che l’uomo un tempo aveva costruito.",
+                "Image": {
+                    "Url": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FicasBenghalensis_IT-IT7386722000_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Radici nel passato",
+                "Title": "Baniano sulle rovine di un arco, Parco Nazionale di Ranthambore, India",
+                "Copyright": "© Vincent Grafhorst/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=27.304257,76.582332;S9;Parco Nazionale di Ranthambore&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Parco+Nazionale+di+Ranthambore&form=hpcapt&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261203_FicasBenghalensis"
+            },
+            "Ssd": "20261203",
+            "Name": "FicasBenghalensis",
+            "Market": "IT-IT",
+            "Hash": "7386722000",
+            "FullDateString": "3 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261201",
         "fullstartdate": "202612012300",
         "enddate": "20261202",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261202",
+        "fullstartdate": "202612022300",
+        "enddate": "20261203",
+        "url": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952",
+        "copyright": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+        "title": "In der Geschichte verwurzelt",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "503493e3ee2b86115f614a3e9c0174d3",
+        "hsh": "625cb077e0de2fd4cbbedfb489fc3cc2",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Tief im Inneren des Ranthambore-Nationalparks schlagen indische Banyanbäume Wurzeln. Während andere Bäume aus der Erde wachsen, keimen die Samen der Banyanbäume auf Ästen, Gebäuden oder Ruinen, wo sie von vorbeifliegenden Vögeln fallen gelassen wurden. Von dort aus senken sich ihre Luftwurzeln zum Boden hinab und verdicken sich langsam zu Stämmen, die die Äste stützen. So können sich die Feigenbäume über riesige Flächen ausbreiten, Wildtieren Früchte und Schutz bieten und den Menschen willkommenen Schatten spenden.",
+                "Image": {
+                    "Url": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FicasBenghalensis_DE-DE0055546952_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "In der Geschichte verwurzelt",
+                "Title": "Indischer Banyanbaum auf einer alten Ruine, Ranthambore-Nationalpark, Indien",
+                "Copyright": "© Vincent Grafhorst/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=27.304257,76.582332;S9;Ranthambore-Nationalpark&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Ranthambore-Nationalpark&form=hpcapt&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261203_FicasBenghalensis"
+            },
+            "Ssd": "20261203",
+            "Name": "FicasBenghalensis",
+            "Market": "DE-DE",
+            "Hash": "0055546952",
+            "FullDateString": "3. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261201",
         "fullstartdate": "202612012300",
         "enddate": "20261202",

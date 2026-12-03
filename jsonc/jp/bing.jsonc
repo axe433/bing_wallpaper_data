@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261203",
+        "fullstartdate": "202612031500",
+        "enddate": "20261204",
+        "url": "/th?id=OHR.CheetahLove_JA-JP7837288221_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CheetahLove_JA-JP7837288221",
+        "copyright": "チーターの母子、サンブル、ケニア (© Andy Rouse/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=%E5%9B%BD%E9%9A%9B%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC%E3%81%AE%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261203_1500%22",
+        "title": "野生で生き続けるために",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_CheetahLove%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "2d5dff7c73036fd7cb17d299863a2a31",
+        "hsh": "957424cfdd2cba59cc2fd73b7575f511",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "12月4日は「国際チーターの日」です。地上最速の動物として知られるチーターは、細身の体や長い脚と尾を生かして、驚くほどの速さで走ります。意外にもライオンのようにほえることはなく、鳥のさえずりに似た高い声や、のどを鳴らすような声など、さまざまな鳴き声で仲間とコミュニケーションを取ります。写真は、ケニアのサンブルで寄り添うチーターの母子です。この日をきっかけに、チーターが暮らす自然にも少し目を向けてみませんか。",
+                "Image": {
+                    "Url": "/th?id=OHR.CheetahLove_JA-JP7837288221_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CheetahLove_JA-JP7837288221_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "野生で生き続けるために",
+                "Title": "チーターの母子、サンブル、ケニア",
+                "Copyright": "© Andy Rouse/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=1.321212,37.201945;S9;サンブル、ケニア&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e5%9b%bd%e9%9a%9b%e3%83%81%e3%83%bc%e3%82%bf%e3%83%bc%e3%81%ae%e6%97%a5&form=hpcapt&filters=HpDate:\"20261203_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261204_CheetahLove"
+            },
+            "Ssd": "20261204",
+            "Name": "CheetahLove",
+            "Market": "JA-JP",
+            "Hash": "7837288221",
+            "FullDateString": "2026 年 12月 月 4 日"
+        }
+    },
+    {
         "startdate": "20261202",
         "fullstartdate": "202612021500",
         "enddate": "20261203",

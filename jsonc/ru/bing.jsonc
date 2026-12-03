@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261203",
+        "fullstartdate": "202612030800",
+        "enddate": "20261204",
+        "url": "/th?id=OHR.FicasBenghalensis_ROW3438820902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FicasBenghalensis_ROW3438820902",
+        "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=Ranthambore+National+Park&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_FicasBenghalensis%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "503493e3ee2b86115f614a3e9c0174d3",
+        "hsh": "9a77a37d04a9c34773aa525aba4ce692",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.",
+                "Image": {
+                    "Url": "/th?id=OHR.FicasBenghalensis_ROW3438820902_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FicasBenghalensis_ROW3438820902_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Indian banyan tree on arch ruin, Ranthambore National Park, India",
+                "Copyright": "© Vincent Grafhorst/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Ranthambore+National+Park&form=hpcapt&filters=HpDate:\"20261203_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261203_FicasBenghalensis"
+            },
+            "Ssd": "20261203",
+            "Name": "FicasBenghalensis",
+            "Market": "ROW",
+            "Hash": "3438820902",
+            "FullDateString": "3 дек. 2026 г."
+        }
+    },
+    {
         "startdate": "20261202",
         "fullstartdate": "202612020800",
         "enddate": "20261203",

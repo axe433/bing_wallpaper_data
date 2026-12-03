@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261203",
+        "fullstartdate": "202612030300",
+        "enddate": "20261204",
+        "url": "/th?id=OHR.FicasBenghalensis_PT-BR4607538254_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FicasBenghalensis_PT-BR4607538254",
+        "copyright": "Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=Parque+Nacional+de+Ranthambore&form=hpcapt&mkt=pt-br",
+        "title": "História pela raiz",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_FicasBenghalensis%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "503493e3ee2b86115f614a3e9c0174d3",
+        "hsh": "4aa784102225c831c642e07383d94a3e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Nas profundezas do Parque Nacional de Ranthambore, as figueiras-de-bengala criam raízes. Ao contrário de outras árvores que crescem a partir do solo, suas sementes brotam em galhos, construções ou ruínas, levadas até ali por aves que passam pelo local. Uma vez estabelecidas, suas raízes aéreas descem até o chão e engrossam aos poucos até se tornarem troncos que sustentam os galhos. Isso permite que essas figueiras se espalhem por áreas extensas, oferecendo frutos e abrigo à vida selvagem, além de uma sombra bem-vinda para as pessoas.",
+                "Image": {
+                    "Url": "/th?id=OHR.FicasBenghalensis_PT-BR4607538254_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FicasBenghalensis_PT-BR4607538254_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "História pela raiz",
+                "Title": "Figueira-de-bengala sobre ruína em arco, Parque Nacional de Ranthambore, Índia",
+                "Copyright": "© Vincent Grafhorst/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=27.304257,76.582332;S9;Parque Nacional de Ranthambore&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Parque+Nacional+de+Ranthambore&form=hpcapt&filters=HpDate:\"20261203_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261203_FicasBenghalensis"
+            },
+            "Ssd": "20261203",
+            "Name": "FicasBenghalensis",
+            "Market": "PT-BR",
+            "Hash": "4607538254",
+            "FullDateString": "3 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261202",
         "fullstartdate": "202612020300",
         "enddate": "20261203",

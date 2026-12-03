@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261202",
+        "fullstartdate": "202612022300",
+        "enddate": "20261203",
+        "url": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744",
+        "copyright": "Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde (© Vincent Grafhorst/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=Parc+national+de+Ranthambore&form=hpcapt&filters=HpDate%3a%2220261202_2300%22",
+        "title": "Les racines de l’Histoire",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "503493e3ee2b86115f614a3e9c0174d3",
+        "hsh": "b8976eae7c1d5128b35b0d0c73388b58",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Au cœur du parc national de Ranthambore, au nord-ouest de l’Inde, les banians poussent de manière originale. Leurs graines déposées par les oiseaux de passage germent sur les branches, les bâtiments ou les ruines. Leurs racines aériennes grandissent et descendent ensuite vers le sol, s’épaississant peu à peu pour former des troncs. Cela permet ainsi aux figuiers de s’étendre sur de vastes étendues, offrant des fruits et un abri à la faune sauvage, ainsi qu’une ombre bienvenue aux visiteurs.",
+                "Image": {
+                    "Url": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FicasBenghalensis_FR-FR8483922744_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Les racines de l'Histoire",
+                "Title": "Banyan indien sur une arche en ruines, Parc national de Ranthambore, Inde",
+                "Copyright": "© Vincent Grafhorst/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/27.304257,76.582332/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=27.304257,76.582332;S9;Parc national de Ranthambore&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261203_FicasBenghalensis\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Parc+national+de+Ranthambore&form=hpcapt&filters=HpDate:\"20261202_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261203_FicasBenghalensis"
+            },
+            "Ssd": "20261203",
+            "Name": "FicasBenghalensis",
+            "Market": "FR-FR",
+            "Hash": "8483922744",
+            "FullDateString": "3 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261201",
         "fullstartdate": "202612012300",
         "enddate": "20261202",
