@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261204",
+        "fullstartdate": "202612040300",
+        "enddate": "20261205",
+        "url": "/th?id=OHR.CheetahLove_PT-BR0231011800_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CheetahLove_PT-BR0231011800",
+        "copyright": "Fêmea de guepardo e filhote, Samburu, Quênia (© Andy Rouse/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=Dia+Internacional+do+Guepardo&form=hpcapt&mkt=pt-br",
+        "title": "Aqui, a mãe é o refúgio",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_CheetahLove%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "2d5dff7c73036fd7cb17d299863a2a31",
+        "hsh": "c71e976b27716632797c878f529934e9",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Os guepardos são os animais terrestres mais rápidos do mundo e têm um corpo perfeitamente adaptado à velocidade. Seus corpos esguios, garras semirretráteis, pernas longas e caudas compridas ajudam no equilíbrio, na tração e nas mudanças bruscas de direção. Eles conseguem acelerar de 0 a cerca de 97 km/h em apenas alguns segundos — mais rápido do que muitos carros esportivos. Os guepardos não rugem; em vez disso, se comunicam por meio de chilreios, ronronados, rosnados e ganidos, que podem ser ouvidos a quilômetros de distância. Por mais impressionantes que sejam, eles também estão entre os grandes felinos mais ameaçados do mundo.",
+                "Image": {
+                    "Url": "/th?id=OHR.CheetahLove_PT-BR0231011800_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CheetahLove_PT-BR0231011800_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Aqui, a mãe é o refúgio",
+                "Title": "Fêmea de guepardo e filhote, Samburu, Quênia",
+                "Copyright": "© Andy Rouse/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=1.321212,37.201945;S9;Samburu, Quênia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Dia+Internacional+do+Guepardo&form=hpcapt&filters=HpDate:\"20261204_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261204_CheetahLove"
+            },
+            "Ssd": "20261204",
+            "Name": "CheetahLove",
+            "Market": "PT-BR",
+            "Hash": "0231011800",
+            "FullDateString": "4 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261203",
         "fullstartdate": "202612030300",
         "enddate": "20261204",

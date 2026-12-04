@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261203",
+        "fullstartdate": "202612032300",
+        "enddate": "20261204",
+        "url": "/th?id=OHR.CheetahLove_DE-DE0745931439_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CheetahLove_DE-DE0745931439",
+        "copyright": "Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate%3a%2220261203_2300%22",
+        "title": "Schnell wie der Blitz",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261203_CheetahLove%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "2d5dff7c73036fd7cb17d299863a2a31",
+        "hsh": "80211b840569078bb4e2a5294cb9c570",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Als die schnellsten Landtiere der Welt sind Geparden auf Geschwindigkeit ausgelegt. Ihre schlanken Körper, halb einziehbaren Krallen sowie ihre langen Beine und Schwänze verleihen ihnen Gleichgewicht, Bodenhaftung und ermöglichen scharfe Kurven. Sie können in nur wenigen Sekunden von 0 auf 100 km/h beschleunigen – schneller als viele Sportwagen. Geparden brüllen nicht, sondern kommunizieren durch Zwitschern, Schnurren, Knurren und Jaulen, das man schon aus kilometerweiter Entfernung hören kann. Trotz ihrer erstaunlichen Fähigkeiten gehören Geparden zu den am stärksten gefährdeten Großkatzen der Welt.",
+                "Image": {
+                    "Url": "/th?id=OHR.CheetahLove_DE-DE0745931439_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CheetahLove_DE-DE0745931439_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Schnell wie der Blitz",
+                "Title": "Gepardenweibchen mit Jungtier, Samburu, Kenia",
+                "Copyright": "© Andy Rouse/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/1.321212,37.201945/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=1.321212,37.201945;S9;Samburu, Kenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261204_CheetahLove\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Internationaler+Tag+des+Geparden&form=hpcapt&filters=HpDate:\"20261203_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261204_CheetahLove"
+            },
+            "Ssd": "20261204",
+            "Name": "CheetahLove",
+            "Market": "DE-DE",
+            "Hash": "0745931439",
+            "FullDateString": "4. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261202",
         "fullstartdate": "202612022300",
         "enddate": "20261203",
