@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261204",
+        "fullstartdate": "202612042300",
+        "enddate": "20261205",
+        "url": "/th?id=OHR.SanibelMangroves_FR-FR5951256915_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.SanibelMangroves_FR-FR5951256915",
+        "copyright": "Mangroves sur l’île de Sanibel, Floride, États-Unis (© Diana Robinson Photography/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate%3a%2220261204_2300%22",
+        "title": "Entre plage et mangrove",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261204_SanibelMangroves%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d23bf00dc1dc5432cfd4a22c3b762532",
+        "hsh": "3ca1036e27e2046cac1e46abe41677fc",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Près de la plage de Bowman, ce canal paisible serpente à travers la mangrove. Sa végétation dense favorise la stabilisation du rivage et filtre l'eau qui s’écoule. Son système racinaire complexe offre un habitat précieux aux poissons, aux alligators et, parfois, aux lamantins, tout en protégeant les côtes de l'érosion, des vagues et des tempêtes. Les branches au-dessus de l'eau abritent des oiseaux tels que des balbuzards, des hérons et des aigrettes. Sur l'image, le canal reflète des nuances de rose, de violet et de bleu qui colorent le ciel, offrant une vision sereine du littoral de la Floride.",
+                "Image": {
+                    "Url": "/th?id=OHR.SanibelMangroves_FR-FR5951256915_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.SanibelMangroves_FR-FR5951256915_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Entre plage et mangrove",
+                "Title": "Mangroves sur l’île de Sanibel, Floride, États-Unis",
+                "Copyright": "© Diana Robinson Photography/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.459567,-82.156509/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=26.459567,-82.156509;S9;Île de Sanibel&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261205_SanibelMangroves\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=canal+dans+mangrove+bowman%27s+beach+sanibel&form=hpcapt&filters=HpDate:\"20261204_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261205_SanibelMangroves"
+            },
+            "Ssd": "20261205",
+            "Name": "SanibelMangroves",
+            "Market": "FR-FR",
+            "Hash": "5951256915",
+            "FullDateString": "5 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261203",
         "fullstartdate": "202612032300",
         "enddate": "20261204",
