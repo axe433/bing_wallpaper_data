@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261206",
+        "fullstartdate": "202612060300",
+        "enddate": "20261207",
+        "url": "/th?id=OHR.BlueDanube_PT-BR5392580478_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlueDanube_PT-BR5392580478",
+        "copyright": "Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria (© ZoltanGabor/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Basti%C3%A3o+dos+pescadores&form=hpcapt&mkt=pt-br",
+        "title": "Cadê o príncipe dessa vista?",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261206_BlueDanube%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4c74a41b6d387b8f5bed0097c734e8f6",
+        "hsh": "b702b0ead2aaefb7fa67b7b0a0cb2ccb",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Erguido no alto, acima do rio Danúbio, o Bastião dos Pescadores oferece vistas panorâmicas de Budapeste a partir do histórico Distrito do Castelo de Buda, que integra um Patrimônio Mundial da UNESCO. Construído entre 1895 e 1902 para celebrar o milésimo aniversário do Estado húngaro, o monumento, inspirado na arquitetura medieval, possui sete torres que simbolizam os chefes magiares associados à fundação da Hungria, em 895. Na imagem de hoje, as torres de pedra do Bastião, que parecem saídas de um conto de fadas, contemplam o sinuoso Danúbio em direção ao imponente edifício do Parlamento Húngaro, enquanto o restante de Budapeste brilha sob um céu colorido ao entardecer, criando um panorama de atmosfera cinematográfica e quase onírica.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlueDanube_PT-BR5392580478_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlueDanube_PT-BR5392580478_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Cadê o príncipe dessa vista?",
+                "Title": "Bastião dos Pescadores com vista para o rio Danúbio, Budapeste, Hungria",
+                "Copyright": "© ZoltanGabor/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=47.502151,19.034719;S9;Bastião dos Pescadores, Budapeste&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Basti%c3%a3o+dos+pescadores&form=hpcapt&filters=HpDate:\"20261206_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261206_BlueDanube"
+            },
+            "Ssd": "20261206",
+            "Name": "BlueDanube",
+            "Market": "PT-BR",
+            "Hash": "5392580478",
+            "FullDateString": "6 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261205",
         "fullstartdate": "202612050300",
         "enddate": "20261206",

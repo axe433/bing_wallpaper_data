@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261205",
+        "fullstartdate": "202612052300",
+        "enddate": "20261206",
+        "url": "/th?id=OHR.BlueDanube_IT-IT2541102273_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlueDanube_IT-IT2541102273",
+        "copyright": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria (© ZoltanGabor/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=bastione+dei+pescatori&form=hpcapt",
+        "title": "Un panorama da fiaba",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4c74a41b6d387b8f5bed0097c734e8f6",
+        "hsh": "0d0a7cae58a62074d1586cdebf0a14ed",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Dall’alto del Castello di Buda, patrimonio UNESCO, il Bastione dei Pescatori offre una vista mozzafiato sulla città di Budapest. Costruito tra il 1895 e il 1902 per celebrare il millennio dello Stato ungherese, il castello richiama l’architettura medievale con sette torri dedicate ai capi delle tribù magiare, legati alla fondazione dell’Ungheria nell’895. Nell’immagine di oggi, le fiabesche torri di pietra sovrastano il Danubio, oltre il quale si staglia il Palazzo del Parlamento, mentre la città si tinge dei colori della sera creando un panorama da sogno.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlueDanube_IT-IT2541102273_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlueDanube_IT-IT2541102273_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Un panorama da fiaba",
+                "Title": "Bastione dei Pescatori sul Danubio, Budapest, Ungheria",
+                "Copyright": "© ZoltanGabor/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=47.502151,19.034719;S9;Bastione dei Pescatori, Budapest, Ungheria&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=bastione+dei+pescatori&form=hpcapt&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261206_BlueDanube"
+            },
+            "Ssd": "20261206",
+            "Name": "BlueDanube",
+            "Market": "IT-IT",
+            "Hash": "2541102273",
+            "FullDateString": "6 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261204",
         "fullstartdate": "202612042300",
         "enddate": "20261205",

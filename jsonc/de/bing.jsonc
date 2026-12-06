@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261205",
+        "fullstartdate": "202612052300",
+        "enddate": "20261206",
+        "url": "/th?id=OHR.BlueDanube_DE-DE4416388051_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlueDanube_DE-DE4416388051",
+        "copyright": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Fischerbastei&form=hpcapt&filters=HpDate%3a%2220261205_2300%22",
+        "title": "Ein Panorama wie aus dem Bilderbuch",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261205_BlueDanube%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "4c74a41b6d387b8f5bed0097c734e8f6",
+        "hsh": "a6cd33d86b6b6ebee67d76cd114a913f",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Hoch über der Donau thront die Fischerbastei im historischen Burgviertel in Buda, das zum UNESCO-Weltkulturerbe gehört. Von hier aus genießt man einen atemberaubenden Blick über ganz Budapest. Das mittelalterlich anmutende Bauwerk wurde zwischen 1895 und 1902 anlässlich des tausendjährigen Jubiläums des ungarischen Staates erbaut. Die Bastei besteht aus sieben Türmen, welche die sieben Stammesführer der Magyaren symbolisieren, die Ungarn 895 gegründet haben. Auf dem heutigen Bild blicken die märchenhaften Steintürme auf die schöne blaue Donau und das imposante ungarische Parlamentsgebäude hinab, während die Stadt dahinter in sanftes Abendlicht getaucht ist.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlueDanube_DE-DE4416388051_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlueDanube_DE-DE4416388051_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Ein Panorama wie aus dem Bilderbuch",
+                "Title": "Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn",
+                "Copyright": "© ZoltanGabor/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.502151,19.034719/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=47.502151,19.034719;S9;Fischerbastei, Budapest, Ungarn&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261206_BlueDanube\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Fischerbastei&form=hpcapt&filters=HpDate:\"20261205_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261206_BlueDanube"
+            },
+            "Ssd": "20261206",
+            "Name": "BlueDanube",
+            "Market": "DE-DE",
+            "Hash": "4416388051",
+            "FullDateString": "6. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261204",
         "fullstartdate": "202612042300",
         "enddate": "20261205",
