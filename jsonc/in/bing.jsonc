@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261206",
+        "fullstartdate": "202612061830",
+        "enddate": "20261207",
+        "url": "/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BNPsunrise_EN-IN9408285419",
+        "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate%3a%2220261206_1830%22",
+        "title": "Beauty in Banff",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261206_BNPsunrise%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d3be3a07e38de4afe888f97d46701701",
+        "hsh": "75f1fda3da4e688ba2e5782ab543f0a0",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
+                "Image": {
+                    "Url": "/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BNPsunrise_EN-IN9408285419_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Beauty in Banff",
+                "Title": "Moraine Lake, Banff National Park, Canada",
+                "Copyright": "© sara_winter/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/51.322564,-116.18616/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=51.322564,-116.18616;S9;Moraine Lake, Banff National Park&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_BNPsunrise\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate:\"20261206_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261207_BNPsunrise"
+            },
+            "Ssd": "20261207",
+            "Name": "BNPsunrise",
+            "Market": "EN-IN",
+            "Hash": "9408285419",
+            "FullDateString": "7 Dec, 2026"
+        }
+    },
+    {
         "startdate": "20261205",
         "fullstartdate": "202612051830",
         "enddate": "20261206",

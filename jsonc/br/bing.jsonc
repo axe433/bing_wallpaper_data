@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261207",
+        "fullstartdate": "202612070300",
+        "enddate": "20261208",
+        "url": "/th?id=OHR.BNPsunrise_PT-BR1172546843_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BNPsunrise_PT-BR1172546843",
+        "copyright": "Lago Moraine, Parque Nacional de Banff, Canadá (© sara_winter/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Lago+Moraine+Parque+Nacional+de+Banff&form=hpcapt&mkt=pt-br",
+        "title": "Banff, para tudo e olha!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_BNPsunrise%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d3be3a07e38de4afe888f97d46701701",
+        "hsh": "730f96cc3bba48a008246ba760ccc0c5",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Situado entre os picos escarpados do Parque Nacional de Banff, o Lago Moraine é uma das paisagens montanhosas mais impressionantes do Canadá. Suas águas de um intenso tom turquesa são alimentadas por geleiras e cercadas pelos cumes imponentes do Vale dos Dez Picos. A cor característica do lago vem de finas partículas de rocha transportadas pela água do degelo glacial, que dispersam a luz do sol. Às margens, florestas de coníferas emolduram a paisagem, enquanto trilhas oferecem diferentes perspectivas das Montanhas Rochosas Canadenses ao redor. É um cenário moldado pelo gelo, pela pedra e pelo tempo.",
+                "Image": {
+                    "Url": "/th?id=OHR.BNPsunrise_PT-BR1172546843_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BNPsunrise_PT-BR1172546843_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Banff, para tudo e olha!",
+                "Title": "Lago Moraine, Parque Nacional de Banff, Canadá",
+                "Copyright": "© sara_winter/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/51.322564,-116.18616/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=51.322564,-116.18616;S9;Lago Moraine, Parque Nacional de Banff&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_BNPsunrise\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Lago+Moraine+Parque+Nacional+de+Banff&form=hpcapt&filters=HpDate:\"20261207_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261207_BNPsunrise"
+            },
+            "Ssd": "20261207",
+            "Name": "BNPsunrise",
+            "Market": "PT-BR",
+            "Hash": "1172546843",
+            "FullDateString": "7 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261206",
         "fullstartdate": "202612060300",
         "enddate": "20261207",
