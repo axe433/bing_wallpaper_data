@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261207",
+        "fullstartdate": "202612072300",
+        "enddate": "20261208",
+        "url": "/th?id=OHR.LaplandTree_FR-FR7446657806_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LaplandTree_FR-FR7446657806",
+        "copyright": "Forêt sous les aurores boréales, Levi, Laponie, Finlande  (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=aurore+polaire&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+        "title": "Danse des aurores boréales",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "1969ea561e710dc2a4baf1462afbe2f9",
+        "hsh": "2e878bcd47e144d289a3fd70de497b55",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Au nord du cercle polaire arctique, la Laponie finlandaise connaît de longues nuits hivernales qui offrent une toile de fond idéale aux merveilleuses aurores boréales. Ce spectacle céleste nocturne se produit sous l'effet de la collision des particules solaires avec des gaz présents dans la haute atmosphère terrestre. Dans cette région, il est possible de l'observer environ 200 nuits par an. Les forêts de conifères recouvertes de neige abritent également l'un des symboles les plus emblématiques de la saison : le sapin de Noël.",
+                "Image": {
+                    "Url": "/th?id=OHR.LaplandTree_FR-FR7446657806_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LaplandTree_FR-FR7446657806_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Danse des aurores boréales",
+                "Title": "Forêt sous les aurores boréales, Levi, Laponie, Finlande",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.783147,24.867787/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=67.783147,24.867787;S9;Levi, Laponie&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=aurore+polaire&form=hpcapt&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261208_LaplandTree"
+            },
+            "Ssd": "20261208",
+            "Name": "LaplandTree",
+            "Market": "FR-FR",
+            "Hash": "7446657806",
+            "FullDateString": "8 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261206",
         "fullstartdate": "202612062300",
         "enddate": "20261207",

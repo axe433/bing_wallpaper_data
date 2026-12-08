@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261207",
+        "fullstartdate": "202612072300",
+        "enddate": "20261208",
+        "url": "/th?id=OHR.LaplandTree_ES-ES9019504366_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LaplandTree_ES-ES9019504366",
+        "copyright": "Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Levi+Laponia+Finlandia&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+        "title": "La danza de la aurora boreal",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "1969ea561e710dc2a4baf1462afbe2f9",
+        "hsh": "707b586c12682a15fb0cfbb336c2c89f",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Al norte del círculo polar ártico, la Laponia finlandesa vive largas noches de invierno que ofrecen un lienzo oscuro para la maravillosa aurora boreal. Este espectáculo del cielo nocturno se produce cuando partículas solares cargadas chocan con los gases de la atmósfera superior de la Tierra, y puede verse unas 200 noches al año en esta región. Sus bosques de hoja perenne cubiertos de nieve albergan también uno de los símbolos más familiares de la temporada: el árbol de Navidad. En la imagen de hoy, brillantes cintas verdes recorren el cielo nocturno sobre un árbol de hoja perenne solitario y cargado de nieve en Levi, creando una escena invernal que parece sacada de una bola de nieve.",
+                "Image": {
+                    "Url": "/th?id=OHR.LaplandTree_ES-ES9019504366_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LaplandTree_ES-ES9019504366_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "La danza de la aurora boreal",
+                "Title": "Bosque cubierto de nieve bajo la aurora boreal, Levi, Laponia, Finlandia",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.783147,24.867787/8?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=67.783147,24.867787;S9;Levi, Laponia finlandesa&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Levi+Laponia+Finlandia&form=hpcapt&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261208_LaplandTree"
+            },
+            "Ssd": "20261208",
+            "Name": "LaplandTree",
+            "Market": "ES-ES",
+            "Hash": "9019504366",
+            "FullDateString": "8 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261206",
         "fullstartdate": "202612062300",
         "enddate": "20261207",

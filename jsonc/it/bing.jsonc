@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261207",
+        "fullstartdate": "202612072300",
+        "enddate": "20261208",
+        "url": "/th?id=OHR.LaplandTree_IT-IT4171627670_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LaplandTree_IT-IT4171627670",
+        "copyright": "Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=foresta+alberi+aurora+boreale&form=hpcapt",
+        "title": "La magia dell’aurora boreale",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "1969ea561e710dc2a4baf1462afbe2f9",
+        "hsh": "90311c7f7ae2f384b8374270a295357e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "A nord del Circolo Polare Artico, le lunghe notti della Lapponia diventano il palcoscenico ideale per l’aurora boreale. Uno spettacolo incredibile, visibile per circa 200 notti all’anno, che si scatena quando il vento solare incontra i gas dell’alta atmosfera terrestre. I boschi di sempreverdi si vestono di neve, evocando uno dei simboli più amati delle feste: l’albero di Natale. Nell’immagine di oggi, a Levi, nastri di luce verde illuminano un abete solitario, in uno scenario magico che ricorda una palla di vetro natalizia.",
+                "Image": {
+                    "Url": "/th?id=OHR.LaplandTree_IT-IT4171627670_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LaplandTree_IT-IT4171627670_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "La magia dell'aurora boreale",
+                "Title": "Aurora boreale, foresta innevata a Levi, Lapponia, Finlandia",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.783147,24.867787/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=67.783147,24.867787;S9;Levi, Finlandia, Lapponia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=foresta+alberi+aurora+boreale&form=hpcapt&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261208_LaplandTree"
+            },
+            "Ssd": "20261208",
+            "Name": "LaplandTree",
+            "Market": "IT-IT",
+            "Hash": "4171627670",
+            "FullDateString": "8 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261206",
         "fullstartdate": "202612062300",
         "enddate": "20261207",

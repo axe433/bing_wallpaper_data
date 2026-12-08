@@ -1,5 +1,103 @@
 [
     {
+        "startdate": "20261208",
+        "fullstartdate": "202612080800",
+        "enddate": "20261209",
+        "url": "/th?id=OHR.LaplandTree_ROW9085813836_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LaplandTree_ROW9085813836",
+        "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Finnish+Lapland&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_LaplandTree%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "1969ea561e710dc2a4baf1462afbe2f9",
+        "hsh": "62a69b69e111e36572d1074b233bbb10",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe.",
+                "Image": {
+                    "Url": "/th?id=OHR.LaplandTree_ROW9085813836_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LaplandTree_ROW9085813836_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Finnish+Lapland&form=hpcapt&filters=HpDate:\"20261208_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261208_LaplandTree"
+            },
+            "Ssd": "20261208",
+            "Name": "LaplandTree",
+            "Market": "ROW",
+            "Hash": "9085813836",
+            "FullDateString": "8. Dec rrrr"
+        }
+    },
+    {
+        "startdate": "20261207",
+        "fullstartdate": "202612070800",
+        "enddate": "20261208",
+        "url": "/th?id=OHR.BNPsunrise_ROW9591741388_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BNPsunrise_ROW9591741388",
+        "copyright": "Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_BNPsunrise%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d3be3a07e38de4afe888f97d46701701",
+        "hsh": "df279560ff4a17124263d3ee6723d6af",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Set among the rugged peaks of Banff National Park, Moraine Lake is one of Canada's most striking mountain landscapes. Nestled in the Valley of the Ten Peaks, the lake owes its turquoise colour to the fine rock particles suspended in its glacial meltwater. They scatter the sunlight when it hits, reflecting blue-green wavelengths. From the shoreline, forests of spruce and fir frame the view, while hiking trails offer different perspectives of the surrounding Canadian Rockies.",
+                "Image": {
+                    "Url": "/th?id=OHR.BNPsunrise_ROW9591741388_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BNPsunrise_ROW9591741388_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Moraine Lake, Banff National Park, Canada",
+                "Copyright": "© sara_winter/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261207_BNPsunrise\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Moraine+Lake+Banff+National+Park&form=hpcapt&filters=HpDate:\"20261207_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261207_BNPsunrise"
+            },
+            "Ssd": "20261207",
+            "Name": "BNPsunrise",
+            "Market": "ROW",
+            "Hash": "9591741388",
+            "FullDateString": "7. Dec rrrr"
+        }
+    },
+    {
         "startdate": "20261206",
         "fullstartdate": "202612060800",
         "enddate": "20261207",

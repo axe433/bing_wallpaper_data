@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261207",
+        "fullstartdate": "202612072300",
+        "enddate": "20261208",
+        "url": "/th?id=OHR.LaplandTree_DE-DE5492760380_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LaplandTree_DE-DE5492760380",
+        "copyright": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Nordlichter&form=hpcapt&filters=HpDate%3a%2220261207_2300%22",
+        "title": "Tanz der Nordlichter",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261207_LaplandTree%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "1969ea561e710dc2a4baf1462afbe2f9",
+        "hsh": "013f612bbdb200c544bec3ff57bc37d8",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Nördlich des Polarkreises sorgen lange Winternächte im finnischen Lappland für eine dunkle Bühne, auf der sich die faszinierenden Nordlichter perfekt in Szene setzen können. Dieses spektakuläre Naturschauspiel zeigt sich an etwa 200 Nächten im Jahr, wenn geladene Sonnenpartikel auf Gase in der oberen Erdatmosphäre treffen. Die schneebedeckten Nadelwälder beherbergen zudem eines der bekanntesten Symbole dieser Jahreszeit: den Weihnachtsbaum. Auf dem heutigen Bild ziehen leuchtend grüne Lichtstreifen am Nachthimmel über einen schneebedeckten Tannenbaum in Levi und schaffen eine winterliche Szene, die direkt aus einer Schneekugel stammen könnte – ein passender Anblick für die Adventzeit.",
+                "Image": {
+                    "Url": "/th?id=OHR.LaplandTree_DE-DE5492760380_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LaplandTree_DE-DE5492760380_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Tanz der Nordlichter",
+                "Title": "Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.783147,24.867787/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=67.783147,24.867787;S9;Levi, Lappland, Finnland&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261208_LaplandTree\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Nordlichter&form=hpcapt&filters=HpDate:\"20261207_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261208_LaplandTree"
+            },
+            "Ssd": "20261208",
+            "Name": "LaplandTree",
+            "Market": "DE-DE",
+            "Hash": "5492760380",
+            "FullDateString": "8. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261206",
         "fullstartdate": "202612062300",
         "enddate": "20261207",
