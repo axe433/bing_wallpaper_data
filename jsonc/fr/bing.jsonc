@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261208",
+        "fullstartdate": "202612082300",
+        "enddate": "20261209",
+        "url": "/th?id=OHR.TempleApollo_FR-FR8010902694_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TempleApollo_FR-FR8010902694",
+        "copyright": "Temple d'Apollon à Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Temple+d%27Apollon+Antalya&form=hpcapt&filters=HpDate%3a%2220261208_2300%22",
+        "title": "Éclat doré de l’Histoire",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261208_TempleApollo%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "480fcf3e7739e47c328bd735004f3098",
+        "hsh": "541e17015be782c7fc7e71367ff725b2",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "À Antalya, sur la côte méditerranéenne, le temple d'Apollon accueille les visiteurs depuis près de 2000 ans. Faisant autrefois partie de la colonie gréco-romaine de Side, les colonnes et les ruines encore visibles du temple constituent aujourd'hui un témoignage saisissant des civilisations qui ont façonné cette ville portuaire.",
+                "Image": {
+                    "Url": "/th?id=OHR.TempleApollo_FR-FR8010902694_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TempleApollo_FR-FR8010902694_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Éclat doré de l'Histoire",
+                "Title": "Temple d'Apollon à Side, Antalya, Türkiye",
+                "Copyright": "© ozgurdonmaz/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/36.763991,31.386588/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=36.763991,31.386588;S9;Temple d’Apollon, Side&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261209_TempleApollo\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Temple+d%27Apollon+Antalya&form=hpcapt&filters=HpDate:\"20261208_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261209_TempleApollo"
+            },
+            "Ssd": "20261209",
+            "Name": "TempleApollo",
+            "Market": "FR-FR",
+            "Hash": "8010902694",
+            "FullDateString": "9 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261207",
         "fullstartdate": "202612072300",
         "enddate": "20261208",

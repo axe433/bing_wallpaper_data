@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261209",
+        "fullstartdate": "202612090500",
+        "enddate": "20261210",
+        "url": "/th?id=OHR.TempleApollo_EN-CA6572201079_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TempleApollo_EN-CA6572201079",
+        "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate%3a%2220261209_0500%22",
+        "title": "The golden glow of history",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_TempleApollo%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "480fcf3e7739e47c328bd735004f3098",
+        "hsh": "7543b5df652e7c17a5bf40c393469598",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "On the Mediterranean coast in Antalya, Türkiye, the ancient Temple of Apollo has welcomed visitors for nearly 2,000 years. Once part of the Greco-Roman settlement of Side, the temple's surviving columns and ruins stand today as a striking reminder of the civilizations that shaped this port city. Built around 150 CE and dedicated to the god of music, harmony and light, the Roman temple remains one of the area's notable historical attractions. In today's image, centuries-old stone glows beneath golden lights and a dusky blue sky, creating a moody meeting of past and present.",
+                "Image": {
+                    "Url": "/th?id=OHR.TempleApollo_EN-CA6572201079_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TempleApollo_EN-CA6572201079_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "The golden glow of history",
+                "Title": "Temple of Apollo in Side, Antalya, Türkiye",
+                "Copyright": "© ozgurdonmaz/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/36.763991,31.386588/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=36.763991,31.386588;S9;Temple of Apollo, Side, Antalya, Türkiye&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261209_TempleApollo\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Temple+of+Apollo+Antalya&form=hpcapt&filters=HpDate:\"20261209_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261209_TempleApollo"
+            },
+            "Ssd": "20261209",
+            "Name": "TempleApollo",
+            "Market": "EN-CA",
+            "Hash": "6572201079",
+            "FullDateString": "Dec 9, 2026"
+        }
+    },
+    {
         "startdate": "20261208",
         "fullstartdate": "202612080500",
         "enddate": "20261209",
