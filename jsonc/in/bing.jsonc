@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261209",
+        "fullstartdate": "202612091830",
+        "enddate": "20261210",
+        "url": "/th?id=OHR.CheshireDeer_EN-IN0057116297_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CheshireDeer_EN-IN0057116297",
+        "copyright": "Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)",
+        "copyrightlink": "https://www.bing.com/search?q=fallow+deer&form=hpcapt&filters=HpDate%3a%2220261209_1830%22",
+        "title": "Breath of the wild",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261209_CheshireDeer%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "5d53a03b16df939a3ccf9cc0b71101bc",
+        "hsh": "7508c06b22cfc0a010c38c03526bd1a7",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Tucked among the woodlands of north-west England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognised by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in colour, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands and parks.",
+                "Image": {
+                    "Url": "/th?id=OHR.CheshireDeer_EN-IN0057116297_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CheshireDeer_EN-IN0057116297_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Breath of the wild",
+                "Title": "Fallow deer at dawn, Cheshire, England",
+                "Copyright": "© Ben Hall/Nature Picture Library",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.238113,-2.534574/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=53.238113,-2.534574;S9;Cheshire, England&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261210_CheshireDeer\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=fallow+deer&form=hpcapt&filters=HpDate:\"20261209_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261210_CheshireDeer"
+            },
+            "Ssd": "20261210",
+            "Name": "CheshireDeer",
+            "Market": "EN-IN",
+            "Hash": "0057116297",
+            "FullDateString": "10 Dec, 2026"
+        }
+    },
+    {
         "startdate": "20261208",
         "fullstartdate": "202612081830",
         "enddate": "20261209",
