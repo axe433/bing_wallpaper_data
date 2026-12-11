@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261210",
+        "fullstartdate": "202612102300",
+        "enddate": "20261211",
+        "url": "/th?id=OHR.ChoptaTrek_ES-ES7532553846_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ChoptaTrek_ES-ES7532553846",
+        "copyright": "Vista panorámica de los picos del Himalaya desde Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=d%C3%ADa+internacional+de+las+monta%C3%B1as&form=hpcapt&filters=HpDate%3a%2220261210_2300%22",
+        "title": "Celebrando a los gigantes de la naturaleza",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "cf90794c6be49107f3943d7b2997eed9",
+        "hsh": "50152d7066e6e2706f98ab085ec9d8b9",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Bienvenidos al Himalaya, hogar de algunas de las cumbres más altas del mundo y de más de 50 millones de personas. Esta cordillera se extiende a lo largo de unos 2400 km por cinco países, y sus temperaturas van desde los climas tropicales de las estribaciones hasta las gélidas e inhóspitas cimas del Everest y el K2. Este espectacular macizo es también el origen de importantes ríos y de miles de glaciares. Pero, con el cambio climático, los glaciares se están derritiendo y los lagos glaciares son cada vez más inestables, lo que supone nuevos peligros para las comunidades de montaña.",
+                "Image": {
+                    "Url": "/th?id=OHR.ChoptaTrek_ES-ES7532553846_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ChoptaTrek_ES-ES7532553846_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Celebrando a los gigantes de la naturaleza",
+                "Title": "Vista panorámica de los picos del Himalaya desde Chopta, Uttarakhand, India",
+                "Copyright": "© anand purohit/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=d%c3%ada+internacional+de+las+monta%c3%b1as&form=hpcapt&filters=HpDate:\"20261210_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261211_ChoptaTrek"
+            },
+            "Ssd": "20261211",
+            "Name": "ChoptaTrek",
+            "Market": "ES-ES",
+            "Hash": "7532553846",
+            "FullDateString": "11 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261209",
         "fullstartdate": "202612092300",
         "enddate": "20261210",

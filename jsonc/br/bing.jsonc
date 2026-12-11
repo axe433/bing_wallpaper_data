@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261211",
+        "fullstartdate": "202612110300",
+        "enddate": "20261212",
+        "url": "/th?id=OHR.ChoptaTrek_PT-BR5670615488_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ChoptaTrek_PT-BR5670615488",
+        "copyright": "Vista panorâmica dos picos do Himalaia a partir de Chopta, Uttarakhand, Índia (© anand purohit/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Dia+Internacional+das+Montanhas&form=hpcapt&mkt=pt-br",
+        "title": "A natureza pensa grande",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_ChoptaTrek%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "cf90794c6be49107f3943d7b2997eed9",
+        "hsh": "7148dff112cc3b18da3ca16348d54a01",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Bem-vindo ao Himalaia, lar de alguns dos picos mais altos do mundo e de mais de 50 milhões de pessoas. Estendendo-se por cerca de 2.400 quilômetros ao longo de cinco países, a cordilheira apresenta desde climas tropicais em suas encostas mais baixas até os picos gelados e inóspitos do Everest e do K2. Essa impressionante cadeia de montanhas também dá origem a grandes rios e abriga milhares de geleiras. Mas, com as mudanças climáticas, essas geleiras estão derretendo e os lagos glaciais estão se tornando mais instáveis, trazendo novos perigos para as comunidades que vivem nas montanhas.",
+                "Image": {
+                    "Url": "/th?id=OHR.ChoptaTrek_PT-BR5670615488_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ChoptaTrek_PT-BR5670615488_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "A natureza pensa grande",
+                "Title": "Vista panorâmica dos picos do Himalaia a partir de Chopta, Uttarakhand, Índia",
+                "Copyright": "© anand purohit/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Dia+Internacional+das+Montanhas&form=hpcapt&filters=HpDate:\"20261211_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261211_ChoptaTrek"
+            },
+            "Ssd": "20261211",
+            "Name": "ChoptaTrek",
+            "Market": "PT-BR",
+            "Hash": "5670615488",
+            "FullDateString": "11 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261210",
         "fullstartdate": "202612100300",
         "enddate": "20261211",

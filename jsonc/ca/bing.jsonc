@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261211",
+        "fullstartdate": "202612110500",
+        "enddate": "20261212",
+        "url": "/th?id=OHR.ChoptaTrek_EN-CA2992250070_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ChoptaTrek_EN-CA2992250070",
+        "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261211_0500%22",
+        "title": "Celebrating nature's giants",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_ChoptaTrek%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "cf90794c6be49107f3943d7b2997eed9",
+        "hsh": "e372aa366c769050ca25e56e51c1420e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "The Himalayas, stretching about 2,400 kilometres across Asia, are home to some of the world's highest peaks and support the lives of more than 50 million people. These mountains feed major river systems and contain thousands of glaciers, making them vital to communities both near and far. However, rising temperatures are accelerating glacier melt and increasing the risk of unstable glacial lakes, posing growing challenges for mountain regions. On International Mountain Day, we celebrate the beauty and importance of these remarkable peaks while recognizing the need to protect them. Today's image captures the final rays of sunlight illuminating the Garhwal Himalayas near Chopta, in the northern Indian state of Uttarakhand.",
+                "Image": {
+                    "Url": "/th?id=OHR.ChoptaTrek_EN-CA2992250070_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ChoptaTrek_EN-CA2992250070_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Celebrating nature's giants",
+                "Title": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India",
+                "Copyright": "© anand purohit/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=international+mountain+day&form=hpcapt&filters=HpDate:\"20261211_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261211_ChoptaTrek"
+            },
+            "Ssd": "20261211",
+            "Name": "ChoptaTrek",
+            "Market": "EN-CA",
+            "Hash": "2992250070",
+            "FullDateString": "Dec 11, 2026"
+        }
+    },
+    {
         "startdate": "20261210",
         "fullstartdate": "202612100500",
         "enddate": "20261211",

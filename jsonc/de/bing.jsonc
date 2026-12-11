@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261210",
+        "fullstartdate": "202612102300",
+        "enddate": "20261211",
+        "url": "/th?id=OHR.ChoptaTrek_DE-DE6079611070_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ChoptaTrek_DE-DE6079611070",
+        "copyright": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Internationaler+Tag+der+Berge&form=hpcapt&filters=HpDate%3a%2220261210_2300%22",
+        "title": "Giganten der Natur",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "cf90794c6be49107f3943d7b2997eed9",
+        "hsh": "14d806bd2c07417a11feadd34e43fbcd",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Willkommen im Himalaya, Heimat der höchsten Gipfel der Welt und von mehr als 50 Millionen Menschen. Die Bergkette erstreckt sich über eine Länge von rund 2.400 Kilometern durch fünf Länder und reicht vom tropischen Klima der Ausläufer bis hin zu den unwirtlichen, vereisten Gipfeln des Everest und des K2. Dieses eindrucksvolle Gebirge ist zudem die Quelle großer Flüsse und Tausender Gletscher. Doch durch den Klimawandel schmelzen diese Gletscher und die Gletscherseen werden zunehmend instabil, was neue Gefahren für die Bewohner der Region mit sich bringt.",
+                "Image": {
+                    "Url": "/th?id=OHR.ChoptaTrek_DE-DE6079611070_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ChoptaTrek_DE-DE6079611070_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Giganten der Natur",
+                "Title": "Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien",
+                "Copyright": "© Anand Purohit/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Internationaler+Tag+der+Berge&form=hpcapt&filters=HpDate:\"20261210_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261211_ChoptaTrek"
+            },
+            "Ssd": "20261211",
+            "Name": "ChoptaTrek",
+            "Market": "DE-DE",
+            "Hash": "6079611070",
+            "FullDateString": "11. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261209",
         "fullstartdate": "202612092300",
         "enddate": "20261210",

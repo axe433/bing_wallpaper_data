@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261210",
+        "fullstartdate": "202612102300",
+        "enddate": "20261211",
+        "url": "/th?id=OHR.ChoptaTrek_IT-IT6064668741_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ChoptaTrek_IT-IT6064668741",
+        "copyright": "Vette dell’Himalaya viste da Chopta, Uttarakhand, India (© anand purohit/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Giornata+Internazionale+della+Montagna&form=hpcapt",
+        "title": "Giganti a rischio",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "cf90794c6be49107f3943d7b2997eed9",
+        "hsh": "98daf6cdeb2625036d4701a7e7534afb",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Benvenuti sull’Himalaya, terra di vette maestose dove vivono oltre 50 milioni di persone. Questa imponente catena montuosa attraversa cinque Paesi, estendendosi tra le aree tropicali alle sue pendici e le cime ghiacciate dell’Everest e del K2, le più alte del mondo. Qui, si trovano fiumi copiosi e migliaia di ghiacciai, oggi minacciati dal cambiamento climatico, che mette a rischio le comunità locali. Nella Giornata Internazionale della Montagna, celebriamo questi giganti della natura, ricordando l’importanza di proteggerli. Nell’immagine, scattata da Chopta, nello Stato indiano dell’Uttarakhand, gli ultimi raggi del sole illuminano le spettacolari vette Garhwal dell’Himalaya, prima che cali silenziosamente la notte.",
+                "Image": {
+                    "Url": "/th?id=OHR.ChoptaTrek_IT-IT6064668741_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ChoptaTrek_IT-IT6064668741_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Giganti a rischio",
+                "Title": "Vette dell’Himalaya viste da Chopta, Uttarakhand, India",
+                "Copyright": "© anand purohit/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Giornata+Internazionale+della+Montagna&form=hpcapt&filters=HpDate:\"20261210_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261211_ChoptaTrek"
+            },
+            "Ssd": "20261211",
+            "Name": "ChoptaTrek",
+            "Market": "IT-IT",
+            "Hash": "6064668741",
+            "FullDateString": "11 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261209",
         "fullstartdate": "202612092300",
         "enddate": "20261210",

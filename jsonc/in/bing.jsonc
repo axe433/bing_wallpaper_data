@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261210",
+        "fullstartdate": "202612101830",
+        "enddate": "20261211",
+        "url": "/th?id=OHR.ChoptaTrek_EN-IN9978785543_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.ChoptaTrek_EN-IN9978785543",
+        "copyright": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand (© anand purohit/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=international+mountain+day&form=hpcapt&filters=HpDate%3a%2220261210_1830%22",
+        "title": "Celebrating nature's giants",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261210_ChoptaTrek%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "cf90794c6be49107f3943d7b2997eed9",
+        "hsh": "eeeac29e5dfe595cf41cf11771e61c8d",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Welcome to the Himalayas, home to some of the world's highest peaks, and more than 50 million people. Stretching roughly 2,400 km across five countries, temperatures range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.",
+                "Image": {
+                    "Url": "/th?id=OHR.ChoptaTrek_EN-IN9978785543_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.ChoptaTrek_EN-IN9978785543_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Celebrating nature's giants",
+                "Title": "Panoramic view of Himalayan peaks from Chopta, Uttarakhand",
+                "Copyright": "© anand purohit/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.489223,79.205186/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=30.489223,79.205186;S9;Chopta, Uttarakhand&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261211_ChoptaTrek\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=international+mountain+day&form=hpcapt&filters=HpDate:\"20261210_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261211_ChoptaTrek"
+            },
+            "Ssd": "20261211",
+            "Name": "ChoptaTrek",
+            "Market": "EN-IN",
+            "Hash": "9978785543",
+            "FullDateString": "11 Dec, 2026"
+        }
+    },
+    {
         "startdate": "20261209",
         "fullstartdate": "202612091830",
         "enddate": "20261210",
