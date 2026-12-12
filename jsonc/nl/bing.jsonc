@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261212",
+        "fullstartdate": "202612120800",
+        "enddate": "20261213",
+        "url": "/th?id=OHR.PoinsettiaSparkle_ROW0328950032_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.PoinsettiaSparkle_ROW0328950032",
+        "copyright": "Poinsettia plant (© egiadone/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Poinsettia&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_PoinsettiaSparkle%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "90f0695dda8a1df144c0a559823e7b02",
+        "hsh": "81c6eaa53c6f97dce64e08eed8e067e7",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "It might look like we're peering into the heart of an enormous red flower, but this cheery pot plant isn't quite what it seems. The poinsettia's red petals are actually special leaves called bracts, surrounding the tiny flowers in the centre.",
+                "Image": {
+                    "Url": "/th?id=OHR.PoinsettiaSparkle_ROW0328950032_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.PoinsettiaSparkle_ROW0328950032_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Poinsettia plant",
+                "Copyright": "© egiadone/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261212_PoinsettiaSparkle\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Poinsettia&form=hpcapt&filters=HpDate:\"20261212_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261212_PoinsettiaSparkle"
+            },
+            "Ssd": "20261212",
+            "Name": "PoinsettiaSparkle",
+            "Market": "ROW",
+            "Hash": "0328950032",
+            "FullDateString": "12 dec, 2026"
+        }
+    },
+    {
         "startdate": "20261211",
         "fullstartdate": "202612110800",
         "enddate": "20261212",

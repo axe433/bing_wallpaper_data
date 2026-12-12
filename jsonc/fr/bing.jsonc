@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261211",
+        "fullstartdate": "202612112300",
+        "enddate": "20261212",
+        "url": "/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591",
+        "copyright": "Poinsettia, l’étoile de Noël (© egiadone/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Poinsettia&form=hpcapt&filters=HpDate%3a%2220261211_2300%22",
+        "title": "L’incontournable des fêtes de fin d'année",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "90f0695dda8a1df144c0a559823e7b02",
+        "hsh": "4a43cc05b228452f4b873605e7c048a5",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Est-ce le cœur d'une immense fleur rouge ? Effet assuré. Les pétales rouges du poinsettia sont en réalité des feuilles appelées bractées, qui entourent les minuscules fleurs situées au centre. Originaire du Mexique et d’Amérique centrale, le poinsettia est arrivé chez nous grâce au diplomate et botaniste américain Joel Roberts Poinsett, qui en a rapporté des boutures en Caroline du Sud, et qui lui a donné son nom. Au Mexique, on l’appelle aussi « flor de Nochebuena », ou « fleur de la veille de Noël ». Le poinsettia revêt alors sa plus belle parure de teintes festives de rouge et de vert.",
+                "Image": {
+                    "Url": "/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.PoinsettiaSparkle_FR-FR3663926591_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "L'incontournable des fêtes de fin d'année",
+                "Title": "Poinsettia, l’étoile de Noël",
+                "Copyright": "© egiadone/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Les Aztèques utilisaient les poinsettias comme colorant rouge et comme remède contre la fièvre.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261212_PoinsettiaSparkle\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Poinsettia&form=hpcapt&filters=HpDate:\"20261211_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261212_PoinsettiaSparkle"
+            },
+            "Ssd": "20261212",
+            "Name": "PoinsettiaSparkle",
+            "Market": "FR-FR",
+            "Hash": "3663926591",
+            "FullDateString": "12 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261210",
         "fullstartdate": "202612102300",
         "enddate": "20261211",

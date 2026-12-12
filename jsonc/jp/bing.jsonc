@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261211",
+        "fullstartdate": "202612111500",
+        "enddate": "20261212",
+        "url": "/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257",
+        "copyright": "ポインセチア (© egiadone/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E3%83%9D%E3%82%A4%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2&form=hpcapt&filters=HpDate%3a%2220261211_1500%22",
+        "title": "クリスマスの人気者",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261211_PoinsettiaSparkle%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "90f0695dda8a1df144c0a559823e7b02",
+        "hsh": "a8aa495dbcf95b73c344261192d8a3fd",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "まるで大きな赤い花の中をのぞき込んでいるように見えますが、実は見た目どおりではありません。花びらに見える赤い部分は、苞と呼ばれる特別な葉で、本物の花は中央に集まった小さな花です。メキシコや中央アメリカが原産で、メキシコでは「ノーチェ・ブエナ」とも呼ばれています。冬に赤と緑の鮮やかな姿を見せることから、今ではクリスマスの定番として親しまれています。",
+                "Image": {
+                    "Url": "/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.PoinsettiaSparkle_JA-JP4741328257_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "クリスマスの人気者",
+                "Title": "ポインセチア",
+                "Copyright": "© egiadone/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "アステカの人々は、ポインセチアを染料や熱を下げる薬として使っていたといわれています。",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261212_PoinsettiaSparkle\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e3%83%9d%e3%82%a4%e3%83%b3%e3%82%bb%e3%83%81%e3%82%a2&form=hpcapt&filters=HpDate:\"20261211_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261212_PoinsettiaSparkle"
+            },
+            "Ssd": "20261212",
+            "Name": "PoinsettiaSparkle",
+            "Market": "JA-JP",
+            "Hash": "4741328257",
+            "FullDateString": "2026 年 12月 月 12 日"
+        }
+    },
+    {
         "startdate": "20261210",
         "fullstartdate": "202612101500",
         "enddate": "20261211",
