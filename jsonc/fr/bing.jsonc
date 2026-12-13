@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261212",
+        "fullstartdate": "202612122300",
+        "enddate": "20261213",
+        "url": "/th?id=OHR.FourGait_FR-FR2546458116_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FourGait_FR-FR2546458116",
+        "copyright": "Chevaux islandais au coucher de soleil (© Jude Limage/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=cheval+islandais&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+        "title": "Petit mais robuste",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "390714ae4a88fd16e143d83467fb51a0",
+        "hsh": "f771bb00799739c3585ecef085eb9a9d",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Ces chevaux islandais affrontent le froid avec aisance. Leur pelage épais et leur constitution robuste leur permettent de résister aux vents violents et aux tempêtes de neige de l’Islande. Grâce à leur pied sûr, ils se frayent un chemin sur des terrains difficiles pour transporter leurs cavaliers à travers les champs de lave et les vallées des hautes terres islandaises.",
+                "Image": {
+                    "Url": "/th?id=OHR.FourGait_FR-FR2546458116_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FourGait_FR-FR2546458116_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Petit mais robuste",
+                "Title": "Chevaux islandais au coucher de soleil",
+                "Copyright": "© Jude Limage/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Pour préserver la race, l'Islande a interdit l'importation d'autres chevaux en 982.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261213_FourGait\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=cheval+islandais&form=hpcapt&filters=HpDate:\"20261212_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261213_FourGait"
+            },
+            "Ssd": "20261213",
+            "Name": "FourGait",
+            "Market": "FR-FR",
+            "Hash": "2546458116",
+            "FullDateString": "13 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261211",
         "fullstartdate": "202612112300",
         "enddate": "20261212",

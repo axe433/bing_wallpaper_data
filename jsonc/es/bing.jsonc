@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261212",
+        "fullstartdate": "202612122300",
+        "enddate": "20261213",
+        "url": "/th?id=OHR.FourGait_ES-ES8116217034_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.FourGait_ES-ES8116217034",
+        "copyright": "Caballos islandeses al atardecer (© Jude Limage/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=caballos+islandeses&form=hpcapt&filters=HpDate%3a%2220261212_2300%22",
+        "title": "Pequeños pero robustos",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261212_FourGait%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "390714ae4a88fd16e143d83467fb51a0",
+        "hsh": "b9b4507af7d2fac2423850085514c2bd",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Con la llegada del invierno, estos caballos islandeses afrontan el frío con su paso corto. Su pelaje espeso y su complexión compacta les han permitido resistir durante siglos los fuertes vientos y las tormentas de nieve de su tierra natal. Su paso seguro les permite desenvolverse en terrenos difíciles, desde vadear ríos glaciares hasta llevar a jinetes por los campos de lava y los valles de las tierras altas de Islandia.",
+                "Image": {
+                    "Url": "/th?id=OHR.FourGait_ES-ES8116217034_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.FourGait_ES-ES8116217034_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Pequeños pero robustos",
+                "Title": "Caballos islandeses al atardecer",
+                "Copyright": "© Jude Limage/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Islandia prohibió en el año 982 d. C. la importación de otras razas de caballos.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261213_FourGait\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=caballos+islandeses&form=hpcapt&filters=HpDate:\"20261212_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261213_FourGait"
+            },
+            "Ssd": "20261213",
+            "Name": "FourGait",
+            "Market": "ES-ES",
+            "Hash": "8116217034",
+            "FullDateString": "13 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261211",
         "fullstartdate": "202612112300",
         "enddate": "20261212",
