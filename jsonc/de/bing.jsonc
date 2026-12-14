@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261213",
+        "fullstartdate": "202612132300",
+        "enddate": "20261214",
+        "url": "/th?id=OHR.CarduelisFlammea_DE-DE7388054400_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CarduelisFlammea_DE-DE7388054400",
+        "copyright": "Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA (© Marie Read/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=Birkenzeisig&form=hpcapt&filters=HpDate%3a%2220261213_2300%22",
+        "title": "Gefiederter Besuch",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_CarduelisFlammea%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "249f6f11606ab81c4dd7a8148b9fbad4",
+        "hsh": "8bf9a0614cb1ea6cf1c1016d611b06bc",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "In diesem winterlichen Bild lässt sich ein Birkenzeisig auf der Suche nach einem Happen auf einem Erlenzweig nieder. In Europa kommt der Birkenzeisig vor allem in Island, Skandinavien, Irland und Schottland vor. In den Wintermonaten zieht der Fink aus dem Norden nach Mittel- und Osteuropa. Wie sein Name erahnen lässt, fühlt er sich in Birkenwäldern am wohlsten, aber auch  Lärchen-, Erlen- und Nadelwälder sowie Parks und Gärten besucht er gerne.",
+                "Image": {
+                    "Url": "/th?id=OHR.CarduelisFlammea_DE-DE7388054400_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CarduelisFlammea_DE-DE7388054400_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Gefiederter Besuch",
+                "Title": "Ein Birkenzeisig auf einem Erlenzweig während eines Schneesturms in New York, USA",
+                "Copyright": "© Marie Read/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Unsere heimischen Wildvögel lassen sich grob einteilen in Weichfutterfresser und Körnerfresser, die mit ihrem kräftigen Schnabel auch harte Schalen aufbrechen können.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Birkenzeisig&form=hpcapt&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261214_CarduelisFlammea"
+            },
+            "Ssd": "20261214",
+            "Name": "CarduelisFlammea",
+            "Market": "DE-DE",
+            "Hash": "7388054400",
+            "FullDateString": "14. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261212",
         "fullstartdate": "202612122300",
         "enddate": "20261213",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261214",
+        "fullstartdate": "202612140800",
+        "enddate": "20261215",
+        "url": "/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CarduelisFlammea_EN-US3173535785",
+        "copyright": "Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=redpoll&form=hpcapt&filters=HpDate%3a%2220261214_0800%22",
+        "title": "Birdwatchers assemble!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_CarduelisFlammea%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "249f6f11606ab81c4dd7a8148b9fbad4",
+        "hsh": "7fa2592002d8528d699610d6d08591c5",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive across Canada and the northern US in large flocks some years, when food is scarce further north. They can be spotted at backyard birdfeeders and are one of hundreds of species tracked by eagle-eyed birdwatchers during the Audubon Christmas Bird Count, which starts today.",
+                "Image": {
+                    "Url": "/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CarduelisFlammea_EN-US3173535785_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Birdwatchers assemble!",
+                "Title": "Common redpoll perched in alder during a snowstorm in New York",
+                "Copyright": "© Marie Read/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Common redpolls nest in the Arctic but arrive in large numbers in Canada and the northern US during irruption years linked to population booms or food shortages.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=redpoll&form=hpcapt&filters=HpDate:\"20261214_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261214_CarduelisFlammea"
+            },
+            "Ssd": "20261214",
+            "Name": "CarduelisFlammea",
+            "Market": "EN-US",
+            "Hash": "3173535785",
+            "FullDateString": "Dec 14, 2026"
+        }
+    },
+    {
         "startdate": "20261213",
         "fullstartdate": "202612130800",
         "enddate": "20261214",

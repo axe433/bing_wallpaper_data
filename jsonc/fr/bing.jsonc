@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261213",
+        "fullstartdate": "202612132300",
+        "enddate": "20261214",
+        "url": "/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CarduelisFlammea_FR-FR3925503926",
+        "copyright": "Sizerin flammé lors d’une tempête de neige à New York, États-Unis (© Marie Read/Minden Pictures)",
+        "copyrightlink": "https://www.bing.com/search?q=sizerin+flamm%C3%A9&form=hpcapt&filters=HpDate%3a%2220261213_2300%22",
+        "title": "Avis aux ornithologues !",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261213_CarduelisFlammea%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "249f6f11606ab81c4dd7a8148b9fbad4",
+        "hsh": "26bbcdc3fffb23a3bbf79fdf5099d9d9",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Égayant ce paysage hivernal, un sizerin flammé se pose sur une tige d’aulne en quête de nourriture. Ces petits oiseaux arrivent en grand nombre au Canada et dans le nord des États-Unis, lorsque les ressources alimentaires se font rares plus au nord.",
+                "Image": {
+                    "Url": "/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CarduelisFlammea_FR-FR3925503926_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Avis aux ornithologues !",
+                "Title": "Sizerin flammé lors d’une tempête de neige à New York, États-Unis",
+                "Copyright": "© Marie Read/Minden Pictures",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Venant de l’Arctique, les sizerins flammés se réfugient au Canada et dans le nord des États-Unis lorsque la démographie explose ou à cause de pénuries de nourriture.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261214_CarduelisFlammea\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=sizerin+flamm%c3%a9&form=hpcapt&filters=HpDate:\"20261213_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261214_CarduelisFlammea"
+            },
+            "Ssd": "20261214",
+            "Name": "CarduelisFlammea",
+            "Market": "FR-FR",
+            "Hash": "3925503926",
+            "FullDateString": "14 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261212",
         "fullstartdate": "202612122300",
         "enddate": "20261213",
