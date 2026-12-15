@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261214",
+        "fullstartdate": "202612142300",
+        "enddate": "20261215",
+        "url": "/th?id=OHR.BlackForest_DE-DE5127964828_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlackForest_DE-DE5127964828",
+        "copyright": "Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland (© Arnulf Hettrich/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Weihnachtsmarkt+Ravennaschlucht&form=hpcapt&filters=HpDate%3a%2220261214_2300%22",
+        "title": "Leuchten im Schwarzwald",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261214_BlackForest%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "3909a5db8c79a80150b95645bc9b878a",
+        "hsh": "074b4cd92ac8cf1b86025c72a0bb0454",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Während andere Weihnachtsmärkte meist auf Hauptplätzen in Städten oder Dörfern stattfinden, bietet der Markt auf dem heutigen Bild eine einzigartige Kulisse inmitten der steilen, bewaldeten Hänge der Ravennaschlucht in Baden-Württemberg. Unter den hohen Bögen der Viaduktbrücke der Höllentalbahn im Herzen des Schwarzwalds, bieten Händler Holzspielzeug, Kuckucksuhren und traditionelles Kunsthandwerk an. Feinschmecker können Schwarzwälder Köstlichkeiten genießen und mit Glühwein, heißer Schokolade oder Apfelwein abrunden. Zur Untermalung dieser festlichen Szene werden die neun Bögen der Ravennabrücke nach Einbruch der Dunkelheit in verschiedenen Farben beleuchtet und erzeugen eine besondere Weihnachtsstimmung. Wenn dann auch noch Pfiffe eines nahenden Zuges durch die Schlucht hallen, dauert es nicht mehr lange, bis die kleine Höllentalbahn über die 40 Meter hohe Viaduktbrücke rumpelt und das Weihnachtsidyll perfekt macht.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlackForest_DE-DE5127964828_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlackForest_DE-DE5127964828_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Leuchten im Schwarzwald",
+                "Title": "Weihnachtsmarkt in der Ravennaschlucht, Schwarzwald, Deutschland",
+                "Copyright": "© Arnulf Hettrich/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=47.917423,8.074422;S9;Ravennabrücke, Baden-Württemberg&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Weihnachtsmarkt+Ravennaschlucht&form=hpcapt&filters=HpDate:\"20261214_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261215_BlackForest"
+            },
+            "Ssd": "20261215",
+            "Name": "BlackForest",
+            "Market": "DE-DE",
+            "Hash": "5127964828",
+            "FullDateString": "15. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261213",
         "fullstartdate": "202612132300",
         "enddate": "20261214",

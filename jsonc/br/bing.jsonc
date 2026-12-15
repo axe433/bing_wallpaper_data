@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261215",
+        "fullstartdate": "202612150300",
+        "enddate": "20261216",
+        "url": "/th?id=OHR.BlackForest_PT-BR3412846218_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlackForest_PT-BR3412846218",
+        "copyright": "Mercado de Natal no desfiladeiro de Ravenna, Floresta Negra, Alemanha (© Arnulf Hettrich/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Mercado+de+Natal+do+Desfiladeiro+de+Ravenna&form=hpcapt&mkt=pt-br",
+        "title": "Até a floresta entrou no Natal",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BlackForest%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "3909a5db8c79a80150b95645bc9b878a",
+        "hsh": "32bcd143404f32d224ad0fb15a598f94",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Enquanto outros mercados de Natal costumam ocupar praças cercadas por lojas e igrejas, o mercado mostrado na imagem de hoje se espalha pelas encostas íngremes e arborizadas do desfiladeiro de Ravenna, em Baden-Württemberg, no sudoeste da Alemanha. Abrigado sob os arcos de um imponente viaduto, no coração da Floresta Negra, esse pequeno mercado reúne comerciantes que vendem brinquedos de madeira, relógios cuco e outros produtos artesanais da região. Os amantes da gastronomia podem se deixar guiar pelos aromas até as barracas repletas de especialidades da Floresta Negra, perfeitas para aquecer o corpo e o espírito, acompanhadas de vinho quente com especiarias, chocolate quente ou cidra de maçã. Para completar o cenário festivo, os arcos da Ponte de Ravenna se iluminam com diferentes cores ao anoitecer, enquanto os apitos dos trens ecoam pelo desfiladeiro, anunciando sua chegada antes que as composições passem estrondando logo acima.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlackForest_PT-BR3412846218_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlackForest_PT-BR3412846218_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Até a floresta entrou no Natal",
+                "Title": "Mercado de Natal no desfiladeiro de Ravenna, Floresta Negra, Alemanha",
+                "Copyright": "© Arnulf Hettrich/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=47.917423,8.074422;S9;Ponte Ravenna, Baden-Württemberg&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Mercado+de+Natal+do+Desfiladeiro+de+Ravenna&form=hpcapt&filters=HpDate:\"20261215_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261215_BlackForest"
+            },
+            "Ssd": "20261215",
+            "Name": "BlackForest",
+            "Market": "PT-BR",
+            "Hash": "3412846218",
+            "FullDateString": "15 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261214",
         "fullstartdate": "202612140300",
         "enddate": "20261215",

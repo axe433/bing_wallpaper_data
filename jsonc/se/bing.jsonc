@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261215",
+        "fullstartdate": "202612150800",
+        "enddate": "20261216",
+        "url": "/th?id=OHR.BigSurWild_ROW7599844202_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BigSurWild_ROW7599844202",
+        "copyright": "Big Sur, California, USA (© kanonsky/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Big+Sur+California&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BigSurWild%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "39eddb29f53b83c6e878eb080c9c6d75",
+        "hsh": "da791057d54139c4e96999e4b335db6b",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Here between the rugged hillsides and crashing waves of the Big Sur, road trippers can immerse themselves in some of California's most spectacular scenery. There is much for nature lovers to spot along this 145-kilometre stretch of the USA's west coast, where the Santa Lucia Mountains meet the Pacific Ocean. California Highway 1 hugs the cliffs as it carries drivers between the coastal communities of Carmel Highlands and San Simeon, revealing canyons, ancient redwoods, wildflowers, hidden coves and sunset views along the way.",
+                "Image": {
+                    "Url": "/th?id=OHR.BigSurWild_ROW7599844202_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BigSurWild_ROW7599844202_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Big Sur, California, USA",
+                "Copyright": "© kanonsky/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BigSurWild\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Big+Sur+California&form=hpcapt&filters=HpDate:\"20261215_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261215_BigSurWild"
+            },
+            "Ssd": "20261215",
+            "Name": "BigSurWild",
+            "Market": "ROW",
+            "Hash": "7599844202",
+            "FullDateString": "15 dec. 2026"
+        }
+    },
+    {
         "startdate": "20261214",
         "fullstartdate": "202612140800",
         "enddate": "20261215",

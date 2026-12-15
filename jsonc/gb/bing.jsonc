@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261215",
+        "fullstartdate": "202612150000",
+        "enddate": "20261216",
+        "url": "/th?id=OHR.BlackForest_EN-GB4434009711_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlackForest_EN-GB4434009711",
+        "copyright": "Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate%3a%2220261215_0000%22",
+        "title": "Aglow in the Black Forest",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261215_BlackForest%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "3909a5db8c79a80150b95645bc9b878a",
+        "hsh": "a3aae93fe61efdc15fe4708ffe842a0c",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "While many Christmas markets favour town squares lined with shops and churches, the market pictured here embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, south-west Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features stallholders selling wooden toys, cuckoo clocks and other local crafts. Food lovers can follow their noses to stalls packed with Black Forest delicacies to warm themselves up, washed down with mulled wine, hot chocolate or warm spiced apple juice. To complete the festive scene, the arches of the Ravenna Bridge light up in different colours after dark, while train whistles echo through the gorge, announcing their arrival before they rumble overhead.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlackForest_EN-GB4434009711_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlackForest_EN-GB4434009711_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Aglow in the Black Forest",
+                "Title": "Christmas market in the Ravenna Gorge, Black Forest, Germany",
+                "Copyright": "© Arnulf Hettrich/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/47.917423,8.074422/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=47.917423,8.074422;S9;Ravenna Bridge, Baden-Württemberg, Germany&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261215_BlackForest\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Ravenna+Gorge+Christmas+Market&form=hpcapt&filters=HpDate:\"20261215_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261215_BlackForest"
+            },
+            "Ssd": "20261215",
+            "Name": "BlackForest",
+            "Market": "EN-GB",
+            "Hash": "4434009711",
+            "FullDateString": "15 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261214",
         "fullstartdate": "202612140000",
         "enddate": "20261215",
