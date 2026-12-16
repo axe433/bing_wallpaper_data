@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261216",
+        "fullstartdate": "202612160800",
+        "enddate": "20261217",
+        "url": "/th?id=OHR.Pokljuka_ROW6861386147_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Pokljuka_ROW6861386147",
+        "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+        "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_Pokljuka%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "544a48f7e848778f23368acd05ead504",
+        "hsh": "ad85e758960deb6c8afb738b6be41299",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "At the southeastern tip of the Alps, Mount Triglav rises to 2,864 metres the highest point in Slovenia. Scaling this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. The Triglav massif is pictured here, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
+                "Image": {
+                    "Url": "/th?id=OHR.Pokljuka_ROW6861386147_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Pokljuka_ROW6861386147_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+                "Copyright": "© 24K-Production/Alamy",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Pokljuka&form=hpcapt&filters=HpDate:\"20261216_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261216_Pokljuka"
+            },
+            "Ssd": "20261216",
+            "Name": "Pokljuka",
+            "Market": "ROW",
+            "Hash": "6861386147",
+            "FullDateString": "2026 12월 16"
+        }
+    },
+    {
         "startdate": "20261215",
         "fullstartdate": "202612150800",
         "enddate": "20261216",

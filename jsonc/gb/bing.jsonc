@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261216",
+        "fullstartdate": "202612160000",
+        "enddate": "20261217",
+        "url": "/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Pokljuka_EN-GB4286241229",
+        "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+        "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0000%22",
+        "title": "Snow and alpenglow",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_Pokljuka%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "544a48f7e848778f23368acd05ead504",
+        "hsh": "6b33c4c862f8c58acc282465350be121",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "At the south-east edge of the Alps, Mount Triglav rises to 2,864 metres, making it the highest point in Slovenia. Climbing this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. Pictured here is the Triglav massif, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.",
+                "Image": {
+                    "Url": "/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Pokljuka_EN-GB4286241229_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Snow and alpenglow",
+                "Title": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+                "Copyright": "© 24K-Production/Alamy",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/46.361637,14.029953/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=46.361637,14.029953;S9;Pokljuka, Slovenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Pokljuka&form=hpcapt&filters=HpDate:\"20261216_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261216_Pokljuka"
+            },
+            "Ssd": "20261216",
+            "Name": "Pokljuka",
+            "Market": "EN-GB",
+            "Hash": "4286241229",
+            "FullDateString": "16 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261215",
         "fullstartdate": "202612150000",
         "enddate": "20261216",

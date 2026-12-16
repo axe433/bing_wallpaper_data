@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261216",
+        "fullstartdate": "202612160500",
+        "enddate": "20261217",
+        "url": "/th?id=OHR.Pokljuka_EN-CA7289460482_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Pokljuka_EN-CA7289460482",
+        "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)",
+        "copyrightlink": "https://www.bing.com/search?q=Pokljuka&form=hpcapt&filters=HpDate%3a%2220261216_0500%22",
+        "title": "Snow and alpenglow",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_Pokljuka%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "544a48f7e848778f23368acd05ead504",
+        "hsh": "686446460924ecd3dca3dd9af3849196",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "At the southeastern edge of the Alps, Mount Triglav rises to 2,864 metres, making it Slovenia’s highest peak and a powerful national symbol. Towering above the vast spruce forests of the Pokljuka Plateau in the Julian Alps, the Triglav massif is at the heart of a landscape where hiking and mountaineering are deeply rooted traditions. This part of Triglav National Park is popular year-round, attracting cross-country skiers, biathletes and hikers heading into the high alpine terrain. In today’s image, the first light of a cold winter morning bathes the peaks of the Triglav massif in alpenglow, the soft pink hue that illuminates mountain summits at sunrise and sunset, especially during the colder months.",
+                "Image": {
+                    "Url": "/th?id=OHR.Pokljuka_EN-CA7289460482_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Pokljuka_EN-CA7289460482_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Snow and alpenglow",
+                "Title": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia",
+                "Copyright": "© 24K-Production/Alamy",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/46.361637,14.029953/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=46.361637,14.029953;S9;Pokljuka, Slovenia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261216_Pokljuka\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Pokljuka&form=hpcapt&filters=HpDate:\"20261216_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261216_Pokljuka"
+            },
+            "Ssd": "20261216",
+            "Name": "Pokljuka",
+            "Market": "EN-CA",
+            "Hash": "7289460482",
+            "FullDateString": "Dec 16, 2026"
+        }
+    },
+    {
         "startdate": "20261215",
         "fullstartdate": "202612150500",
         "enddate": "20261216",
