@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261216",
+        "fullstartdate": "202612162300",
+        "enddate": "20261217",
+        "url": "/th?id=OHR.TadamiLineTrain_ES-ES1966404185_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TadamiLineTrain_ES-ES1966404185",
+        "copyright": "Primer puente sobre el río Tadami, prefectura de Fukushima, Japón (© iStock/Getty Images Plus)",
+        "copyrightlink": "https://www.bing.com/search?q=l%C3%ADnea+Tadami+Jap%C3%B3n&form=hpcapt&filters=HpDate%3a%2220261216_2300%22",
+        "title": "Por la ruta más pintoresca",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "badafb1f346deb49b691b3184c822353",
+        "hsh": "1537d3f21935b1323efe2989117ba490",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Bienvenidos a una de las regiones más nevadas de Japón, donde este pequeño tren transporta pasajeros a lo largo de 135 km de paisajes montañosos y escarpados. La línea Tadami atraviesa algunas de las zonas más rurales de la prefectura de Fukushima antes de cruzar a la vecina Niigata, en Honshu, la isla más grande del país.",
+                "Image": {
+                    "Url": "/th?id=OHR.TadamiLineTrain_ES-ES1966404185_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TadamiLineTrain_ES-ES1966404185_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Por la ruta más pintoresca",
+                "Title": "Primer puente sobre el río Tadami, prefectura de Fukushima, Japón",
+                "Copyright": "© iStock/Getty Images Plus",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/37.479124,139.672089/10?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=37.479124,139.672089;S9;Primer Puente sobre el río Tadami, Japón&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261217_TadamiLineTrain\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=l%c3%adnea+Tadami+Jap%c3%b3n&form=hpcapt&filters=HpDate:\"20261216_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261217_TadamiLineTrain"
+            },
+            "Ssd": "20261217",
+            "Name": "TadamiLineTrain",
+            "Market": "ES-ES",
+            "Hash": "1966404185",
+            "FullDateString": "17 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261215",
         "fullstartdate": "202612152300",
         "enddate": "20261216",

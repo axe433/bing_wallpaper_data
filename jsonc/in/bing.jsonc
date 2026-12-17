@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261216",
+        "fullstartdate": "202612161830",
+        "enddate": "20261217",
+        "url": "/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TadamiLineTrain_EN-IN1116536654",
+        "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+        "copyrightlink": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate%3a%2220261216_1830%22",
+        "title": "Taking the scenic route",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "badafb1f346deb49b691b3184c822353",
+        "hsh": "b1e96890289a8719fb6fb7141e29a602",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 km of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
+                "Image": {
+                    "Url": "/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TadamiLineTrain_EN-IN1116536654_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Taking the scenic route",
+                "Title": "First Tadami River Bridge, Fukushima Prefecture, Japan",
+                "Copyright": "© iStock/Getty Images Plus",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/37.479124,139.672089/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=37.479124,139.672089;S9;First Tadami River Bridge, Japan&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261217_TadamiLineTrain\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate:\"20261216_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261217_TadamiLineTrain"
+            },
+            "Ssd": "20261217",
+            "Name": "TadamiLineTrain",
+            "Market": "EN-IN",
+            "Hash": "1116536654",
+            "FullDateString": "17 Dec, 2026"
+        }
+    },
+    {
         "startdate": "20261215",
         "fullstartdate": "202612151830",
         "enddate": "20261216",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261216",
+        "fullstartdate": "202612161500",
+        "enddate": "20261217",
+        "url": "/th?id=OHR.TadamiLineTrain_JA-JP0991078819_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TadamiLineTrain_JA-JP0991078819",
+        "copyright": "第一只見川橋梁、福島県、日本 (© iStock/Getty Images Plus)",
+        "copyrightlink": "https://www.bing.com/search?q=%E5%8F%AA%E8%A6%8B%E7%B7%9A+%E6%97%A5%E6%9C%AC&form=hpcapt&filters=HpDate%3a%2220261216_1500%22",
+        "title": "絶景を楽しむ列車の旅",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261216_TadamiLineTrain%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "badafb1f346deb49b691b3184c822353",
+        "hsh": "f1f5aeafa91acb891b1ef3bab0a5ef33",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "日本有数の豪雪地帯を走る只見線は、福島県と新潟県を結ぶ全長約135kmのローカル線です。只見川に沿って山あいを進み、トンネルを抜け、いくつもの橋を渡りながら、のどかな風景の中を走ります。冬は一面の銀世界、夏は鮮やかな緑、秋は赤や黄色に染まる山々と、季節ごとに違った表情を楽しめます。なかでも三島町の第一只見川橋梁は人気の撮影スポットです。川面に映る鉄橋の上を小さな列車が通るタイミングを狙えば、絵になる一枚が撮れます。",
+                "Image": {
+                    "Url": "/th?id=OHR.TadamiLineTrain_JA-JP0991078819_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TadamiLineTrain_JA-JP0991078819_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "絶景を楽しむ列車の旅",
+                "Title": "第一只見川橋梁、福島県、日本",
+                "Copyright": "© iStock/Getty Images Plus",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/37.479124,139.672089/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=37.479124,139.672089;S9;第一只見川橋梁、日本&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261217_TadamiLineTrain\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e5%8f%aa%e8%a6%8b%e7%b7%9a+%e6%97%a5%e6%9c%ac&form=hpcapt&filters=HpDate:\"20261216_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261217_TadamiLineTrain"
+            },
+            "Ssd": "20261217",
+            "Name": "TadamiLineTrain",
+            "Market": "JA-JP",
+            "Hash": "0991078819",
+            "FullDateString": "2026 年 12月 月 17 日"
+        }
+    },
+    {
         "startdate": "20261215",
         "fullstartdate": "202612151500",
         "enddate": "20261216",
