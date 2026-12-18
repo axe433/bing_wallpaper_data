@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261217",
+        "fullstartdate": "202612172300",
+        "enddate": "20261218",
+        "url": "/th?id=OHR.PortoVenere_FR-FR2895931220_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.PortoVenere_FR-FR2895931220",
+        "copyright": "Porto Venere, La Spezia, Italie (© Sean Pavone/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate%3a%2220261217_2300%22",
+        "title": "Lueur d'inspiration",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "0878528c7ed04a00a3a0c07b74b0fa24",
+        "hsh": "ed0436d9fc6a18d8f81e7e985d9829af",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Les bâtiments colorés du front de mer de Porto Venere resplendissent de lumières festives sur la photo du jour. Au nord-ouest de l’Italie, ce petit village de pêcheurs qui jouxte les fameuses Cinq Terres, a su garder toute son authenticité. L’église San Pietro surplombe la mer tandis que l’historique château Doria veille sur le village.",
+                "Image": {
+                    "Url": "/th?id=OHR.PortoVenere_FR-FR2895931220_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.PortoVenere_FR-FR2895931220_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Lueur d'inspiration",
+                "Title": "Porto Venere, La Spezia, Italie",
+                "Copyright": "© Sean Pavone/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/44.051396,9.837082/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=44.051396,9.837082;S9;Porto Venere, La Spezia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261218_PortoVenere\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Porto+Venere+La+Spezia+Italie&form=hpcapt&filters=HpDate:\"20261217_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261218_PortoVenere"
+            },
+            "Ssd": "20261218",
+            "Name": "PortoVenere",
+            "Market": "FR-FR",
+            "Hash": "2895931220",
+            "FullDateString": "18 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261216",
         "fullstartdate": "202612162300",
         "enddate": "20261217",

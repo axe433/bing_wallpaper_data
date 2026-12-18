@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261217",
+        "fullstartdate": "202612172300",
+        "enddate": "20261218",
+        "url": "/th?id=OHR.PortoVenere_IT-IT5722217521_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.PortoVenere_IT-IT5722217521",
+        "copyright": "Porto Venere, La Spezia, Italia (© Sean Pavone/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Porto+Venere+La+Spezia+Italia&form=hpcapt",
+        "title": "Un mare di luci",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261217_PortoVenere%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "0878528c7ed04a00a3a0c07b74b0fa24",
+        "hsh": "70d3b205fb37e2d48db3c0599c5ebff6",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Incastonato lungo la costa ligure, il borgo di Porto Venere risplende a festa nell'immagine di oggi. Mentre la Chiesa di San Pietro domina il mare, lo storico Castello Doria veglia sul villaggio, che si specchia luminoso tra le barche. Porto Venere sorge sulla sponda ovest del Golfo dei Poeti, che deve il suo nome ai tanti scrittori del passato ispirati dal suo suggestivo paesaggio. Da secoli, questo borgo marinaro mantiene inalterato il suo carattere mediterraneo, tra bellezze naturali e ricchezza culturale. E quando arriva dicembre, le feste lo illuminano con un tocco di magia.",
+                "Image": {
+                    "Url": "/th?id=OHR.PortoVenere_IT-IT5722217521_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.PortoVenere_IT-IT5722217521_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Un mare di luci",
+                "Title": "Porto Venere, La Spezia, Italia",
+                "Copyright": "© Sean Pavone/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/44.051396,9.837082/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=44.051396,9.837082;S9;Porto Venere, La Spezia, Italia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261218_PortoVenere\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Porto+Venere+La+Spezia+Italia&form=hpcapt&filters=HpDate:\"20261217_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261218_PortoVenere"
+            },
+            "Ssd": "20261218",
+            "Name": "PortoVenere",
+            "Market": "IT-IT",
+            "Hash": "5722217521",
+            "FullDateString": "18 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261216",
         "fullstartdate": "202612162300",
         "enddate": "20261217",
