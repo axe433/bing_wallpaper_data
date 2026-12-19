@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261218",
+        "fullstartdate": "202612182300",
+        "enddate": "20261219",
+        "url": "/th?id=OHR.Ailuropoda_DE-DE7217319589_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Ailuropoda_DE-DE7217319589",
+        "copyright": "Zwei Riesenpandas auf einem Baum, Sichuan, China (© Juan Carlos Munoz/Minden)",
+        "copyrightlink": "https://www.bing.com/search?q=Riesenpanda&form=hpcapt&filters=HpDate%3a%2220261218_2300%22",
+        "title": "Winter in schwarz-weiß",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "fb027947cb40c94455e52a9aeeb41c38",
+        "hsh": "001bf4b06855429a6489d71df7796d7d",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Die beiden Riesenpandas auf dem heutigen Bild fühlen sich sichtlich wohl in diesem Winterwunderland – ihr charakteristisches schwarz-weißes Fell hebt sich deutlich vom fallenden Schnee um sie herum ab. Jahrelang gab die Einordnung des Riesenpandas in den Stammbaum der Bären den Wissenschaftlern Rätsel auf. Ähnlichkeiten bei den Gesichtsmarkierungen, im Verhalten und bei anderen Merkmalen ließen einst die Frage aufkommen, ob Riesenpandas nicht eher mit Waschbären verwandt sein könnten. Doch genetische Untersuchungen bestätigten, dass es sich um echte Bären handelt, die neben Eisbären, Braunbären und Schwarzbären zur Familie der Ursidae gehören. Im Gegensatz zu einigen ihrer Bärenverwandten halten Pandas keinen Winterschlaf, sondern sind das ganze Jahr über aktiv. Dank ihrer kräftigen Gliedmaßen und scharfen Krallen gelten sie als geschickte Kletterer, die sich sicher in den Bäumen ihrer Heimat, den Bergwäldern Zentralchinas, fortbewegen.",
+                "Image": {
+                    "Url": "/th?id=OHR.Ailuropoda_DE-DE7217319589_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Ailuropoda_DE-DE7217319589_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Winter in schwarz-weiß",
+                "Title": "Zwei Riesenpandas auf einem Baum, Sichuan, China",
+                "Copyright": "© Juan Carlos Munoz/Minden",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.625261,102.697029/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=30.625261,102.697029;S9;Sichuan, China&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Riesenpanda&form=hpcapt&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261219_Ailuropoda"
+            },
+            "Ssd": "20261219",
+            "Name": "Ailuropoda",
+            "Market": "DE-DE",
+            "Hash": "7217319589",
+            "FullDateString": "19. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261217",
         "fullstartdate": "202612172300",
         "enddate": "20261218",

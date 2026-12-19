@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261218",
+        "fullstartdate": "202612182300",
+        "enddate": "20261219",
+        "url": "/th?id=OHR.Ailuropoda_FR-FR8477793367_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Ailuropoda_FR-FR8477793367",
+        "copyright": "Deux pandas géants acrobates, Sichuan, Chine (© Juan Carlos Munoz/Minden)",
+        "copyrightlink": "https://www.bing.com/search?q=panda+g%C3%A9ant&form=hpcapt&filters=HpDate%3a%2220261218_2300%22",
+        "title": "Hiver en noir et blanc",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261218_Ailuropoda%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "fb027947cb40c94455e52a9aeeb41c38",
+        "hsh": "097ae7390dbfc97b2ac6ef70b4547dc5",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "C'est un véritable paradis pour ces deux pandas géants qui s’accrochent aux branches et virevoltent tels des acrobates de cirque. Originaires des forêts de montagnes du centre de la Chine, ces ours emblématiques du pays sont d’habiles grimpeurs, utilisant leurs pattes puissantes et leurs griffes acérées pour se déplacer dans les arbres. Ils restent agiles malgré leur corpulence, pouvant atteindre 150 kg.",
+                "Image": {
+                    "Url": "/th?id=OHR.Ailuropoda_FR-FR8477793367_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Ailuropoda_FR-FR8477793367_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Hiver en noir et blanc",
+                "Title": "Deux pandas géants acrobates, Sichuan, Chine",
+                "Copyright": "© Juan Carlos Munoz/Minden",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/30.625261,102.697029/3?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=30.625261,102.697029;S9;Sichuan&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=panda+g%c3%a9ant&form=hpcapt&filters=HpDate:\"20261218_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261219_Ailuropoda"
+            },
+            "Ssd": "20261219",
+            "Name": "Ailuropoda",
+            "Market": "FR-FR",
+            "Hash": "8477793367",
+            "FullDateString": "19 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261217",
         "fullstartdate": "202612172300",
         "enddate": "20261218",
