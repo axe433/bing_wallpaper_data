@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261220",
+        "fullstartdate": "202612200000",
+        "enddate": "20261221",
+        "url": "/th?id=OHR.Hamnoy_EN-GB4018996810_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Hamnoy_EN-GB4018996810",
+        "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate%3a%2220261220_0000%22",
+        "title": "Warming up the polar night",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_Hamnoy%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "98c11dc5578611c0eec752b4c4c3fdd2",
+        "hsh": "26d28fde9b7c898cb65b8be35ec1a916",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishing cabins, known as rorbuer, light up the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between the communities of the Lofoten Islands and the sea.",
+                "Image": {
+                    "Url": "/th?id=OHR.Hamnoy_EN-GB4018996810_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Hamnoy_EN-GB4018996810_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Warming up the polar night",
+                "Title": "Aurora borealis over Hamnøy in Norway",
+                "Copyright": "© Piotr Krzeslak/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.946083,13.132594/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=67.946083,13.132594;S9;Hamnøy, Norway&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate:\"20261220_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261220_Hamnoy"
+            },
+            "Ssd": "20261220",
+            "Name": "Hamnoy",
+            "Market": "EN-GB",
+            "Hash": "4018996810",
+            "FullDateString": "20 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261219",
         "fullstartdate": "202612190000",
         "enddate": "20261220",

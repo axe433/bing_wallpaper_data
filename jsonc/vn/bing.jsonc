@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261219",
+        "fullstartdate": "202612190800",
+        "enddate": "20261220",
+        "url": "/th?id=OHR.Ailuropoda_ROW8091279909_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Ailuropoda_ROW8091279909",
+        "copyright": "Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)",
+        "copyrightlink": "https://www.bing.com/search?q=giant+pandas&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Ailuropoda%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "fb027947cb40c94455e52a9aeeb41c38",
+        "hsh": "6affb5896f0e66cb2f81e65e645f8ffb",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behaviour and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.",
+                "Image": {
+                    "Url": "/th?id=OHR.Ailuropoda_ROW8091279909_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Ailuropoda_ROW8091279909_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Two giant pandas climbing a tree, Sichuan, China",
+                "Copyright": "© Juan Carlos Munoz/Minden",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261219_Ailuropoda\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=giant+pandas&form=hpcapt&filters=HpDate:\"20261219_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261219_Ailuropoda"
+            },
+            "Ssd": "20261219",
+            "Name": "Ailuropoda",
+            "Market": "ROW",
+            "Hash": "8091279909",
+            "FullDateString": "19 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261218",
         "fullstartdate": "202612180800",
         "enddate": "20261219",

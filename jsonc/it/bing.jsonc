@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261219",
+        "fullstartdate": "202612192300",
+        "enddate": "20261220",
+        "url": "/th?id=OHR.Hamnoy_IT-IT5137714193_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Hamnoy_IT-IT5137714193",
+        "copyright": "Aurora boreale su Hamnøy, Norvegia (© Piotr Krzeslak/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Hamn%C3%B8y+Norvegia&form=hpcapt",
+        "title": "La notte polare si colora",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "98c11dc5578611c0eec752b4c4c3fdd2",
+        "hsh": "61ff4c7b37d1b9315bcbab7957e417cb",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Nastri di luce verde danzano nel cielo delle isole Lofoten, in Norvegia, illuminando il villaggio di Hamnøy, incastonato tra vette innevate e gelide acque scure. Sulla costa ghiacciata risaltano i “rorbuer”, i tradizionali rifugi rossi dei pescatori, testimonianza di un legame secolare tra uomo e mare. Nel periodo a cavallo del solstizio d'inverno, sulle isole cala la notte polare, con il sole che si nasconde per alcune settimane dietro l'orizzonte. Mentre l'aurora boreale illumina il cielo notturno, al crepuscolo il paesaggio si scalda di colori, regalando un suggestivo spettacolo di luci.",
+                "Image": {
+                    "Url": "/th?id=OHR.Hamnoy_IT-IT5137714193_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Hamnoy_IT-IT5137714193_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "La notte polare si colora",
+                "Title": "Aurora boreale su Hamnøy, Norvegia",
+                "Copyright": "© Piotr Krzeslak/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.946083,13.132594/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=67.946083,13.132594;S9;Hamnøy, Norvegia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Hamn%c3%b8y+Norvegia&form=hpcapt&filters=HpDate:\"20261219_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261220_Hamnoy"
+            },
+            "Ssd": "20261220",
+            "Name": "Hamnoy",
+            "Market": "IT-IT",
+            "Hash": "5137714193",
+            "FullDateString": "20 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261218",
         "fullstartdate": "202612182300",
         "enddate": "20261219",

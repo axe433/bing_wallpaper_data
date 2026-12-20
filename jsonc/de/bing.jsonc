@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261219",
+        "fullstartdate": "202612192300",
+        "enddate": "20261220",
+        "url": "/th?id=OHR.Hamnoy_DE-DE8041102588_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Hamnoy_DE-DE8041102588",
+        "copyright": "Nordlichter über Hamnøy in Norwegen (© Piotr Krzeslak/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Hamnoy%2c+Norwegen&form=hpcapt&filters=HpDate%3a%2220261219_2300%22",
+        "title": "Leuchtende Polarnacht",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "98c11dc5578611c0eec752b4c4c3fdd2",
+        "hsh": "9d03ff5f8671439184cff6dc522618bf",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Grüne Lichtbänder tanzen über den norwegischen Lofoten und tauchen das Fischerdorf Hamnøy zwischen schneebedeckten Gipfeln und dunklen Küstengewässern in festliche Farben. Traditionelle Fischerhütten, sogenannte „Rorbuer“, verleihen der Küste auf dem heutigen Bild einen strahlenden Glanz und spiegeln eine Lebensweise wider, die über Jahrhunderte hinweg durch die Fischerei geprägt wurde. Um die Wintersonnenwende herum herrscht auf den Inseln die Polarnacht, wenn die Sonne mehrere Wochen lang nicht über dem Horizont erscheint. Obwohl in dieser Zeit Nordlichter am Nachthimmel erscheinen können, wird die Landschaft auch mehrere Stunden in ein sanftes Zwielicht in Blau-, Rosa-, Orange- und Violetttönen getaucht. Zu Füßen der schroffen Berghänge und unter dem Schein der Nordlichter symbolisiert das Fischerdorf die starke Verbundenheit der Menschen auf den Lofoten mit dem Meer.",
+                "Image": {
+                    "Url": "/th?id=OHR.Hamnoy_DE-DE8041102588_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Hamnoy_DE-DE8041102588_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Leuchtende Polarnacht",
+                "Title": "Nordlichter über Hamnøy in Norwegen",
+                "Copyright": "© Piotr Krzeslak/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.946083,13.132594/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=67.946083,13.132594;S9;Hamnøy, Norwegen&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Hamnoy%2c+Norwegen&form=hpcapt&filters=HpDate:\"20261219_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261220_Hamnoy"
+            },
+            "Ssd": "20261220",
+            "Name": "Hamnoy",
+            "Market": "DE-DE",
+            "Hash": "8041102588",
+            "FullDateString": "20. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261218",
         "fullstartdate": "202612182300",
         "enddate": "20261219",
