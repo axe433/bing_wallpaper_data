@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261220",
+        "fullstartdate": "202612202300",
+        "enddate": "20261221",
+        "url": "/th?id=OHR.KunmingSolstice_FR-FR8827147750_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.KunmingSolstice_FR-FR8827147750",
+        "copyright": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine  (© bingdian/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=solstice+d%27hiver&form=hpcapt&filters=HpDate%3a%2220261220_2300%22",
+        "title": "Lumière dorée sous les arches",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_KunmingSolstice%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "b0fe12828fd1159ce0a382ff26ca3146",
+        "hsh": "5d987b119193f10a44063956e3bf4601",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Construit en 1750 sous la dynastie Qing, le pont aux Dix-sept arches du Palais d’été de Beijing relie l’île de Nanhu, site touristique très prisé, à la rive est du lac Kunming. Les piliers en marbre blanc répartis le long du pont sont ornés de lions de pierre. Certains semblent monter la garde tandis que d’autres semblent jouer à cache-cache, mais tous ont été érigés comme symboles protecteurs destinés à éloigner les mauvais esprits.",
+                "Image": {
+                    "Url": "/th?id=OHR.KunmingSolstice_FR-FR8827147750_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.KunmingSolstice_FR-FR8827147750_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Lumière dorée sous les arches",
+                "Title": "Le pont aux Dix-sept arches, Palais d’été de Beijing, Chine",
+                "Copyright": "© bingdian/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/39.990751,116.277727/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=39.990751,116.277727;S9;Pont aux Dix-sept arches, Beijing&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261221_KunmingSolstice\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=solstice+d%27hiver&form=hpcapt&filters=HpDate:\"20261220_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261221_KunmingSolstice"
+            },
+            "Ssd": "20261221",
+            "Name": "KunmingSolstice",
+            "Market": "FR-FR",
+            "Hash": "8827147750",
+            "FullDateString": "21 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261219",
         "fullstartdate": "202612192300",
         "enddate": "20261220",

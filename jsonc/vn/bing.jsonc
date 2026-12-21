@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261220",
+        "fullstartdate": "202612200800",
+        "enddate": "20261221",
+        "url": "/th?id=OHR.Hamnoy_ROW8251071023_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Hamnoy_ROW8251071023",
+        "copyright": "Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Hamnoy+Norway&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_Hamnoy%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "98c11dc5578611c0eec752b4c4c3fdd2",
+        "hsh": "b22341c15b57c51a9c75e07600e649a7",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange and purple. Beneath the steep mountains and colourful aurora, the fishing village reflects the enduring connection between Lofoten Islands' communities and the sea.",
+                "Image": {
+                    "Url": "/th?id=OHR.Hamnoy_ROW8251071023_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Hamnoy_ROW8251071023_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Aurora borealis over Hamnøy in Norway",
+                "Copyright": "© Piotr Krzeslak/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Hamnoy+Norway&form=hpcapt&filters=HpDate:\"20261220_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261220_Hamnoy"
+            },
+            "Ssd": "20261220",
+            "Name": "Hamnoy",
+            "Market": "ROW",
+            "Hash": "8251071023",
+            "FullDateString": "20 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261219",
         "fullstartdate": "202612190800",
         "enddate": "20261220",

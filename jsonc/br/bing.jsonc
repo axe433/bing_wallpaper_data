@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261220",
+        "fullstartdate": "202612200300",
+        "enddate": "20261221",
+        "url": "/th?id=OHR.Hamnoy_PT-BR3310405207_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Hamnoy_PT-BR3310405207",
+        "copyright": "Aurora boreal sobre Hamnøy, na Noruega (© Piotr Krzeslak/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Hamnoy+Noruega&form=hpcapt&mkt=pt-br",
+        "title": "O céu esquentou o clima",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_Hamnoy%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "98c11dc5578611c0eec752b4c4c3fdd2",
+        "hsh": "5cdd6b4a69d250838e86bc99eeccc27a",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Faixas verdes de luz dançam sobre as Ilhas Lofoten, na Noruega, iluminando a vila pesqueira de Hamnøy entre picos cobertos de neve e águas costeiras escuras. Na imagem de hoje, as tradicionais cabanas de pescadores, conhecidas como rorbuer, dão cor à orla e refletem um modo de vida moldado ao longo dos séculos pela tradição pesqueira da região. Por volta do solstício de inverno, as ilhas vivem a noite polar, período em que o sol permanece abaixo do horizonte por várias semanas. Embora a aurora boreal possa surgir no céu noturno, horas de um crepúsculo suave também banham a paisagem em tons de azul, rosa, laranja e roxo. Sob as montanhas íngremes e a aurora colorida, a vila pesqueira revela a ligação duradoura entre as comunidades das Ilhas Lofoten e o mar.",
+                "Image": {
+                    "Url": "/th?id=OHR.Hamnoy_PT-BR3310405207_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Hamnoy_PT-BR3310405207_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "O céu esquentou o clima",
+                "Title": "Aurora boreal sobre Hamnøy, na Noruega",
+                "Copyright": "© Piotr Krzeslak/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/67.946083,13.132594/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=67.946083,13.132594;S9;Hamnøy, Noruega&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261220_Hamnoy\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Hamnoy+Noruega&form=hpcapt&filters=HpDate:\"20261220_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261220_Hamnoy"
+            },
+            "Ssd": "20261220",
+            "Name": "Hamnoy",
+            "Market": "PT-BR",
+            "Hash": "3310405207",
+            "FullDateString": "20 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261219",
         "fullstartdate": "202612190300",
         "enddate": "20261220",
