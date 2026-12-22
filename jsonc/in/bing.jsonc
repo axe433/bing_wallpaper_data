@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261221",
+        "fullstartdate": "202612211830",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.HolidayNeddick_EN-IN4063465818_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.HolidayNeddick_EN-IN4063465818",
+        "copyright": "Holiday lights on Cape Neddick Light in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate%3a%2220261221_1830%22",
+        "title": "A nub of festive magic",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "8b6868ec1f585dfea2e2d370f74fe9c4",
+        "hsh": "fa7cf2ce9e34c0a1bedcac2d7c1e69a8",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Cape Neddick Light shines a little brighter for Christmas in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse – one of 65 across the state – was built on this rocky granite 'nub' of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each festive season, thousands of twinkling lights transform the beloved landmark into a scene fit for a Christmas card.",
+                "Image": {
+                    "Url": "/th?id=OHR.HolidayNeddick_EN-IN4063465818_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.HolidayNeddick_EN-IN4063465818_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "A nub of festive magic",
+                "Title": "Holiday lights on Cape Neddick Light in York, Maine, USA",
+                "Copyright": "© DenisTangneyJr/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/43.165217,-70.591122/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-IN&od=2&shading=flat&pp=43.165217,-70.591122;S9;Nubble Light, Cape Neddick, York, Maine&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_HolidayNeddick\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=nubble+lighthouse+maine&form=hpcapt&filters=HpDate:\"20261221_1830\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261222_HolidayNeddick"
+            },
+            "Ssd": "20261222",
+            "Name": "HolidayNeddick",
+            "Market": "EN-IN",
+            "Hash": "4063465818",
+            "FullDateString": "22 Dec, 2026"
+        }
+    },
+    {
         "startdate": "20261220",
         "fullstartdate": "202612201830",
         "enddate": "20261221",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261221",
+        "fullstartdate": "202612211500",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.HolidayNeddick_JA-JP6725330333_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.HolidayNeddick_JA-JP6725330333",
+        "copyright": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ (© DenisTangneyJr/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E3%83%8A%E3%83%96%E3%83%AB%E7%81%AF%E5%8F%B0+%E3%83%A1%E3%82%A4%E3%83%B3%E5%B7%9E&form=hpcapt&filters=HpDate%3a%2220261221_1500%22",
+        "title": "灯台を彩るクリスマスの光",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "8b6868ec1f585dfea2e2d370f74fe9c4",
+        "hsh": "c6dfa9de40dca5d8507974f7ae77c8e8",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "アメリカのメイン州ヨークにあるケープ・ネディック灯台は、クリスマスの季節になると、色とりどりのイルミネーションに包まれます。「ナブル灯台」の愛称でも知られ、1879年から大西洋沿岸を行き交う船の安全を見守ってきました。灯台が建つのは、海岸から少し離れた小さな岩の島です。現在も灯台として使われていますが、一般公開はされていません。冬になると灯台や灯台守の家が無数の光で飾られ、まるでクリスマスカードのような景色が広がります。",
+                "Image": {
+                    "Url": "/th?id=OHR.HolidayNeddick_JA-JP6725330333_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.HolidayNeddick_JA-JP6725330333_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "灯台を彩るクリスマスの光",
+                "Title": ": クリスマスのイルミネーションに彩られたケープ・ネディック灯台、ヨーク、メイン州、アメリカ",
+                "Copyright": "© DenisTangneyJr/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/43.165217,-70.591122/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=43.165217,-70.591122;S9;ナブル灯台、ヨーク、メイン州&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_HolidayNeddick\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e3%83%8a%e3%83%96%e3%83%ab%e7%81%af%e5%8f%b0+%e3%83%a1%e3%82%a4%e3%83%b3%e5%b7%9e&form=hpcapt&filters=HpDate:\"20261221_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261222_HolidayNeddick"
+            },
+            "Ssd": "20261222",
+            "Name": "HolidayNeddick",
+            "Market": "JA-JP",
+            "Hash": "6725330333",
+            "FullDateString": "2026 年 12月 月 22 日"
+        }
+    },
+    {
         "startdate": "20261220",
         "fullstartdate": "202612201500",
         "enddate": "20261221",

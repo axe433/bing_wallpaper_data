@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261221",
+        "fullstartdate": "202612210800",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.KunmingSolstice_ROW8439409685_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.KunmingSolstice_ROW8439409685",
+        "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Seventeen-Arch+Bridge+China&form=hpcapt&filters=HpDate%3a%2220261221_0800%22",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_KunmingSolstice%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "b0fe12828fd1159ce0a382ff26ca3146",
+        "hsh": "3fdd7d1a1b478931f1b63d7faa5ad079",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from grey-green granite. Hundreds of white marble posts across the 150-metre-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek – but all were built as protective symbols to ward off evil spirits. The bridge is famous for the \"Golden Light Through the Arches\" winter sunset phenomenon, visible from November to January. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.",
+                "Image": {
+                    "Url": "/th?id=OHR.KunmingSolstice_ROW8439409685_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.KunmingSolstice_ROW8439409685_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China",
+                "Copyright": "© bingdian/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261221_KunmingSolstice\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Seventeen-Arch+Bridge+China&form=hpcapt&filters=HpDate:\"20261221_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261221_KunmingSolstice"
+            },
+            "Ssd": "20261221",
+            "Name": "KunmingSolstice",
+            "Market": "ROW",
+            "Hash": "8439409685",
+            "FullDateString": "21 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261220",
         "fullstartdate": "202612200800",
         "enddate": "20261221",

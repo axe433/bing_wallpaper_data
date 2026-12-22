@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261221",
+        "fullstartdate": "202612212300",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.HolidayNeddick_DE-DE9346584589_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.HolidayNeddick_DE-DE9346584589",
+        "copyright": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA (© DenisTangneyJr/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Nubble+Leuchtturm+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+        "title": "Licht im Dunkel",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "8b6868ec1f585dfea2e2d370f74fe9c4",
+        "hsh": "97179572fc96893846918d49aaf6c5a1",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Auf dem heutigen Bild strahlt der Leuchtturm von Cape Neddick in der Weihnachtszeit besonders hell, denn festliche Lichter schmücken ihn und das Haus des Leuchtturmwärters über der verschneiten Küste von Maine. Der Leuchtturm ist einer von insgesamt 65 im gesamten Bundesstaat und wurde auf der Felseninsel Nubble vor der Küste von York errichtet, wo er seit 1879 Seefahrern dabei hilft, sicher durch die Gewässer zu navigieren. Auch wenn er derzeit nicht für die Öffentlichkeit zugänglich ist, strahlt sein Lichtkegel auch heute noch über den Atlantik und jedes Jahr zur Weihnachtszeit verwandeln Tausende funkelnder Lichter das beliebte Wahrzeichen in eine Szene, die wie das perfekte Motiv für eine Weihnachtskarte aussieht.",
+                "Image": {
+                    "Url": "/th?id=OHR.HolidayNeddick_DE-DE9346584589_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.HolidayNeddick_DE-DE9346584589_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Licht im Dunkel",
+                "Title": "Weihnachtsbeleuchtung am Leuchtturm von Cape Neddick in York, Maine, USA",
+                "Copyright": "© DenisTangneyJr/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/43.165217,-70.591122/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=43.165217,-70.591122;S9;Nubble Leuchtturm, Cape Neddick, Maine&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_HolidayNeddick\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Nubble+Leuchtturm+Maine&form=hpcapt&filters=HpDate:\"20261221_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261222_HolidayNeddick"
+            },
+            "Ssd": "20261222",
+            "Name": "HolidayNeddick",
+            "Market": "DE-DE",
+            "Hash": "9346584589",
+            "FullDateString": "22. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261220",
         "fullstartdate": "202612202300",
         "enddate": "20261221",

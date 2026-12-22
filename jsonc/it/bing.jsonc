@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261221",
+        "fullstartdate": "202612212300",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.HolidayNeddick_IT-IT6472449638_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.HolidayNeddick_IT-IT6472449638",
+        "copyright": "Luci di Natale sul faro di Cape Neddick, York, Maine, USA (© DenisTangneyJr/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=faro+cape+neddick+maine&form=hpcapt",
+        "title": "Il faro che illumina le feste",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "8b6868ec1f585dfea2e2d370f74fe9c4",
+        "hsh": "9f4274f18df397d5c9ca9d59a29fe65c",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Sulla costa innevata del Maine, il faro di Cape Neddick risplende di magia natalizia, con la torre e la casa del guardiano illuminate per le feste. Costruito su un isolotto roccioso al largo di York e conosciuto anche come \"Nubble Light\", è dal 1879 uno dei 65 fari dello Stato a guidare i naviganti lungo la costa atlantica. Ogni anno, durante le festività, migliaia di luci scintillanti trasformano questo amato simbolo del Maine, inaccessibile al pubblico, in un suggestivo scenario natalizio da cartolina.",
+                "Image": {
+                    "Url": "/th?id=OHR.HolidayNeddick_IT-IT6472449638_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.HolidayNeddick_IT-IT6472449638_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Il faro che illumina le feste",
+                "Title": "Luci di Natale sul faro di Cape Neddick, York, Maine, USA",
+                "Copyright": "© DenisTangneyJr/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/43.165217,-70.591122/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=43.165217,-70.591122;S9;Faro di Cape Neddick, York, Maine&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_HolidayNeddick\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=faro+cape+neddick+maine&form=hpcapt&filters=HpDate:\"20261221_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261222_HolidayNeddick"
+            },
+            "Ssd": "20261222",
+            "Name": "HolidayNeddick",
+            "Market": "IT-IT",
+            "Hash": "6472449638",
+            "FullDateString": "22 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261220",
         "fullstartdate": "202612202300",
         "enddate": "20261221",

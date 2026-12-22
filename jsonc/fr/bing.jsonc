@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261221",
+        "fullstartdate": "202612212300",
+        "enddate": "20261222",
+        "url": "/th?id=OHR.HolidayNeddick_FR-FR2982974277_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.HolidayNeddick_FR-FR2982974277",
+        "copyright": "Phare de Cape Neddick illuminé, York, Maine, États-Unis (© DenisTangneyJr/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Phare+de+Cape+Neddick+Maine&form=hpcapt&filters=HpDate%3a%2220261221_2300%22",
+        "title": "Cap sur la lumière",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261221_HolidayNeddick%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "8b6868ec1f585dfea2e2d370f74fe9c4",
+        "hsh": "144785082a3973014126340fa0178cbb",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Le phare de Cape Neddick brille d'un éclat particulier durant les fêtes : les lumières de Noël soulignent les contours du phare et de la maison du gardien, au-dessus du littoral enneigé du Maine. Plus connu aux États-Unis sous le nom de « Nubble » ou « Petite bosse », ce phare est l’un des 65 que compte l’État. Il a été construit en 1879 sur un îlot rocheux situé au large de York pour guider les marins le long de la côte. Bien que le phare et ses environs ne soient actuellement pas ouverts au public, le Nubble continue de briller sur l’Atlantique. Ces milliers de lumières scintillantes dans la nuit transforment ce monument très apprécié en un décor digne d’une carte de vœux.",
+                "Image": {
+                    "Url": "/th?id=OHR.HolidayNeddick_FR-FR2982974277_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.HolidayNeddick_FR-FR2982974277_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Cap sur la lumière",
+                "Title": "Phare de Cape Neddick illuminé, York, Maine, États-Unis",
+                "Copyright": "© DenisTangneyJr/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/43.165217,-70.591122/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=43.165217,-70.591122;S9;Phare de Nubble, Cape Neddick, York, Maine&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_HolidayNeddick\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Phare+de+Cape+Neddick+Maine&form=hpcapt&filters=HpDate:\"20261221_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261222_HolidayNeddick"
+            },
+            "Ssd": "20261222",
+            "Name": "HolidayNeddick",
+            "Market": "FR-FR",
+            "Hash": "2982974277",
+            "FullDateString": "22 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261220",
         "fullstartdate": "202612202300",
         "enddate": "20261221",
