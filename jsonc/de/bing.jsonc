@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261222",
+        "fullstartdate": "202612222300",
+        "enddate": "20261223",
+        "url": "/th?id=OHR.EdinburghHoliday_DE-DE0359548156_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.EdinburghHoliday_DE-DE0359548156",
+        "copyright": "Das Restaurant „The Dome“ in Edinburgh, Schottland (© Chris Mitchell Photography/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=The+Dome+Restaurant+in+Edinburgh+zu+Weihnachten&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+        "title": "In Licht gehüllt",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "c956a22169de2eb46a9f93671ca88e08",
+        "hsh": "70ad36f9b945743514d7523a34fce442",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Tausende funkelnde Lichter winden sich spiralförmig um die hoch aufragenden Säulen von „The Dome“ in Edinburgh und verwandeln die stattliche Fassade in das weihnachtliche Spektakel, das auf dem heutigen Bild zu sehen ist. Das Wahrzeichen, einst Hauptsitz einer Bank, besticht zudem durch vergoldete Baluster, Gewölbedecken und eine zentrale Kuppel, deren Gestaltung an einen klassischen griechischen Tempel mitten in der pulsierenden Stadt erinnert. Heute hat das historische Gebäude seine Türen für die Gastronomie geöffnet und beherbergt nun „The Dome“, ein beliebtes Restaurant mit Bar, das für seine aufwendige Weihnachtsdekoration bekannt ist. Jedes Jahr verwandeln unzählige Lichter, Lametta und Weihnachtsschmuck das prächtige Gebäude in ein festliches Wahrzeichen der schottischen Hauptstadt. Die Weihnachtsdekoration ist diesen Winter noch bis zum 10. Januar zu sehen.",
+                "Image": {
+                    "Url": "/th?id=OHR.EdinburghHoliday_DE-DE0359548156_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.EdinburghHoliday_DE-DE0359548156_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "In Licht gehüllt",
+                "Title": "Das Restaurant „The Dome“ in Edinburgh, Schottland",
+                "Copyright": "© Chris Mitchell Photography/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/55.953504,-3.195627/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=55.953504,-3.195627;S9;The Dome, Edinburgh, Schottland&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_EdinburghHoliday\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=The+Dome+Restaurant+in+Edinburgh+zu+Weihnachten&form=hpcapt&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261223_EdinburghHoliday"
+            },
+            "Ssd": "20261223",
+            "Name": "EdinburghHoliday",
+            "Market": "DE-DE",
+            "Hash": "0359548156",
+            "FullDateString": "23. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261221",
         "fullstartdate": "202612212300",
         "enddate": "20261222",

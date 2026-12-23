@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261222",
+        "fullstartdate": "202612222300",
+        "enddate": "20261223",
+        "url": "/th?id=OHR.EdinburghHoliday_ES-ES9018297415_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.EdinburghHoliday_ES-ES9018297415",
+        "copyright": "Restaurante The Dome, en Edimburgo, Escocia (© Chris Mitchell Photography/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=The+Dome+Edimburgo+Navidad&form=hpcapt&filters=HpDate%3a%2220261222_2300%22",
+        "title": "Envuelto en luces",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "c956a22169de2eb46a9f93671ca88e08",
+        "hsh": "529d6248ccdcc8cb3906de4f20fc4a48",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Miles de luces centelleantes se enroscan en las imponentes columnas de The Dome de Edimburgo y transforman su señorial fachada en el espectáculo navideño que se ve en la imagen de hoy. Antigua sede de un banco, el edificio cuenta también con balaustres dorados, techos abovedados y una cúpula central, y su diseño evoca un templo griego clásico en medio de la bulliciosa ciudad.",
+                "Image": {
+                    "Url": "/th?id=OHR.EdinburghHoliday_ES-ES9018297415_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.EdinburghHoliday_ES-ES9018297415_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Envuelto en luces",
+                "Title": "Restaurante The Dome, en Edimburgo, Escocia",
+                "Copyright": "© Chris Mitchell Photography/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/55.953504,-3.195627/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=55.953504,-3.195627;S9;The Dome, Edimburgo, Escocia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_EdinburghHoliday\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=The+Dome+Edimburgo+Navidad&form=hpcapt&filters=HpDate:\"20261222_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261223_EdinburghHoliday"
+            },
+            "Ssd": "20261223",
+            "Name": "EdinburghHoliday",
+            "Market": "ES-ES",
+            "Hash": "9018297415",
+            "FullDateString": "23 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261221",
         "fullstartdate": "202612212300",
         "enddate": "20261222",

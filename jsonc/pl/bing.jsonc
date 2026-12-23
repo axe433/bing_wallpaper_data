@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261222",
+        "fullstartdate": "202612220800",
+        "enddate": "20261223",
+        "url": "/th?id=OHR.Campeche_ROW8623254820_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.Campeche_ROW8623254820",
+        "copyright": "Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Campeche+Brazil&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_Campeche%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "96ea0ef133bfac656f05e815f3a5f3e1",
+        "hsh": "7f2c7e9bcd217dde14558900ff15eeee",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "This birds-eye view captures the clear waters, white sand and dunes that come together at Campeche Beach on Santa Catarina Island. The island, off Brazil's southern Atlantic coast, is home to dozens of scenic beaches; some party resorts with calmer waters, others boasting strong surf and dramatic dunes. Campeche Beach attracts surfers and kitesurfers, but it is popular with walkers too, linking up with two neighbouring beaches, allowing lengthy strolls along the island's east coast. It's the perfect refuge for those who want to escape the hustle and bustle of downtown Florianópolis, a short drive away.",
+                "Image": {
+                    "Url": "/th?id=OHR.Campeche_ROW8623254820_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.Campeche_ROW8623254820_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Florianópolis, Campeche Beach, Brazil",
+                "Copyright": "© MaRabelo/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261222_Campeche\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Campeche+Brazil&form=hpcapt&filters=HpDate:\"20261222_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261222_Campeche"
+            },
+            "Ssd": "20261222",
+            "Name": "Campeche",
+            "Market": "ROW",
+            "Hash": "8623254820",
+            "FullDateString": "22 gru 2026"
+        }
+    },
+    {
         "startdate": "20261221",
         "fullstartdate": "202612210800",
         "enddate": "20261222",
