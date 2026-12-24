@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261223",
+        "fullstartdate": "202612230800",
+        "enddate": "20261224",
+        "url": "/th?id=OHR.IcelandBraided_ROW8722177099_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.IcelandBraided_ROW8722177099",
+        "copyright": "Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Iceland+braided+river&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_IcelandBraided%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "e7b193c555a5274b55b0f78112c88538",
+        "hsh": "5db17fdc5cca8d4b75fb46ce63787b72",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "This artistic scene shows one of Iceland's beautiful braided rivers, which are best viewed from above. Glaciers cover about 10% of the island country, and their meltwater feeds river systems, which spread out over its flat plains. As it makes its way to the sea, the water carries a fine rocky sediment, creating the milky blue colour shown in our image. Bits of sediment can get left behind, creating small islands which cause the river to split, creating new patterns. If temperatures drop far enough, they can freeze, locking these intricate patterns into place for the perfect picture.",
+                "Image": {
+                    "Url": "/th?id=OHR.IcelandBraided_ROW8722177099_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.IcelandBraided_ROW8722177099_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Braided glacial rivers flowing in Iceland",
+                "Copyright": "© Guang Cao/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261223_IcelandBraided\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Iceland+braided+river&form=hpcapt&filters=HpDate:\"20261223_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261223_IcelandBraided"
+            },
+            "Ssd": "20261223",
+            "Name": "IcelandBraided",
+            "Market": "ROW",
+            "Hash": "8722177099",
+            "FullDateString": "23 дек. 2026 г."
+        }
+    },
+    {
         "startdate": "20261222",
         "fullstartdate": "202612220800",
         "enddate": "20261223",
