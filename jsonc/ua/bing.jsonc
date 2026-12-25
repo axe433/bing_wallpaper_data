@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261224",
+        "fullstartdate": "202612240800",
+        "enddate": "20261225",
+        "url": "/th?id=OHR.TadamiLineTrain_ROW7513799688_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TadamiLineTrain_ROW7513799688",
+        "copyright": "First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)",
+        "copyrightlink": "https://www.bing.com/search?q=Tadami+Line+Japan&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_TadamiLineTrain%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "badafb1f346deb49b691b3184c822353",
+        "hsh": "651d60b636b9747d0eaf0e09a32249ea",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Welcome to one of Japan's snowiest regions, where this little train carries passengers across 135 kilometres of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbour, Niigata, on the country's biggest island, Honshu.",
+                "Image": {
+                    "Url": "/th?id=OHR.TadamiLineTrain_ROW7513799688_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TadamiLineTrain_ROW7513799688_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "First Tadami River Bridge, Fukushima Prefecture, Japan",
+                "Copyright": "© iStock/Getty Images Plus",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261224_TadamiLineTrain\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Tadami+Line+Japan&form=hpcapt&filters=HpDate:\"20261224_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261224_TadamiLineTrain"
+            },
+            "Ssd": "20261224",
+            "Name": "TadamiLineTrain",
+            "Market": "ROW",
+            "Hash": "7513799688",
+            "FullDateString": "24 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261223",
         "fullstartdate": "202612230800",
         "enddate": "20261224",

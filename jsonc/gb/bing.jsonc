@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261225",
+        "fullstartdate": "202612250000",
+        "enddate": "20261226",
+        "url": "/th?id=OHR.LittleReindeer_EN-GB3789558594_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LittleReindeer_EN-GB3789558594",
+        "copyright": "Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Christmas+Day&form=hpcapt&filters=HpDate%3a%2220261225_0000%22",
+        "title": "Merry Christmas!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_LittleReindeer%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "36f49125964b4da6a4e26125c9e8f314",
+        "hsh": "5401e85a240be0257ce185e94da2d4d5",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "This little reindeer, peeking out from the woods in Finnish Lapland, takes icy terrain in its stride. Here in the Arctic, reindeer have adapted to heavy snow, freezing temperatures and dark days. With ultra-sensitive eyes, thick fur and large, sharp hooves to dig through snow and grip the ice, they have long been herded by the Indigenous Sámi people, who used them to pull sleighs carrying people and cargo.",
+                "Image": {
+                    "Url": "/th?id=OHR.LittleReindeer_EN-GB3789558594_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LittleReindeer_EN-GB3789558594_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Merry Christmas!",
+                "Title": "Reindeer in winter, Lapland, Finland",
+                "Copyright": "© Oliver Borchert/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Santa's reindeer Donner and Blitzen were originally named Dunder and Blixem, from the Dutch words for thunder and lightning.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Christmas+Day&form=hpcapt&filters=HpDate:\"20261225_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261225_LittleReindeer"
+            },
+            "Ssd": "20261225",
+            "Name": "LittleReindeer",
+            "Market": "EN-GB",
+            "Hash": "3789558594",
+            "FullDateString": "25 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261224",
         "fullstartdate": "202612240000",
         "enddate": "20261225",

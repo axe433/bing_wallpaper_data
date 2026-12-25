@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261224",
+        "fullstartdate": "202612242300",
+        "enddate": "20261225",
+        "url": "/th?id=OHR.LittleReindeer_FR-FR8976128323_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LittleReindeer_FR-FR8976128323",
+        "copyright": "Rennes en Laponie, Finlande (© Oliver Borchert/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=F%C3%AAte+de+No%C3%ABl&form=hpcapt&filters=HpDate%3a%2220261224_2300%22",
+        "title": "Joyeuses fêtes !",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261224_LittleReindeer%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "36f49125964b4da6a4e26125c9e8f314",
+        "hsh": "6551f5f05dd122fb74b116c5ad939856",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Ce jeune renne qui pose pour la photo du jour affronte sans peine les terrains glacés des forêts de Laponie finlandaise. Dans l’Arctique, les rennes se sont adaptés aux fortes chutes de neige et aux températures glaciales. Dotés d’une vision ultra-sensible et d’une fourrure épaisse, ils creusent la neige et s’agrippent à la glace grâce à leurs grands sabots acérés. Le peuple autochtone et nomade des Samis les utilisait pour tirer leurs traîneaux transportant des personnes et des marchandises.",
+                "Image": {
+                    "Url": "/th?id=OHR.LittleReindeer_FR-FR8976128323_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LittleReindeer_FR-FR8976128323_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Joyeuses fêtes !",
+                "Title": "Rennes en Laponie, Finlande",
+                "Copyright": "© Oliver Borchert/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Les rennes du Père Noël, Donner et Blitzen, s'appelaient à l'origine Dunder et Blixem, noms néerlandais signifiant « tonnerre » et « éclair ».",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261225_LittleReindeer\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=F%c3%aate+de+No%c3%abl&form=hpcapt&filters=HpDate:\"20261224_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261225_LittleReindeer"
+            },
+            "Ssd": "20261225",
+            "Name": "LittleReindeer",
+            "Market": "FR-FR",
+            "Hash": "8976128323",
+            "FullDateString": "25 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261223",
         "fullstartdate": "202612232300",
         "enddate": "20261224",
