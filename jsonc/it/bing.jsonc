@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261225",
+        "fullstartdate": "202612252300",
+        "enddate": "20261226",
+        "url": "/th?id=OHR.DerbyshireSnow_IT-IT1629478012_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.DerbyshireSnow_IT-IT1629478012",
+        "copyright": "Parco Nazionale del Peak District, Derbyshire, Inghilterra (© Pete Rowbottom/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=boxing+day+tradizioni&form=hpcapt",
+        "title": "Una boccata d'aria fresca",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261225_DerbyshireSnow%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "a06bfc29f3dec86a7167f3dc0361746b",
+        "hsh": "210f0ede167095564cf4b2a8799e4a53",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Natale è alle spalle: è tempo di rilassarsi e godersi gli avanzi delle feste. Nel Regno Unito e in altri Paesi anglofoni, il 26 dicembre si celebra il “Boxing Day”, una giornata dedicata allo sport, allo shopping e alla famiglia. Il nome deriverebbe dall'antica usanza di donare scatole contenenti regali e cibo ai più bisognosi. E per smaltire gli eccessi natalizi, cosa c'è di meglio di una passeggiata nella natura? Le colline innevate del Parco Nazionale del Peak District, nell'Inghilterra centrale, offrono uno scenario incantevole tra dolci pendii, profonde vallate e insolite formazioni rocciose.",
+                "Image": {
+                    "Url": "/th?id=OHR.DerbyshireSnow_IT-IT1629478012_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.DerbyshireSnow_IT-IT1629478012_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Una boccata d'aria fresca",
+                "Title": "Parco Nazionale del Peak District, Derbyshire, Inghilterra",
+                "Copyright": "© Pete Rowbottom/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=it-IT&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, Inghilterra&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=boxing+day+tradizioni&form=hpcapt&filters=HpDate:\"20261225_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261226_DerbyshireSnow"
+            },
+            "Ssd": "20261226",
+            "Name": "DerbyshireSnow",
+            "Market": "IT-IT",
+            "Hash": "1629478012",
+            "FullDateString": "26 dicembre 2026"
+        }
+    },
+    {
         "startdate": "20261224",
         "fullstartdate": "202612242300",
         "enddate": "20261225",
