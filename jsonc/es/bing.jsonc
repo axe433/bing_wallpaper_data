@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261226",
+        "fullstartdate": "202612262300",
+        "enddate": "20261227",
+        "url": "/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.GreenlandAurora_ES-ES9559442015",
+        "copyright": "Aurora boreal sobre Ilulissat, Groenlandia (© nevereverro/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Ilulissat&form=hpcapt&filters=HpDate%3a%2220261226_2300%22",
+        "title": "Donde nacen los icebergs",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d7f5c5f044229966976eb8ae2196196e",
+        "hsh": "48f080cab3eee6ada55486bebae47314",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Esta escena ártica capta la noche en Ilulissat, en la costa occidental de Groenlandia. Esta pequeña ciudad alberga a unas 5000 personas y a casi tantos perros de trineo. Aunque todo parezca tranquilo, Ilulissat tiene un asiento de primera fila ante uno de los paisajes más dinámicos y espectaculares del mundo.",
+                "Image": {
+                    "Url": "/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.GreenlandAurora_ES-ES9559442015_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Donde nacen los icebergs",
+                "Title": "Aurora boreal sobre Ilulissat, Groenlandia",
+                "Copyright": "© nevereverro/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.21646,-51.11103/12?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=69.21646,-51.11103;S9;Ilulissat, Groenlandia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261227_GreenlandAurora\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Ilulissat&form=hpcapt&filters=HpDate:\"20261226_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261227_GreenlandAurora"
+            },
+            "Ssd": "20261227",
+            "Name": "GreenlandAurora",
+            "Market": "ES-ES",
+            "Hash": "9559442015",
+            "FullDateString": "27 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261225",
         "fullstartdate": "202612252300",
         "enddate": "20261226",

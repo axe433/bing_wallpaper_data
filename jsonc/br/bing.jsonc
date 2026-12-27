@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261226",
+        "fullstartdate": "202612260300",
+        "enddate": "20261227",
+        "url": "/th?id=OHR.DerbyshireSnow_PT-BR9872156755_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.DerbyshireSnow_PT-BR9872156755",
+        "copyright": "Parque Nacional Peak District, Derbyshire, Inglaterra (© Pete Rowbottom/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Parque+Nacional+Peak+District+Inglaterra&form=hpcapt&mkt=pt-br",
+        "title": "Um sopro de ar fresco",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_DerbyshireSnow%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "a06bfc29f3dec86a7167f3dc0361746b",
+        "hsh": "47be58fcc377bf08ab0e8a17cb583699",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "E respire. O Natal acabou, o fim de semana chegou e é hora de relaxar, recuperar as energias e aproveitar as sobras da ceia. Depois da agitação das festas, uma caminhada ao ar livre pode ser uma ótima maneira de desacelerar e aproveitar um pouco de tranquilidade. Se o clima permitir, um passeio pelo campo também ajuda a entrar nesse ritmo. As colinas do Peak District, vistas cobertas de neve na imagem de hoje, são um destino muito procurado na Inglaterra. Com cerca de 1.440 quilômetros quadrados no coração do país, esse parque nacional reúne colinas ondulantes, vales profundos e formações rochosas incomuns. Se você for passear por lá, não se esqueça de se agasalhar bem.",
+                "Image": {
+                    "Url": "/th?id=OHR.DerbyshireSnow_PT-BR9872156755_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.DerbyshireSnow_PT-BR9872156755_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Um sopro de ar fresco",
+                "Title": "Parque Nacional Peak District, Derbyshire, Inglaterra",
+                "Copyright": "© Pete Rowbottom/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, Inglaterra&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Parque+Nacional+Peak+District+Inglaterra&form=hpcapt&filters=HpDate:\"20261226_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261226_DerbyshireSnow"
+            },
+            "Ssd": "20261226",
+            "Name": "DerbyshireSnow",
+            "Market": "PT-BR",
+            "Hash": "9872156755",
+            "FullDateString": "26 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261225",
         "fullstartdate": "202612250300",
         "enddate": "20261226",

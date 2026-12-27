@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261226",
+        "fullstartdate": "202612260500",
+        "enddate": "20261227",
+        "url": "/th?id=OHR.DerbyshireSnow_EN-CA1014288439_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.DerbyshireSnow_EN-CA1014288439",
+        "copyright": "Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Boxing+Day&form=hpcapt&filters=HpDate%3a%2220261226_0500%22",
+        "title": "A breath of fresh air",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_DerbyshireSnow%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "a06bfc29f3dec86a7167f3dc0361746b",
+        "hsh": "b2247d97be071932131c88eb3c273aec",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Christmas Day is over and the weekend is here, making it the perfect time to relax, recharge and enjoy some leftovers. In Canada, the UK and several other countries, December 26 is Boxing Day, a time for shopping, sports and family gatherings. One popular theory suggests the name comes from a tradition of wealthy people giving boxed gifts to servants and those in need. If the weather cooperates, a winter walk can be a great way to work off holiday indulgences. Pictured here, the snow-covered hills of England’s Peak District National Park offer scenic views of rolling hills, steep valleys and distinctive rock formations. If you’re heading outdoors, remember to dress warmly.",
+                "Image": {
+                    "Url": "/th?id=OHR.DerbyshireSnow_EN-CA1014288439_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.DerbyshireSnow_EN-CA1014288439_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "A breath of fresh air",
+                "Title": "Peak District National Park, Derbyshire, England",
+                "Copyright": "© Pete Rowbottom/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/53.34495,-1.777892/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=53.34495,-1.777892;S9;Peak District, England&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261226_DerbyshireSnow\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Boxing+Day&form=hpcapt&filters=HpDate:\"20261226_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261226_DerbyshireSnow"
+            },
+            "Ssd": "20261226",
+            "Name": "DerbyshireSnow",
+            "Market": "EN-CA",
+            "Hash": "1014288439",
+            "FullDateString": "Dec 26, 2026"
+        }
+    },
+    {
         "startdate": "20261225",
         "fullstartdate": "202612250500",
         "enddate": "20261226",

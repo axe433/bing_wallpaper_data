@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261226",
+        "fullstartdate": "202612261500",
+        "enddate": "20261227",
+        "url": "/th?id=OHR.GreenlandAurora_JA-JP2581286981_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.GreenlandAurora_JA-JP2581286981",
+        "copyright": "イルリサット上空に広がるオーロラ、グリーンランド (© nevereverro/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E3%82%A4%E3%83%AB%E3%83%AA%E3%82%B5%E3%83%83%E3%83%88&form=hpcapt&filters=HpDate%3a%2220261226_1500%22",
+        "title": "巨大な氷山が生まれる場所",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261226_GreenlandAurora%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d7f5c5f044229966976eb8ae2196196e",
+        "hsh": "e117bed14410e46d8597a1fb2de8fd73",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "グリーンランド西海岸にあるイルリサットでは、夜空に美しいオーロラが広がります。人口約5,000人の小さな町ですが、犬ぞりを引く犬たちもほぼ同じ数だけ暮らしています。一見穏やかな町ですが、すぐそばには世界でも有数のダイナミックな景色が広がっています。町に面したイルリサット・アイスフィヨルドでは、世界で最も活発な氷河のひとつから崩れ落ちた巨大な氷山が、ゆっくりと海へ流れていきます。なかには何年もフィヨルドにとどまるほど大きなものもあり、行き交う船を見下ろすようにそびえ立ったり、突然ひっくり返ったりすることもあります。オーロラの下で静かに眠る町のすぐそばで、そんな迫力ある自然の営みが繰り広げられています。",
+                "Image": {
+                    "Url": "/th?id=OHR.GreenlandAurora_JA-JP2581286981_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.GreenlandAurora_JA-JP2581286981_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "巨大な氷山が生まれる場所",
+                "Title": "イルリサット上空に広がるオーロラ、グリーンランド",
+                "Copyright": "© nevereverro/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/69.21646,-51.11103/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=69.21646,-51.11103;S9;イルリサット、グリーンランド&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261227_GreenlandAurora\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e3%82%a4%e3%83%ab%e3%83%aa%e3%82%b5%e3%83%83%e3%83%88&form=hpcapt&filters=HpDate:\"20261226_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261227_GreenlandAurora"
+            },
+            "Ssd": "20261227",
+            "Name": "GreenlandAurora",
+            "Market": "JA-JP",
+            "Hash": "2581286981",
+            "FullDateString": "2026 年 12月 月 27 日"
+        }
+    },
+    {
         "startdate": "20261225",
         "fullstartdate": "202612251500",
         "enddate": "20261226",
