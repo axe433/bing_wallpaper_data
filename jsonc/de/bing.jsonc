@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261227",
+        "fullstartdate": "202612272300",
+        "enddate": "20261228",
+        "url": "/th?id=OHR.GwaliorTemple_DE-DE9630445365_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.GwaliorTemple_DE-DE9630445365",
+        "copyright": "Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien (© ImagesofIndia/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Gwalior+Fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+        "title": "In Sandstein geschnitzt",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "55fb31fffd33bd0b672d71727b15854d",
+        "hsh": "759e84bf237c81c04a19d00f3a078d07",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Diese kunstvoll geschnitzten Wände und Säulen befinden sich in den beiden Sas-Bahu-Tempeln, die Teil einer alten, weitläufigen Festung in Zentralindien sind. Sie stammen vermutlich aus dem späten 11. Jahrhundert und wurden im Laufe der Zeit durch Kriege und Eroberungen beschädigt, sind aber für Besucher nach wie vor zu bewundern: filigrane Skulpturen und reich verzierte, aus Sandstein gehauene Säulen, die als herausragende Beispiele der indischen Tempelbildhauerei gelten. Sie sind Teil des älteren Gwalior-Festungskomplexes, der auf einem 100 Meter hohen Tafelberg über der Stadt Gwalior im Bundesstaat Madhya Pradesh errichtet wurde. Dieser Ort diente vermutlich bereits im 5. Jahrhundert als Festung und hat seit über 1.000 Jahren den Aufstieg und Fall zahlreicher Imperien überdauert.",
+                "Image": {
+                    "Url": "/th?id=OHR.GwaliorTemple_DE-DE9630445365_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.GwaliorTemple_DE-DE9630445365_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "In Sandstein geschnitzt",
+                "Title": "Sas-Bahu-Tempel, Festung von Gwalior, Madhya Pradesh, Indien",
+                "Copyright": "© ImagesofIndia/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.232143,78.169252/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=26.232143,78.169252;S9;Gwalior Festung, Madhya Pradesh&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261228_GwaliorTemple\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Gwalior+Fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261228_GwaliorTemple"
+            },
+            "Ssd": "20261228",
+            "Name": "GwaliorTemple",
+            "Market": "DE-DE",
+            "Hash": "9630445365",
+            "FullDateString": "28. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261226",
         "fullstartdate": "202612262300",
         "enddate": "20261227",

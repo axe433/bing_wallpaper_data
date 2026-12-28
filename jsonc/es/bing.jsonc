@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261227",
+        "fullstartdate": "202612272300",
+        "enddate": "20261228",
+        "url": "/th?id=OHR.GwaliorTemple_ES-ES1141504065_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.GwaliorTemple_ES-ES1141504065",
+        "copyright": "Templo Sas Bahu, Fuerte de Gwalior, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Fuerte+de+Gwalior%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261227_2300%22",
+        "title": "Esculpido en arenisca",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "55fb31fffd33bd0b672d71727b15854d",
+        "hsh": "f9fe127445be494ac13ff6b06cbbd8d2",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Estas paredes y pilares intrincadamente tallados se encuentran en los templos gemelos de Sas Bahu, situados dentro de una antigua y extensa fortaleza del centro de la India. Se cree que datan de finales del siglo XI y sufrieron daños durante las guerras e invasiones posteriores, pero los visitantes aún pueden apreciar su artesanía: esculturas complejas y pilares ornamentados tallados en arenisca, magníficos ejemplos de la escultura de los templos indios.",
+                "Image": {
+                    "Url": "/th?id=OHR.GwaliorTemple_ES-ES1141504065_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.GwaliorTemple_ES-ES1141504065_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Esculpido en arenisca",
+                "Title": "Templo Sas Bahu, Fuerte de Gwalior, Madhya Pradesh, India",
+                "Copyright": "© ImagesofIndia/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.232143,78.169252/13?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=26.232143,78.169252;S9;Fuerte de Gwalior, Madhya Pradesh&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261228_GwaliorTemple\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Fuerte+de+Gwalior%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate:\"20261227_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261228_GwaliorTemple"
+            },
+            "Ssd": "20261228",
+            "Name": "GwaliorTemple",
+            "Market": "ES-ES",
+            "Hash": "1141504065",
+            "FullDateString": "28 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261226",
         "fullstartdate": "202612262300",
         "enddate": "20261227",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261227",
+        "fullstartdate": "202612270800",
+        "enddate": "20261228",
+        "url": "/th?id=OHR.GreenlandAurora_ROW5172590623_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.GreenlandAurora_ROW5172590623",
+        "copyright": "Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Ilulissat&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GreenlandAurora%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d7f5c5f044229966976eb8ae2196196e",
+        "hsh": "6f8dc437ae3822c78a5df74871637f91",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "This Arctic scene captures nighttime at Ilulissat, on Greenland's west coast. This small city is home to roughly 5,000 people, and nearly as many sled dogs. While all may look tranquil, Ilulissat has a front row seat on one of the world's most dynamic and dramatic landscapes. The city is perched at the edge of the Ilulissat Icefjord, a huge river of ice that gargantuan icebergs float down on their way out to sea, after breaking off from one of the world's most active glaciers. Some are so big they get stuck in the fjord for years, towering above passing boats or flipping over in dramatic fashion – an awesome natural spectacle to witness up close. All on the doorstep of this small city, snoozing beneath the northern lights.",
+                "Image": {
+                    "Url": "/th?id=OHR.GreenlandAurora_ROW5172590623_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.GreenlandAurora_ROW5172590623_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Aurora borealis over Ilulissat, Greenland",
+                "Copyright": "© nevereverro/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261227_GreenlandAurora\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Ilulissat&form=hpcapt&filters=HpDate:\"20261227_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261227_GreenlandAurora"
+            },
+            "Ssd": "20261227",
+            "Name": "GreenlandAurora",
+            "Market": "ROW",
+            "Hash": "5172590623",
+            "FullDateString": "27 dec, 2026"
+        }
+    },
+    {
         "startdate": "20261226",
         "fullstartdate": "202612260800",
         "enddate": "20261227",
