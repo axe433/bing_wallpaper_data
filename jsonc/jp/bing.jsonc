@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261228",
+        "fullstartdate": "202612281500",
+        "enddate": "20261229",
+        "url": "/th?id=OHR.BoholHills_JA-JP3251130810_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BoholHills_JA-JP3251130810",
+        "copyright": "チョコレートヒルズ、ボホール島、フィリピン (© Maciej Rutkowski/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E3%83%81%E3%83%A7%E3%82%B3%E3%83%AC%E3%83%BC%E3%83%88%E3%83%92%E3%83%AB%E3%82%BA+%E3%83%9C%E3%83%9B%E3%83%BC%E3%83%AB%E5%B3%B6+%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3&form=hpcapt&filters=HpDate%3a%2220261228_1500%22",
+        "title": "緑に包まれたチョコレートヒルズ",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d0a8f1be28835ad82bfe823d501922df",
+        "hsh": "f94ea6a010bd002e9b7b2de575830184",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "フィリピンのボホール島にあるチョコレートヒルズは、不思議な形の丘が連なる、この国を代表する自然の絶景のひとつです。見渡す限り続く円錐形の丘は、驚くほど形が似ていて、なかには高さ約120mに達するものもあります。乾季には丘を覆う草がチョコレート色に変わることから、この名前が付けられました。雨季になると再び緑色に戻ります。これらの丘は、かつて海底にあったサンゴ礁の石灰岩が隆起し、数百万年かけて雨や浸食によって削られてできたと考えられています。一方、地元には、巨人たちが投げ合った岩が丘になったという伝説や、失恋した巨人の涙から生まれたという物語も残っています。",
+                "Image": {
+                    "Url": "/th?id=OHR.BoholHills_JA-JP3251130810_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BoholHills_JA-JP3251130810_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "緑に包まれたチョコレートヒルズ",
+                "Title": "チョコレートヒルズ、ボホール島、フィリピン",
+                "Copyright": "© Maciej Rutkowski/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=9.861155,124.135165;S9;チョコレートヒルズ、ボホール島&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e3%83%81%e3%83%a7%e3%82%b3%e3%83%ac%e3%83%bc%e3%83%88%e3%83%92%e3%83%ab%e3%82%ba+%e3%83%9c%e3%83%9b%e3%83%bc%e3%83%ab%e5%b3%b6+%e3%83%95%e3%82%a3%e3%83%aa%e3%83%94%e3%83%b3&form=hpcapt&filters=HpDate:\"20261228_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261229_BoholHills"
+            },
+            "Ssd": "20261229",
+            "Name": "BoholHills",
+            "Market": "JA-JP",
+            "Hash": "3251130810",
+            "FullDateString": "2026 年 12月 月 29 日"
+        }
+    },
+    {
         "startdate": "20261227",
         "fullstartdate": "202612271500",
         "enddate": "20261228",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261228",
+        "fullstartdate": "202612280500",
+        "enddate": "20261229",
+        "url": "/th?id=OHR.GwaliorTemple_EN-CA3574155928_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.GwaliorTemple_EN-CA3574155928",
+        "copyright": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)",
+        "copyrightlink": "https://www.bing.com/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate%3a%2220261228_0500%22",
+        "title": "Carved in sandstone",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_GwaliorTemple%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "55fb31fffd33bd0b672d71727b15854d",
+        "hsh": "af0423c3b4e6683048328a7a5e4b3e1c",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "These intricately carved walls and pillars are found within the twin Sas Bahu temples, which sit within an ancient sprawling fortress in central India. Believed to date back to the late 11th century, they were damaged during ensuing wars and invasions, but visitors can still appreciate their artistry; intricate sculptures and ornate pillars carved from sandstone, fine examples of Indian temple sculpture. They are part of the older Gwalior Fort complex, built on a flat-topped sandstone hill nearly 100 metres above the city of Gwalior in the state of Madhya Pradesh. The site is thought to have been used as a fort as far back as the fifth century and from this vantage point, the rise and fall of empires has been witnessed for over 1,000 years.",
+                "Image": {
+                    "Url": "/th?id=OHR.GwaliorTemple_EN-CA3574155928_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.GwaliorTemple_EN-CA3574155928_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Carved in sandstone",
+                "Title": "Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India",
+                "Copyright": "© ImagesofIndia/Shutterstock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/26.232143,78.169252/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-CA&od=2&shading=flat&pp=26.232143,78.169252;S9;Gwalior Fort, Madhya Pradesh&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261228_GwaliorTemple\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Gwalior+fort%2c+Madhya+Pradesh&form=hpcapt&filters=HpDate:\"20261228_0500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261228_GwaliorTemple"
+            },
+            "Ssd": "20261228",
+            "Name": "GwaliorTemple",
+            "Market": "EN-CA",
+            "Hash": "3574155928",
+            "FullDateString": "Dec 28, 2026"
+        }
+    },
+    {
         "startdate": "20261227",
         "fullstartdate": "202612270500",
         "enddate": "20261228",

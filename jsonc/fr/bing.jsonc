@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261228",
+        "fullstartdate": "202612282300",
+        "enddate": "20261229",
+        "url": "/th?id=OHR.BoholHills_FR-FR6013746648_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BoholHills_FR-FR6013746648",
+        "copyright": "Chocolate Hills de Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=les+Chocolate+Hills+Philippines&form=hpcapt&filters=HpDate%3a%2220261228_2300%22",
+        "title": "Un nom savoureux",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261228_BoholHills%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d0a8f1be28835ad82bfe823d501922df",
+        "hsh": "d05a81b13017ac942ecd0b56fb5e3f64",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Les Chocolate Hills comptent parmi les merveilles naturelles les plus saisissantes des Philippines. Ces centaines de collines coniques atteignent parfois 120 mètres de haut et s’étendent à perte de vue sur l’île de Bohol. L’herbe qui les recouvre prend une teinte brun cacao pendant la saison sèche, ce qui donne leur nom. Elle redevient verte à la saison des pluies.",
+                "Image": {
+                    "Url": "/th?id=OHR.BoholHills_FR-FR6013746648_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BoholHills_FR-FR6013746648_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Un nom savoureux",
+                "Title": "Chocolate Hills de Bohol, Philippines",
+                "Copyright": "© Maciej Rutkowski/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=9.861155,124.135165;S9;Chocolate Hills, Bohol&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=les+Chocolate+Hills+Philippines&form=hpcapt&filters=HpDate:\"20261228_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261229_BoholHills"
+            },
+            "Ssd": "20261229",
+            "Name": "BoholHills",
+            "Market": "FR-FR",
+            "Hash": "6013746648",
+            "FullDateString": "29 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261227",
         "fullstartdate": "202612272300",
         "enddate": "20261228",

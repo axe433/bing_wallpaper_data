@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261229",
+        "fullstartdate": "202612290000",
+        "enddate": "20261230",
+        "url": "/th?id=OHR.BoholHills_EN-GB4248363253_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BoholHills_EN-GB4248363253",
+        "copyright": "Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate%3a%2220261229_0000%22",
+        "title": "A taste of the Chocolate Hills",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_BoholHills%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "d0a8f1be28835ad82bfe823d501922df",
+        "hsh": "74df0ac23f7a822e67ab4122aa6b3932",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Dotted around this lush terrain on the island of Bohol, the Chocolate Hills are among the Philippines' most eye-catching natural wonders. There are hundreds of these strangely uniform, conical hills, some reaching up to 120 metres tall, stretching as far as the eye can see. The grass covering the hills turns a cocoa-brown colour during the dry season, hence the name, but turns green again when the rain returns. Tectonic activity is thought to have lifted ancient coral reef limestone from the seabed, which rain and erosion then shaped into these molehill-like mounds over millions of years. Alternatively, local folklore offers a different explanation: the hills are said to be the remnants of boulders thrown by battling giants, or the tears of a giant whose heart was broken.",
+                "Image": {
+                    "Url": "/th?id=OHR.BoholHills_EN-GB4248363253_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BoholHills_EN-GB4248363253_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "A taste of the Chocolate Hills",
+                "Title": "Chocolate Hills in Bohol, Philippines",
+                "Copyright": "© Maciej Rutkowski/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/9.861155,124.135165/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=9.861155,124.135165;S9;Chocolate Hills, Bohol&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261229_BoholHills\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Chocolate+Hills%2c+Bohol%2c+Philippines&form=hpcapt&filters=HpDate:\"20261229_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261229_BoholHills"
+            },
+            "Ssd": "20261229",
+            "Name": "BoholHills",
+            "Market": "EN-GB",
+            "Hash": "4248363253",
+            "FullDateString": "29 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261228",
         "fullstartdate": "202612280000",
         "enddate": "20261229",
