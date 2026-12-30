@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261230",
+        "fullstartdate": "202612300000",
+        "enddate": "20261231",
+        "url": "/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CastleCalascio_EN-GB5823508267",
+        "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)",
+        "copyrightlink": "https://www.bing.com/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate%3a%2220261230_0000%22",
+        "title": "A fortress in the sky",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_CastleCalascio%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "280606081eba2b3a2c663fe0a7e75547",
+        "hsh": "439c15fc309cc5e619cb625a45e879d6",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "As dusk falls on the Apennine Mountains, a medieval hamlet huddles beneath one of Italy's highest fortresses. Both the Rocca Calascio fortress and village were badly damaged by a devastating earthquake in 1703 and are now largely abandoned. But walkers and visitors still make the trek to Rocca Calascio, which stands approximately 1,460 metres above sea level, in the province of L'Aquila. Probably built as a watchtower around 1000 CE, it was fortified in the following centuries as the settlement developed around it. But with no invading forces to fend off, the fortress was likely used instead to guard the routes taken by shepherds moving sheep between mountain pastures and the plains. After the earthquake, villagers moved further down the hillside, leaving behind crumbling medieval buildings. The fort and some buildings have been partially stabilised, while others remain in a state of dignified ruin.",
+                "Image": {
+                    "Url": "/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CastleCalascio_EN-GB5823508267_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "A fortress in the sky",
+                "Title": "Rocca Calascio castle, Abruzzo, Italy",
+                "Copyright": "© Robert Harding/Adobe Stock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Scenes from the 1980s movies Ladyhawke and The Name of the Rose were filmed at Rocca Calascio.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Rocca+Calascio+castle%2c+L%27Aquila%2c+Abruzzo&form=hpcapt&filters=HpDate:\"20261230_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261230_CastleCalascio"
+            },
+            "Ssd": "20261230",
+            "Name": "CastleCalascio",
+            "Market": "EN-GB",
+            "Hash": "5823508267",
+            "FullDateString": "30 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261229",
         "fullstartdate": "202612290000",
         "enddate": "20261230",

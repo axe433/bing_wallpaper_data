@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261229",
+        "fullstartdate": "202612292300",
+        "enddate": "20261230",
+        "url": "/th?id=OHR.CastleCalascio_DE-DE8947920083_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.CastleCalascio_DE-DE8947920083",
+        "copyright": "Burg Rocca Calascio, Abruzzen, Italien (© Robert Harding/Adobe Stock)",
+        "copyrightlink": "https://www.bing.com/search?q=Burgruine+Rocca+Calascio%2c+L%27Aquila%2c+Abruzzen&form=hpcapt&filters=HpDate%3a%2220261229_2300%22",
+        "title": "Eine Festung im Himmel",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261229_CastleCalascio%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "280606081eba2b3a2c663fe0a7e75547",
+        "hsh": "eeebdd611a3bf2c88e2358d660b2118e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Wenn die Dämmerung über den Apenninen hereinbricht, liegt ein mittelalterliches Dörfchen im Schatten einer der höchstgelegenen Burganlagen Italiens. Sowohl die Festung Rocca Calascio als auch das Dorf wurden im Jahr 1703 von einem verheerenden Erdbeben stark beschädigt und sind heute fast vollständig verlassen. Trotzdem – oder vielleicht genau deshalb – ist die auf rund 1.500 Metern gelegene Burg in der Provinz L’Aquila ein beliebtes Ausflugsziel bei Wanderern und Touristen.",
+                "Image": {
+                    "Url": "/th?id=OHR.CastleCalascio_DE-DE8947920083_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.CastleCalascio_DE-DE8947920083_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Eine Festung im Himmel",
+                "Title": "Burg Rocca Calascio, Abruzzen, Italien",
+                "Copyright": "© Robert Harding/Adobe Stock",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Szenen aus den Filmen „Der Tag des Falken“ und „Der Name der Rose“ aus den 1980er Jahren wurden in der Burgruine Rocca Calascio gedreht.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261230_CastleCalascio\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Burgruine+Rocca+Calascio%2c+L%27Aquila%2c+Abruzzen&form=hpcapt&filters=HpDate:\"20261229_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261230_CastleCalascio"
+            },
+            "Ssd": "20261230",
+            "Name": "CastleCalascio",
+            "Market": "DE-DE",
+            "Hash": "8947920083",
+            "FullDateString": "30. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261228",
         "fullstartdate": "202612282300",
         "enddate": "20261229",
