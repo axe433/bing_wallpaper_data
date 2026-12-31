@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261230",
+        "fullstartdate": "202612302300",
+        "enddate": "20261231",
+        "url": "/th?id=OHR.LondonNYE_ES-ES6909295031_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_ES-ES6909295031",
+        "copyright": "El \"Big Ben\" a medianoche en Nochevieja, Londres, Inglaterra (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Nochevieja&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+        "title": "¡Adiós, 2026!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "1c34524331cffd7f67fbd947e18cd9c6",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Cuando suena la medianoche y termina el año, las campanadas del Big Ben son una parte emblemática de las celebraciones de Londres y dan paso a un enorme espectáculo de fuegos artificiales que ilumina el horizonte de la ciudad. La célebre torre del reloj, junto a las Casas del Parlamento, marca las horas para los londinenses desde 1863, pero sus campanadas de Nochevieja se retransmiten ampliamente desde 1923, e invitan al resto del mundo a unirse a la cuenta atrás mientras el minutero se acerca a las 12.",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_ES-ES6909295031_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_ES-ES6909295031_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "¡Adiós, 2026!",
+                "Title": "El \"Big Ben\" a medianoche en Nochevieja, Londres, Inglaterra",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Aunque se le conoce popularmente como Big Ben, la torre del reloj se llama oficialmente Torre Elizabeth. Big Ben es el nombre que recibe la gran campana que alberga.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Nochevieja&form=hpcapt&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "ES-ES",
+            "Hash": "6909295031",
+            "FullDateString": "31 de dic de 2026"
+        }
+    },
+    {
         "startdate": "20261229",
         "fullstartdate": "202612292300",
         "enddate": "20261230",

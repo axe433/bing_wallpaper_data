@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261230",
+        "fullstartdate": "202612301500",
+        "enddate": "20261231",
+        "url": "/th?id=OHR.LondonNYE_JA-JP4365105791_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_JA-JP4365105791",
+        "copyright": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E5%A4%A7%E6%99%A6%E6%97%A5&form=hpcapt&filters=HpDate%3a%2220261230_1500%22",
+        "title": "2026年、ありがとう！",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "b3bddeeea0c8a6f8701692804e676725",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "大晦日のロンドンでは、深夜0時を告げるビッグ・ベンの鐘の音とともに、華やかな花火が夜空を彩ります。国会議事堂のそばに立つ時計塔では、19世紀から時を告げる鐘が鳴り響き、1923年からは大晦日の鐘の音がラジオを通じて広く届けられるようになりました。世界各地でも、花火や歌など、さまざまな方法で新年を迎えます。皆さん、よいお年をお迎えください。また来年！",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_JA-JP4365105791_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_JA-JP4365105791_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "2026年、ありがとう！",
+                "Title": "大晦日の深夜0時を迎えたビッグ・ベン、ロンドン、イングランド",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "時計塔として知られる「ビッグ・ベン」ですが、塔の正式名称は「エリザベス・タワー」です。ビッグ・ベンとは、塔の中にある大きな鐘の愛称です。",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e5%a4%a7%e6%99%a6%e6%97%a5&form=hpcapt&filters=HpDate:\"20261230_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "JA-JP",
+            "Hash": "4365105791",
+            "FullDateString": "2026 年 12月 月 31 日"
+        }
+    },
+    {
         "startdate": "20261229",
         "fullstartdate": "202612291500",
         "enddate": "20261230",

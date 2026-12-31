@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261230",
+        "fullstartdate": "202612302300",
+        "enddate": "20261231",
+        "url": "/th?id=OHR.LondonNYE_DE-DE7304061780_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_DE-DE7304061780",
+        "copyright": "Big Ben um Mitternacht zu Silvester, London, England (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Silvester&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+        "title": "Lebe wohl 2026!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "182add0d7219eadcdafd5e41d54bc501",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Wenn das Jahr um Mitternacht zu Ende geht, sind die Glockenschläge des Big Ben ein fester Bestandteil der Londoner Feierlichkeiten und läuten ein riesiges Feuerwerk ein, das die Skyline und den Himmel über der Stadt in allen Farben erstrahlen lässt. Der berühmte Uhrturm beim Parlamentsgebäude schlägt den Londonern schon seit 1863 die Stunde, doch seit 1923 wird sein Silvesterglockenspiel weltweit übertragen und lädt den Rest der Welt dazu ein, gemeinsam die letzten Sekunden bis Mitternacht hinunterzuzählen. Wo und wie auch immer Sie das alte Jahr verabschieden – wir wünschen Ihnen einen guten Rutsch ins Neue Jahr!",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_DE-DE7304061780_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_DE-DE7304061780_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Lebe wohl 2026!",
+                "Title": "Big Ben um Mitternacht zu Silvester, London, England",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Obwohl er allgemein als Big Ben bekannt ist, heißt der Uhrturm offiziell „Elizabeth Tower“. Big Ben ist eigentlich der Name der großen Glocke, die sich darin befindet.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Silvester&form=hpcapt&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "DE-DE",
+            "Hash": "7304061780",
+            "FullDateString": "31. Dez.. 2026"
+        }
+    },
+    {
         "startdate": "20261229",
         "fullstartdate": "202612292300",
         "enddate": "20261230",

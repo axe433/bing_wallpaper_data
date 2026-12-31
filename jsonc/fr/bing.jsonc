@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261230",
+        "fullstartdate": "202612302300",
+        "enddate": "20261231",
+        "url": "/th?id=OHR.LondonNYE_FR-FR8145249590_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_FR-FR8145249590",
+        "copyright": "Big Ben le soir du réveillon, Londres, Angleterre (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=R%C3%A9veillon+Saint-Sylvestre&form=hpcapt&filters=HpDate%3a%2220261230_2300%22",
+        "title": "Au revoir 2026, bon réveillon !",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "8efcdb0a7e456442e8ecf76996089595",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "À minuit, alors que l'année touche à sa fin, les carillons de Big Ben constituent un élément incontournable des célébrations londoniennes, marquant le début d'un immense feu d'artifice qui illumine la ville. La célèbre tour de l'horloge située près du Parlement et du palais de Westminster, sonne depuis 1863, mais ses carillons du réveillon du Nouvel An sont diffusés à plus grande échelle depuis 1923.",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_FR-FR8145249590_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_FR-FR8145249590_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Au revoir 2026, bon réveillon !",
+                "Title": "Big Ben le soir du réveillon, Londres, Angleterre",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Communément appelée « Big Ben », la tour de l'horloge se nomme Elizabeth Tower. « Big Ben » est la cloche qui s'y trouve.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=R%c3%a9veillon+Saint-Sylvestre&form=hpcapt&filters=HpDate:\"20261230_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "FR-FR",
+            "Hash": "8145249590",
+            "FullDateString": "31 déc. 2026"
+        }
+    },
+    {
         "startdate": "20261229",
         "fullstartdate": "202612292300",
         "enddate": "20261230",

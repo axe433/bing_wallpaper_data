@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261231",
+        "fullstartdate": "202612310300",
+        "enddate": "20270101",
+        "url": "/th?id=OHR.LondonNYE_PT-BR2636715556_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_PT-BR2636715556",
+        "copyright": "Big Ben à meia-noite na véspera de Ano-Novo, Londres, Inglaterra (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=V%C3%A9spera+de+ano-novo&form=hpcapt&mkt=pt-br",
+        "title": "Tchau, 2026!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "7941096a0e8f31418051c776e6309bb1",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Quando chega a meia-noite e o ano termina, as badaladas do Big Ben se tornam uma das marcas mais emblemáticas das comemorações de Londres, dando início a um grande show de fogos de artifício que ilumina o horizonte da cidade. A famosa torre do relógio, próxima ao Parlamento britânico, marca as horas para os londrinos desde 1863, mas suas badaladas na véspera de Ano-Novo passaram a ser transmitidas para um público mais amplo a partir de 1923, convidando o resto do mundo a participar da contagem regressiva enquanto o ponteiro dos minutos se aproxima da meia-noite.",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_PT-BR2636715556_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_PT-BR2636715556_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Tchau, 2026!",
+                "Title": "Big Ben à meia-noite na véspera de Ano-Novo, Londres, Inglaterra",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Embora seja amplamente conhecida como Big Ben, a torre do relógio se chama oficialmente Elizabeth Tower. Big Ben é o nome dado ao grande sino que fica em seu interior.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=V%c3%a9spera+de+ano-novo&form=hpcapt&filters=HpDate:\"20261231_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "PT-BR",
+            "Hash": "2636715556",
+            "FullDateString": "31 dez. 2026"
+        }
+    },
+    {
         "startdate": "20261230",
         "fullstartdate": "202612300300",
         "enddate": "20261231",

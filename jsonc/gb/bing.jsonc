@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261231",
+        "fullstartdate": "202612310000",
+        "enddate": "20270101",
+        "url": "/th?id=OHR.LondonNYE_EN-GB4428693194_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_EN-GB4428693194",
+        "copyright": "Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate%3a%2220261231_0000%22",
+        "title": "Goodbye 2026!",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "57e5319e570d6c057cfcd5b9b55de96f",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "As midnight approaches and the year draws to a close, the chimes of Big Ben form an iconic part of London's New Year's Eve celebrations, alongside a spectacular fireworks display that lights up the city's skyline. The famous Elizabeth Tower, beside the Houses of Parliament, has become one of London's most recognisable landmarks. Its Great Clock began keeping time in 1859, with Big Ben's famous strikes returning to full service in 1863. The chimes were first broadcast across the UK on New Year's Eve in 1923, inviting the nation to join the countdown as the minute hand ticks towards midnight. Whether you're bidding the old year farewell with fireworks, singing Auld Lang Syne or joining one of the countless other New Year traditions around the world, we wish you a great one. See you next year!",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_EN-GB4428693194_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_EN-GB4428693194_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Goodbye 2026!",
+                "Title": "Big Ben at midnight on New Year's Eve, London",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "Although widely known as Big Ben, the clock tower is officially called the Elizabeth Tower. Big Ben is the name given to the great bell inside it.",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate:\"20261231_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "EN-GB",
+            "Hash": "4428693194",
+            "FullDateString": "31 Dec 2026"
+        }
+    },
+    {
         "startdate": "20261230",
         "fullstartdate": "202612300000",
         "enddate": "20261231",
