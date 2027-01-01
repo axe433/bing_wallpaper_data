@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261231",
+        "fullstartdate": "202612312300",
+        "enddate": "20270101",
+        "url": "/th?id=OHR.TreeLions_FR-FR1396262380_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TreeLions_FR-FR1396262380",
+        "copyright": "Lions au repos, parc national de Serengeti, Tanzanie (© Photoservice/Getty Images Plus)",
+        "copyrightlink": "https://www.bing.com/search?q=Jour+de+l%27an&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+        "title": "Sieste bien méritée",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "c9d897eaa41a5f984b09f0a4a642a90d",
+        "hsh": "b48e5c3305b55e7f5820c77bb8e841e7",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Les lions règnent peut-être sur la savane, mais même ces grands félins ont besoin de temps pour se reposer et reprendre des forces. Bien qu’ils passent la majeure partie de leur temps au sol, les lions du parc national du Serengeti sont également d’excellents grimpeurs. Que ce soit pour échapper aux insectes ou pour s’assurer un point d’observation privilégié afin de guetter leurs proies, les lions aiment se retrouver à la cime des arbres.",
+                "Image": {
+                    "Url": "/th?id=OHR.TreeLions_FR-FR1396262380_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TreeLions_FR-FR1396262380_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Sieste bien méritée",
+                "Title": "Lions au repos, parc national de Serengeti, Tanzanie",
+                "Copyright": "© Photoservice/Getty Images Plus",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-2.451978,34.769197/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=-2.451978,34.769197;S9;Parc national du Serengeti&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270101_TreeLions\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Jour+de+l%27an&form=hpcapt&filters=HpDate:\"20261231_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270101_TreeLions"
+            },
+            "Ssd": "20270101",
+            "Name": "TreeLions",
+            "Market": "FR-FR",
+            "Hash": "1396262380",
+            "FullDateString": "1 janv. 2027"
+        }
+    },
+    {
         "startdate": "20261230",
         "fullstartdate": "202612302300",
         "enddate": "20261231",

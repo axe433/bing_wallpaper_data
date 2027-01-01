@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261231",
+        "fullstartdate": "202612312300",
+        "enddate": "20270101",
+        "url": "/th?id=OHR.TreeLions_DE-DE4915515039_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.TreeLions_DE-DE4915515039",
+        "copyright": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania (© Photoservice/Getty Images Plus)",
+        "copyrightlink": "https://www.bing.com/search?q=Neujahrstag&form=hpcapt&filters=HpDate%3a%2220261231_2300%22",
+        "title": "Ein ruhiger Start",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_TreeLions%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "c9d897eaa41a5f984b09f0a4a642a90d",
+        "hsh": "7443fa916b66eebdde7d01fefc31bac1",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Löwen mögen zwar die Savanne beherrschen, doch auch diese Großkatzen brauchen Zeit, um sich auszuruhen und neue Kraft zu tanken. Obwohl sie den Großteil ihrer Zeit am Boden verbringen, sind Löwen im Serengeti-Nationalpark auch geschickte Kletterer. Oft suchen sie Schutz vor Insekten oder sichern sich einen Aussichtspunkt, um Beute zu beobachten. Oder aber sie wollen so wie das Rudel auf dem heutigen Bild, einfach weniger brüllen und lieber eine Runde schnarchen. In der Serengeti sieht man Löwen oft in den Baumkronen, Touristen sollen schon bis zu 12 Löwen gesichtet haben, die sich gemeinsam in einem einzigen Akazienbaum ausgeruht haben. Wenn Ihr Neujahrstag ähnlich entspannt verläuft, befinden Sie sich in guter Gesellschaft. Manchmal ist der beste Weg, einen Neuanfang zu machen, einfach einen Gang herunterzuschalten, es sich gemütlich zu machen und neue Energie zu tanken – für all die Abenteuer, die im neuen Jahr warten.",
+                "Image": {
+                    "Url": "/th?id=OHR.TreeLions_DE-DE4915515039_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.TreeLions_DE-DE4915515039_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Ein ruhiger Start",
+                "Title": "Löwen beim Ausruhen auf einem Baum, Serengeti-Nationalpark, Tansania",
+                "Copyright": "© Photoservice/Getty Images Plus",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/-2.451978,34.769197/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=-2.451978,34.769197;S9;Serengeti-Nationalpark, Tansania&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270101_TreeLions\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Neujahrstag&form=hpcapt&filters=HpDate:\"20261231_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270101_TreeLions"
+            },
+            "Ssd": "20270101",
+            "Name": "TreeLions",
+            "Market": "DE-DE",
+            "Hash": "4915515039",
+            "FullDateString": "1. Jan.. 2027"
+        }
+    },
+    {
         "startdate": "20261230",
         "fullstartdate": "202612302300",
         "enddate": "20261231",

@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20261231",
+        "fullstartdate": "202612310800",
+        "enddate": "20270101",
+        "url": "/th?id=OHR.LondonNYE_ROW5579559017_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.LondonNYE_ROW5579559017",
+        "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=New+Year%27s+Eve&form=hpcapt",
+        "title": "Info",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261231_LondonNYE%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "04bdbbd0ac6873844c7db9176c73aa6a",
+        "hsh": "9595c53b3ff0a18b75ba487a109db79b",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "As midnight strikes and the year ends, the chimes of Big Ben form an iconic part of London's celebrations, launching a huge firework display that lights up the city's skyline. The famous clock tower near the Houses of Parliament has sounded out the hour for Londoners since 1863, but its New Year's Eve chimes have been broadcast more widely since 1923, inviting the rest of the world to join the countdown as the minute hand ticks towards 12 o'clock. Whether you're bidding the old year farewell with fireworks, a rendition of Auld Lang Syne, or joining countless other New Year traditions worldwide, we wish you a great one. See you next year!",
+                "Image": {
+                    "Url": "/th?id=OHR.LondonNYE_ROW5579559017_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.LondonNYE_ROW5579559017_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Info",
+                "Title": "Big Ben at midnight on New Year's Eve, London, England",
+                "Copyright": "© oversnap/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20261231_LondonNYE\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=New+Year%27s+Eve&form=hpcapt&filters=HpDate:\"20261231_0800\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20261231_LondonNYE"
+            },
+            "Ssd": "20261231",
+            "Name": "LondonNYE",
+            "Market": "ROW",
+            "Hash": "5579559017",
+            "FullDateString": "Dec 31, jjjj"
+        }
+    },
+    {
         "startdate": "20261230",
         "fullstartdate": "202612300800",
         "enddate": "20261231",
