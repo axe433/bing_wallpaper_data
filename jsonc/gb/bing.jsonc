@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20270102",
+        "fullstartdate": "202701020000",
+        "enddate": "20270103",
+        "url": "/th?id=OHR.BlancMassif_EN-GB4682231817_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlancMassif_EN-GB4682231817",
+        "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate%3a%2220270102_0000%22",
+        "title": "Stand tall and reflect",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270102_BlancMassif%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "00b64d234501a38d4ad136bf3831da03",
+        "hsh": "2190e2c7306fa0f27c1744a177403a2c",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "A natural mirror, the waters of Lacs des Chéserys reflect the jagged peaks of the Mont Blanc massif above Chamonix, France. Part of the Alps, the massif stretches across the borders of France, Italy and Switzerland and takes its name from Mont Blanc, the massif's highest peak at approximately 4,807 metres. Cable cars and walking trails offer visitors different ways to take in the beauty of the landscape, including high-altitude views from the Chéserys lakes. On a clear, calm day, the waters turn the mountain skyline into a glistening reflection, as seen in today's image.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlancMassif_EN-GB4682231817_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlancMassif_EN-GB4682231817_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Stand tall and reflect",
+                "Title": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=en-GB&od=2&shading=flat&pp=45.833611,6.865;S9;Mont Blanc massif, France&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=mont+blanc+massif+france&form=hpcapt&filters=HpDate:\"20270102_0000\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270102_BlancMassif"
+            },
+            "Ssd": "20270102",
+            "Name": "BlancMassif",
+            "Market": "EN-GB",
+            "Hash": "4682231817",
+            "FullDateString": "2 Jan 2027"
+        }
+    },
+    {
         "startdate": "20270101",
         "fullstartdate": "202701010000",
         "enddate": "20270102",

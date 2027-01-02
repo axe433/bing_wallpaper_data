@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20270101",
+        "fullstartdate": "202701012300",
+        "enddate": "20270102",
+        "url": "/th?id=OHR.BlancMassif_ES-ES7252101799_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlancMassif_ES-ES7252101799",
+        "copyright": "El Mont Blanc reflejado en los Lacs des Chéserys, Chamonix, Alta Saboya, Francia (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=macizo+del+Mont+Blanc+Francia&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+        "title": "Erguirse y reflexionar",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "00b64d234501a38d4ad136bf3831da03",
+        "hsh": "f8edf300aaf13185f5b403d68fc82e5c",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Como un espejo natural, las aguas de los Lacs des Chéserys reflejan los picos dentados del macizo del Mont Blanc, sobre Chamonix, en Francia. Parte de los Alpes, el macizo se extiende por las fronteras de Francia, Italia y Suiza y toma su nombre del Mont Blanc, la cima más alta de la cordillera, con unos 4807 m. Los teleféricos y los senderos ofrecen a los visitantes distintas formas de disfrutar de la belleza del paisaje, incluidas las vistas de gran altitud desde los lagos Chéserys. Los días despejados y sin viento, las aguas convierten la silueta de las montañas en un reflejo resplandeciente, como se ve en la imagen de hoy.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlancMassif_ES-ES7252101799_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlancMassif_ES-ES7252101799_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Erguirse y reflexionar",
+                "Title": "El Mont Blanc reflejado en los Lacs des Chéserys, Chamonix, Alta Saboya, Francia",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/9?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=es-ES&od=2&shading=flat&pp=45.833611,6.865;S9;Macizo del Mont Blanc, Francia&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=macizo+del+Mont+Blanc+Francia&form=hpcapt&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270102_BlancMassif"
+            },
+            "Ssd": "20270102",
+            "Name": "BlancMassif",
+            "Market": "ES-ES",
+            "Hash": "7252101799",
+            "FullDateString": "2 de ene de 2027"
+        }
+    },
+    {
         "startdate": "20261231",
         "fullstartdate": "202612312300",
         "enddate": "20270101",

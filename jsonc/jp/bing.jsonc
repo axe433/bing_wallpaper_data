@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20270101",
+        "fullstartdate": "202701011500",
+        "enddate": "20270102",
+        "url": "/th?id=OHR.BlancMassif_JA-JP4980002255_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlancMassif_JA-JP4980002255",
+        "copyright": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=%E3%83%A2%E3%83%B3%E3%83%96%E3%83%A9%E3%83%B3%E5%B1%B1%E7%BE%A4+%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9&form=hpcapt&filters=HpDate%3a%2220270101_1500%22",
+        "title": "湖面に映るアルプスの峰々",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "00b64d234501a38d4ad136bf3831da03",
+        "hsh": "04c8c76d21ea8b3934a06d622f5c006e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "フランスのシャモニーにあるシェズリー湖では、モンブラン山群の険しい峰々が鏡のような湖面に映り込んでいます。アルプス山脈の一部であるこの山群は、フランス、イタリア、スイスの3か国にまたがり、その名は標高約4,800mの最高峰モンブランに由来しています。ロープウェイやハイキングコースを利用すれば、シェズリー湖周辺の高台からの眺めをはじめ、さまざまな角度から雄大な山々の景色を楽しめます。晴れて風の穏やかな日には、写真のように、山並みが澄んだ湖面に美しく映し出されます。",
+                "Image": {
+                    "Url": "/th?id=OHR.BlancMassif_JA-JP4980002255_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlancMassif_JA-JP4980002255_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "湖面に映るアルプスの峰々",
+                "Title": "シェズリー湖に映るモンブラン山群、シャモニー、オート・サヴォワ県、フランス",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=ja-JP&od=2&shading=flat&pp=45.833611,6.865;S9;モンブラン山群、フランス&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=%e3%83%a2%e3%83%b3%e3%83%96%e3%83%a9%e3%83%b3%e5%b1%b1%e7%be%a4+%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9&form=hpcapt&filters=HpDate:\"20270101_1500\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270102_BlancMassif"
+            },
+            "Ssd": "20270102",
+            "Name": "BlancMassif",
+            "Market": "JA-JP",
+            "Hash": "4980002255",
+            "FullDateString": "2027 年 1月 月 2 日"
+        }
+    },
+    {
         "startdate": "20261231",
         "fullstartdate": "202612311500",
         "enddate": "20270101",

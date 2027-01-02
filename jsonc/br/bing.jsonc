@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20270102",
+        "fullstartdate": "202701020300",
+        "enddate": "20270103",
+        "url": "/th?id=OHR.BlancMassif_PT-BR3128135473_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlancMassif_PT-BR3128135473",
+        "copyright": "Maciço do Mont Blanc refletido nos Lagos de Chéserys, Chamonix, Alta Saboia, França (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Maci%C3%A7o+do+Mont+Blanc+na+Fran%C3%A7a&form=hpcapt&mkt=pt-br",
+        "title": "Erga-se e reflita",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270102_BlancMassif%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "00b64d234501a38d4ad136bf3831da03",
+        "hsh": "8348b2c681d8ebda640372d8ebd625ac",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Como um espelho natural, as águas dos Lacs des Chéserys refletem os picos recortados do maciço do Mont Blanc, acima de Chamonix, na França. Parte dos Alpes, o maciço se estende pelas fronteiras da França, Itália e Suíça e recebe o nome do Mont Blanc, seu pico mais alto, com cerca de 4.807 metros de altitude. Teleféricos e trilhas oferecem aos visitantes diferentes maneiras de apreciar a beleza da paisagem, incluindo vistas de grande altitude a partir dos lagos de Chéserys. Em um dia claro e sem vento, suas águas transformam o contorno das montanhas em um reflexo cintilante, como mostra a imagem de hoje.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlancMassif_PT-BR3128135473_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlancMassif_PT-BR3128135473_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Erga-se e reflita",
+                "Title": "Maciço do Mont Blanc refletido nos Lagos de Chéserys, Chamonix, Alta Saboia, França",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/5?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=pt-BR&od=2&shading=flat&pp=45.833611,6.865;S9;Maciço do Mont Blanc, França&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Maci%c3%a7o+do+Mont+Blanc+na+Fran%c3%a7a&form=hpcapt&filters=HpDate:\"20270102_0300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270102_BlancMassif"
+            },
+            "Ssd": "20270102",
+            "Name": "BlancMassif",
+            "Market": "PT-BR",
+            "Hash": "3128135473",
+            "FullDateString": "2 jan. 2027"
+        }
+    },
+    {
         "startdate": "20270101",
         "fullstartdate": "202701010300",
         "enddate": "20270102",

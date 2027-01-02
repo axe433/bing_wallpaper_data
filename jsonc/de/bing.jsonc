@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20270101",
+        "fullstartdate": "202701012300",
+        "enddate": "20270102",
+        "url": "/th?id=OHR.BlancMassif_DE-DE3857599008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlancMassif_DE-DE3857599008",
+        "copyright": "Die Mont-Blanc-Gruppe spiegelt sich in den Lacs des Cheserys, Chamonix, Haute-Savoie, Frankreich (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=Mont-Blanc-Gruppe%2c+Frankreich&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+        "title": "Glasklares Panorama",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "00b64d234501a38d4ad136bf3831da03",
+        "hsh": "22bfaa5ee17719c32effec1823215f7e",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Wie ein natürlicher Spiegel reflektieren die Chéserys-Seen die schroffen Berggipfel der Mont-Blanc-Gruppe oberhalb von Chamonix in Frankreich. Der Mont Blanc ist mit rund 4.805 Metern der höchsten Gipfel der Alpen und gibt der Bergkette, die sich über Frankreich, Italien und der Schweiz erstreckt, ihren Namen. Seilbahnen und Wanderwege bieten Besuchern verschiedene Möglichkeiten die Schönheit der Hochalpen zu erkunden, wie zum Beispiel die Aussicht von den hochgelegenen Chéserys-Seen. An sonnigen und windstillen Tagen spiegeln sich die Gipfel in den klaren Bergseen wider, wie auf dem heutigen Bild.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlancMassif_DE-DE3857599008_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlancMassif_DE-DE3857599008_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "Glasklares Panorama",
+                "Title": "Die Mont-Blanc-Gruppe spiegelt sich in den Lacs des Cheserys, Chamonix, Haute-Savoie, Frankreich",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/4?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=de-DE&od=2&shading=flat&pp=45.833611,6.865;S9;Mont-Blanc-Gruppe, Frankreich&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=Mont-Blanc-Gruppe%2c+Frankreich&form=hpcapt&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270102_BlancMassif"
+            },
+            "Ssd": "20270102",
+            "Name": "BlancMassif",
+            "Market": "DE-DE",
+            "Hash": "3857599008",
+            "FullDateString": "2. Jan.. 2027"
+        }
+    },
+    {
         "startdate": "20261231",
         "fullstartdate": "202612312300",
         "enddate": "20270101",

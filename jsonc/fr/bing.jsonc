@@ -1,5 +1,54 @@
 [
     {
+        "startdate": "20270101",
+        "fullstartdate": "202701012300",
+        "enddate": "20270102",
+        "url": "/th?id=OHR.BlancMassif_FR-FR9684756032_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp",
+        "urlbase": "/th?id=OHR.BlancMassif_FR-FR9684756032",
+        "copyright": "Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie (© Roberto Moiola/Getty Images)",
+        "copyrightlink": "https://www.bing.com/search?q=le+mont+blanc&form=hpcapt&filters=HpDate%3a%2220270101_2300%22",
+        "title": "En grande réflection",
+        "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20270101_BlancMassif%22&FORM=HPQUIZ",
+        "wp": true,
+        "md5": "00b64d234501a38d4ad136bf3831da03",
+        "hsh": "5622a32ea9f912600dda43f476f7753c",
+        "drk": 1,
+        "top": 1,
+        "bot": 1,
+        "hs": [],
+        "MediaContent": {
+            "ImageContent": {
+                "Description": "Véritable miroir naturel, les eaux des lacs des Chéserys reflètent les sommets escarpés du massif du Mont-Blanc au-dessus de Chamonix. Le massif s'étend à cheval sur les frontières de la France, de l'Italie et de la Suisse. Le Mont Blanc, le plus haut sommet de la chaîne, y culmine à 4 807 mètres d’altitude. Les nombreux téléphériques et sentiers de randonnée offrent aux visiteurs de nombreuses manières d'admirer la beauté du paysage. Par une journée claire et calme, les eaux des lacs transforment la ligne d'horizon en un reflet lumineux et imposant.",
+                "Image": {
+                    "Url": "/th?id=OHR.BlancMassif_FR-FR9684756032_1920x1080.webp",
+                    "Wallpaper": "/th?id=OHR.BlancMassif_FR-FR9684756032_1920x1200.jpg&rf=LaDigue_1920x1200.jpg",
+                    "Downloadable": true
+                },
+                "Headline": "En grande réflection",
+                "Title": "Massif du Mont-Blanc et lacs des Cheserys, Chamonix, Haute Savoie",
+                "Copyright": "© Roberto Moiola/Getty Images",
+                "SocialGood": null,
+                "MapLink": {
+                    "Url": "//platform.bing.com/geo/REST/v1/Imagery/Map/RoadVibrant/45.833611,6.865/6?key=AsSOKo7OOz5VAtfAj0rjgaXlhCrCZI6PGbLj7GCH8IW2HUalyg4BVhqA0z77PRCj&c=fr-FR&od=2&shading=flat&pp=45.833611,6.865;S9;Massif du Mont-Blanc&st=pp|v:false;lv:false_trs|v:false;lv:false&ml=Basemap,Landmarks&logo=no&mapSize=386,434&da=ro",
+                    "Link": ""
+                },
+                "QuickFact": {
+                    "MainText": "",
+                    "LinkUrl": "",
+                    "LinkText": ""
+                },
+                "TriviaUrl": "/search?q=Bing+homepage+quiz&filters=WQOskey:\"HPQuiz_20270102_BlancMassif\"&FORM=HPQUIZ",
+                "BackstageUrl": "/search?q=le+mont+blanc&form=hpcapt&filters=HpDate:\"20270101_2300\"+mgzv3configlist:\"BingQA_Encyclopedia_Layout\"",
+                "TriviaId": "HPQuiz_20270102_BlancMassif"
+            },
+            "Ssd": "20270102",
+            "Name": "BlancMassif",
+            "Market": "FR-FR",
+            "Hash": "9684756032",
+            "FullDateString": "2 janv. 2027"
+        }
+    },
+    {
         "startdate": "20261231",
         "fullstartdate": "202612312300",
         "enddate": "20270101",
